@@ -58,8 +58,35 @@ public class BundledDataTest
 		assertEquals("kreearra", catalog.byNpc("Kree'arra").getId());
 		assertEquals("barrows", catalog.byEvent("Barrows").getId());
 		assertNotNull(catalog.byId(DryBanterPlugin.BARRONITE));
-		assertEquals(null, catalog.byNpc("Goblin"));
+		assertEquals(null, catalog.byNpc("Nobody in particular"));
 		assertNotNull(catalog.byId("barronite").unique("imcando HAMMER (broken)"));
+	}
+
+	@Test
+	public void generatedFromTheWikiWithTheWikisRates()
+	{
+		assertTrue(catalog.all().size() > 300);
+		assertEquals(5000, catalog.byNpc("Vorkath").unique("Skeletal visage").getOneIn(), 0.01);
+		assertEquals(300, catalog.byId("barronite").unique("Imcando hammer (broken)").getOneIn(), 0.01);
+		assertEquals("Imcando hammer", catalog.byId("barronite").unique("Imcando hammer (broken)").logName());
+		// Barrows rolls once per brother: about 1/350 per item, 1/15 for any
+		assertEquals(350.14, catalog.byEvent("Barrows").unique("Ahrim's hood").getOneIn(), 0.5);
+		assertNotNull(catalog.byEvent("Clue Scroll (Elite)"));
+		assertNotNull(catalog.byNpc("Dusk"));
+	}
+
+	@Test
+	public void sharedTablesAndCommonItemsAreNotUniques()
+	{
+		for (Source s : catalog.all())
+		{
+			assertEquals(s.getId(), null, s.unique("Dragon spear"));
+			assertEquals(s.getId(), null, s.unique("Shield left half"));
+			for (Unique u : s.getUniques())
+			{
+				assertTrue(s.getId() + " " + u.getName(), u.getOneIn() >= 100);
+			}
+		}
 	}
 
 	@Test

@@ -59,7 +59,8 @@ class BanterEngine
 		List<Unique> out = new ArrayList<>();
 		for (Unique u : source.getUniques())
 		{
-			if (!log.has(u.getName()))
+			// The in-game log may use either name
+			if (!log.has(u.logName()) && !log.has(u.getName()))
 			{
 				out.add(u);
 			}
@@ -103,9 +104,10 @@ class BanterEngine
 			store.setInt(key(source), 0);
 			for (String item : items)
 			{
-				if (source.unique(item) != null)
+				Unique u = source.unique(item);
+				if (u != null)
 				{
-					log.add(item);
+					log.add(u.logName());
 				}
 			}
 			return say(tier, source, gotTarget, count, rate, null);

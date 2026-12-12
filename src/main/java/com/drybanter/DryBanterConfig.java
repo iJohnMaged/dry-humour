@@ -53,7 +53,7 @@ public interface DryBanterConfig extends Config
 	@ConfigItem(
 		keyName = "bosses",
 		name = "Bosses",
-		description = "Vorkath, Zulrah, God Wars Dungeon generals and the Desert Treasure II bosses.",
+		description = "Bosses and boss-like content: GWD, DT2, Vorkath, Zulrah, Barrows, Tempoross, Wintertodt...",
 		section = contentSection,
 		position = 11
 	)
@@ -63,13 +63,37 @@ public interface DryBanterConfig extends Config
 	}
 
 	@ConfigItem(
-		keyName = "rewards",
-		name = "Reward chests",
-		description = "Barrows chests. Needs RuneLite's Loot Tracker plugin to be on.",
+		keyName = "clues",
+		name = "Clue scrolls",
+		description = "Clue scroll caskets of every tier. Needs RuneLite's Loot Tracker plugin to be on.",
 		section = contentSection,
 		position = 12
 	)
-	default boolean rewards()
+	default boolean clues()
+	{
+		return true;
+	}
+
+	@ConfigItem(
+		keyName = "minigames",
+		name = "Minigames & chests",
+		description = "Guardians of the Rift, Soul Wars, Shades of Mort'ton chests and more. Needs the Loot Tracker plugin.",
+		section = contentSection,
+		position = 13
+	)
+	default boolean minigames()
+	{
+		return true;
+	}
+
+	@ConfigItem(
+		keyName = "monsters",
+		name = "Other monsters",
+		description = "Slayer and other monsters with rare collection log drops (champion scrolls, keys, revenant loot...).",
+		section = contentSection,
+		position = 14
+	)
+	default boolean monsters()
 	{
 		return true;
 	}
@@ -79,7 +103,7 @@ public interface DryBanterConfig extends Config
 		name = "Skilling",
 		description = "Barronite deposits in Camdozaal.",
 		section = contentSection,
-		position = 13
+		position = 15
 	)
 	default boolean skilling()
 	{

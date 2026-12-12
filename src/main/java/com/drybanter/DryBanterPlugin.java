@@ -43,7 +43,7 @@ import net.runelite.http.api.loottracker.LootRecordType;
 @PluginDescriptor(
 	name = "Dry Banter",
 	description = "Your character comments on how dry you are going for a drop. Client-side only.",
-	tags = {"dry", "drop", "luck", "banter", "overhead", "collection log", "funny"}
+	tags = {"dry", "drop", "luck", "banter", "overhead", "collection log", "funny", "clue"}
 )
 public class DryBanterPlugin extends Plugin
 {
@@ -247,8 +247,12 @@ public class DryBanterPlugin extends Plugin
 		{
 			case BOSS:
 				return config.bosses();
-			case REWARD:
-				return config.rewards();
+			case CLUE:
+				return config.clues();
+			case MINIGAME:
+				return config.minigames();
+			case MONSTER:
+				return config.monsters();
 			case SKILLING:
 				return config.skilling();
 			default:

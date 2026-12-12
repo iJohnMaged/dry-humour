@@ -10,10 +10,20 @@ the drop finally lands, you'll hear about it. Everything is client-side: only yo
 
 ## Supported content
 
-- **Bosses**: Vorkath, Zulrah, the four God Wars Dungeon generals, Vardorvis, Duke Sucellus,
-  The Leviathan, The Whisperer (including pets).
-- **Reward chests**: Barrows (needs RuneLite's Loot Tracker plugin on).
-- **Skilling**: barronite deposits in Camdozaal (hammer, barronite head and the five relics).
+About 350 sources covering roughly 1,000 collection log items (about 60% of the log):
+
+- **Bosses**: every boss that drops its loot on death, plus Barrows, Tempoross, Wintertodt,
+  Moons of Peril, the Colosseum and Doom of Mokhaiotl.
+- **Clue scrolls**: every casket tier.
+- **Minigames & chests**: Guardians of the Rift, Soul Wars, Fishing Trawler, Shades of
+  Mort'ton, Brimstone and Elven crystal chests.
+- **Other monsters**: slayer and other monsters with rare log drops (champion scrolls,
+  revenant loot, giant keys...).
+- **Skilling**: barronite deposits in Camdozaal.
+
+Chests, caskets and minigame rewards need RuneLite's Loot Tracker plugin to be on.
+Not yet supported: raids (their rates depend on points and team size), the Gauntlet,
+Sailing salvage and anything bought from a shop.
 
 ## How it knows what you're missing
 
@@ -26,6 +36,18 @@ you have. New items are picked up from the "New item added to your collection lo
 - **Chattiness**: Quiet, Normal or Chatty. Drops, duplicates and milestones (2x, 3x, 5x the
   rate) always get a line.
 - **Overhead text** / **Chatbox**: where lines appear. Neither is sent to the server.
-- **Content**: switch bosses, reward chests or skilling on and off.
+- **Content**: switch bosses, clues, minigames, other monsters or skilling on and off.
 
-Drop rates are from the OSRS Wiki.
+## Drop data
+
+Drop rates and collection log items come from the
+[Old School RuneScape Wiki](https://oldschool.runescape.wiki) (CC BY-NC-SA 3.0).
+`sources.json` is generated; to refresh it after a game update:
+
+```
+python tools/fetch_wiki_data.py <data folder>
+python tools/build_sources.py <data folder>
+```
+
+The first script downloads the wiki's drop data politely (one request at a time, with
+pauses); keep the data folder outside the repository.

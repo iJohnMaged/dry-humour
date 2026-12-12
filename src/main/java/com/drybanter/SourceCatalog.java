@@ -26,7 +26,13 @@ class SourceCatalog
 			byId.put(s.getId(), s);
 			for (String npc : s.npcNames())
 			{
-				byNpc.put(npc.toLowerCase(Locale.ROOT), s);
+				// Several wiki pages can share an NPC name; the page named after it wins
+				String key = npc.toLowerCase(Locale.ROOT);
+				Source taken = byNpc.get(key);
+				if (taken == null || (!taken.getName().equalsIgnoreCase(npc) && s.getName().equalsIgnoreCase(npc)))
+				{
+					byNpc.put(key, s);
+				}
 			}
 			if (s.getEvent() != null)
 			{

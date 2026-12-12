@@ -1,197 +1,524 @@
 [
 	{
-		"id": "vorkath",
-		"name": "Vorkath",
+		"id": "a-corpse",
+		"name": "A corpse",
 		"unit": "kills",
-		"category": "BOSS",
-		"npcs": ["Vorkath"],
+		"npcs": [
+			"A corpse"
+		],
+		"category": "MONSTER",
 		"uniques": [
-			{"name": "Skeletal visage", "oneIn": 5000},
-			{"name": "Dragonbone necklace", "oneIn": 1000},
-			{"name": "Jar of Decay", "oneIn": 3000},
-			{"name": "Vorki", "oneIn": 3000, "pet": true}
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
 		]
 	},
 	{
-		"id": "zulrah",
-		"name": "Zulrah",
+		"id": "aberrant-spectre",
+		"name": "Aberrant spectre",
 		"unit": "kills",
-		"category": "BOSS",
-		"npcs": ["Zulrah"],
+		"npcs": [
+			"Aberrant spectre"
+		],
+		"category": "MONSTER",
 		"uniques": [
-			{"name": "Tanzanite fang", "oneIn": 512},
-			{"name": "Magic fang", "oneIn": 512},
-			{"name": "Serpentine visage", "oneIn": 512},
-			{"name": "Uncut onyx", "oneIn": 512},
-			{"name": "Tanzanite mutagen", "oneIn": 6554},
-			{"name": "Magma mutagen", "oneIn": 6554},
-			{"name": "Jar of swamp", "oneIn": 3000},
-			{"name": "Pet snakeling", "oneIn": 4000, "pet": true}
+			{
+				"name": "Mystic robe bottom (dark)",
+				"oneIn": 512.0
+			}
 		]
 	},
 	{
-		"id": "graardor",
-		"name": "General Graardor",
+		"id": "abhorrent-spectre",
+		"name": "Abhorrent spectre",
 		"unit": "kills",
-		"category": "BOSS",
-		"npcs": ["General Graardor"],
+		"npcs": [
+			"Abhorrent spectre"
+		],
+		"category": "MONSTER",
 		"uniques": [
-			{"name": "Bandos chestplate", "oneIn": 381},
-			{"name": "Bandos tassets", "oneIn": 381},
-			{"name": "Bandos boots", "oneIn": 381},
-			{"name": "Bandos hilt", "oneIn": 508},
-			{"name": "Godsword shard 1", "oneIn": 762},
-			{"name": "Godsword shard 2", "oneIn": 762},
-			{"name": "Godsword shard 3", "oneIn": 762},
-			{"name": "Pet general graardor", "oneIn": 5000, "pet": true}
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 217.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 760.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 760.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 217.0
+			},
+			{
+				"name": "Mystic robe bottom (dark)",
+				"oneIn": 171.0
+			}
 		]
 	},
 	{
-		"id": "zilyana",
-		"name": "Commander Zilyana",
+		"id": "abyssal-demon",
+		"name": "Abyssal demon",
 		"unit": "kills",
+		"npcs": [
+			"Abyssal demon"
+		],
 		"category": "BOSS",
-		"npcs": ["Commander Zilyana"],
 		"uniques": [
-			{"name": "Saradomin sword", "oneIn": 127},
-			{"name": "Saradomin's light", "oneIn": 254},
-			{"name": "Armadyl crossbow", "oneIn": 508},
-			{"name": "Saradomin hilt", "oneIn": 508},
-			{"name": "Godsword shard 1", "oneIn": 762},
-			{"name": "Godsword shard 2", "oneIn": 762},
-			{"name": "Godsword shard 3", "oneIn": 762},
-			{"name": "Pet zilyana", "oneIn": 5000, "pet": true}
+			{
+				"name": "Abyssal dagger",
+				"oneIn": 32000.0
+			},
+			{
+				"name": "Abyssal head",
+				"oneIn": 6000.0
+			},
+			{
+				"name": "Abyssal whip",
+				"oneIn": 512.0
+			}
 		]
 	},
 	{
-		"id": "kreearra",
-		"name": "Kree'arra",
+		"id": "adamant-dragon",
+		"name": "Adamant dragon",
 		"unit": "kills",
-		"category": "BOSS",
-		"npcs": ["Kree'arra"],
+		"npcs": [
+			"Adamant dragon"
+		],
+		"category": "MONSTER",
 		"uniques": [
-			{"name": "Armadyl helmet", "oneIn": 381},
-			{"name": "Armadyl chestplate", "oneIn": 381},
-			{"name": "Armadyl chainskirt", "oneIn": 381},
-			{"name": "Armadyl hilt", "oneIn": 508},
-			{"name": "Godsword shard 1", "oneIn": 762},
-			{"name": "Godsword shard 2", "oneIn": 762},
-			{"name": "Godsword shard 3", "oneIn": 762},
-			{"name": "Pet kree'arra", "oneIn": 5000, "pet": true}
+			{
+				"name": "Draconic visage",
+				"oneIn": 9000.0
+			},
+			{
+				"name": "Dragon limbs",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Dragon metal slice",
+				"oneIn": 5000.0
+			}
 		]
 	},
 	{
-		"id": "kril",
-		"name": "K'ril Tsutsaroth",
+		"id": "afflicted",
+		"name": "Afflicted",
 		"unit": "kills",
-		"category": "BOSS",
-		"npcs": ["K'ril Tsutsaroth"],
+		"npcs": [
+			"Afflicted"
+		],
+		"category": "MONSTER",
 		"uniques": [
-			{"name": "Steam battlestaff", "oneIn": 127},
-			{"name": "Zamorakian spear", "oneIn": 127},
-			{"name": "Staff of the dead", "oneIn": 508},
-			{"name": "Zamorak hilt", "oneIn": 508},
-			{"name": "Godsword shard 1", "oneIn": 762},
-			{"name": "Godsword shard 2", "oneIn": 762},
-			{"name": "Godsword shard 3", "oneIn": 762},
-			{"name": "Pet k'ril tsutsaroth", "oneIn": 5000, "pet": true}
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
 		]
 	},
 	{
-		"id": "vardorvis",
-		"name": "Vardorvis",
+		"id": "alchemical-hydra",
+		"name": "Alchemical Hydra",
 		"unit": "kills",
+		"npcs": [
+			"Alchemical Hydra"
+		],
 		"category": "BOSS",
-		"npcs": ["Vardorvis"],
 		"uniques": [
-			{"name": "Ultor vestige", "oneIn": 1088},
-			{"name": "Executioner's axe head", "oneIn": 1088},
-			{"name": "Chromium ingot", "oneIn": 362.67},
-			{"name": "Virtus mask", "oneIn": 3264},
-			{"name": "Virtus robe top", "oneIn": 3264},
-			{"name": "Virtus robe bottom", "oneIn": 3264},
-			{"name": "Butch", "oneIn": 3000, "pet": true}
+			{
+				"name": "Alchemical hydra heads",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Dragon knife",
+				"oneIn": 2001.0
+			},
+			{
+				"name": "Dragon thrownaxe",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Hydra leather",
+				"oneIn": 514.0
+			},
+			{
+				"name": "Hydra tail",
+				"oneIn": 513.0
+			},
+			{
+				"name": "Hydra's claw",
+				"oneIn": 1001.0
+			},
+			{
+				"name": "Hydra's eye",
+				"oneIn": 181.1
+			},
+			{
+				"name": "Hydra's fang",
+				"oneIn": 181.1
+			},
+			{
+				"name": "Hydra's heart",
+				"oneIn": 181.1
+			},
+			{
+				"name": "Ikkle Hydra",
+				"oneIn": 3000.0,
+				"pet": true
+			},
+			{
+				"name": "Jar of Chemicals",
+				"oneIn": 2000.0
+			}
 		]
 	},
 	{
-		"id": "duke",
-		"name": "Duke Sucellus",
+		"id": "amoxliatl",
+		"name": "Amoxliatl",
 		"unit": "kills",
+		"npcs": [
+			"Amoxliatl"
+		],
 		"category": "BOSS",
-		"npcs": ["Duke Sucellus"],
 		"uniques": [
-			{"name": "Magus vestige", "oneIn": 720},
-			{"name": "Eye of the duke", "oneIn": 720},
-			{"name": "Chromium ingot", "oneIn": 240},
-			{"name": "Virtus mask", "oneIn": 2160},
-			{"name": "Virtus robe top", "oneIn": 2160},
-			{"name": "Virtus robe bottom", "oneIn": 2160},
-			{"name": "Baron", "oneIn": 2500, "pet": true}
+			{
+				"name": "Moxi",
+				"oneIn": 3000.0,
+				"pet": true
+			}
 		]
 	},
 	{
-		"id": "leviathan",
-		"name": "The Leviathan",
+		"id": "ancient-custodian",
+		"name": "Ancient Custodian",
 		"unit": "kills",
-		"category": "BOSS",
-		"npcs": ["The Leviathan"],
+		"npcs": [
+			"Ancient Custodian"
+		],
+		"category": "MONSTER",
 		"uniques": [
-			{"name": "Venator vestige", "oneIn": 768},
-			{"name": "Leviathan's lure", "oneIn": 768},
-			{"name": "Chromium ingot", "oneIn": 256},
-			{"name": "Virtus mask", "oneIn": 2304},
-			{"name": "Virtus robe top", "oneIn": 2304},
-			{"name": "Virtus robe bottom", "oneIn": 2304},
-			{"name": "Lil'viathan", "oneIn": 2500, "pet": true}
+			{
+				"name": "Antler guard",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 144.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 504.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 504.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 144.0
+			}
 		]
 	},
 	{
-		"id": "whisperer",
-		"name": "The Whisperer",
+		"id": "ancient-wyvern",
+		"name": "Ancient Wyvern",
 		"unit": "kills",
-		"category": "BOSS",
-		"npcs": ["The Whisperer"],
+		"npcs": [
+			"Ancient Wyvern"
+		],
+		"category": "MONSTER",
 		"uniques": [
-			{"name": "Bellator vestige", "oneIn": 512},
-			{"name": "Siren's staff", "oneIn": 512},
-			{"name": "Chromium ingot", "oneIn": 170.67},
-			{"name": "Virtus mask", "oneIn": 1536},
-			{"name": "Virtus robe top", "oneIn": 1536},
-			{"name": "Virtus robe bottom", "oneIn": 1536},
-			{"name": "Wisp", "oneIn": 2000, "pet": true}
+			{
+				"name": "Granite boots",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Granite longsword",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Wyvern visage",
+				"oneIn": 10000.0
+			}
 		]
 	},
 	{
-		"id": "barrows",
-		"name": "Barrows",
-		"unit": "chests",
-		"category": "REWARD",
-		"event": "Barrows",
+		"id": "aquanite",
+		"name": "Aquanite",
+		"unit": "kills",
+		"npcs": [
+			"Aquanite"
+		],
+		"category": "MONSTER",
 		"uniques": [
-			{"name": "Ahrim's hood", "oneIn": 350.14},
-			{"name": "Ahrim's robetop", "oneIn": 350.14},
-			{"name": "Ahrim's robeskirt", "oneIn": 350.14},
-			{"name": "Ahrim's staff", "oneIn": 350.14},
-			{"name": "Dharok's helm", "oneIn": 350.14},
-			{"name": "Dharok's platebody", "oneIn": 350.14},
-			{"name": "Dharok's platelegs", "oneIn": 350.14},
-			{"name": "Dharok's greataxe", "oneIn": 350.14},
-			{"name": "Guthan's helm", "oneIn": 350.14},
-			{"name": "Guthan's platebody", "oneIn": 350.14},
-			{"name": "Guthan's chainskirt", "oneIn": 350.14},
-			{"name": "Guthan's warspear", "oneIn": 350.14},
-			{"name": "Karil's coif", "oneIn": 350.14},
-			{"name": "Karil's leathertop", "oneIn": 350.14},
-			{"name": "Karil's leatherskirt", "oneIn": 350.14},
-			{"name": "Karil's crossbow", "oneIn": 350.14},
-			{"name": "Torag's helm", "oneIn": 350.14},
-			{"name": "Torag's platebody", "oneIn": 350.14},
-			{"name": "Torag's platelegs", "oneIn": 350.14},
-			{"name": "Torag's hammers", "oneIn": 350.14},
-			{"name": "Verac's helm", "oneIn": 350.14},
-			{"name": "Verac's brassard", "oneIn": 350.14},
-			{"name": "Verac's plateskirt", "oneIn": 350.14},
-			{"name": "Verac's flail", "oneIn": 350.14}
+			{
+				"name": "Aquanite tendon",
+				"oneIn": 3500.0
+			},
+			{
+				"name": "Dragon cannonball",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "araxxor",
+		"name": "Araxxor",
+		"unit": "kills",
+		"npcs": [
+			"Araxxor"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Araxyte fang",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Araxyte head",
+				"oneIn": 250.0
+			},
+			{
+				"name": "Jar of Venom",
+				"oneIn": 1500.0
+			},
+			{
+				"name": "Nid",
+				"oneIn": 3000.0,
+				"pet": true
+			},
+			{
+				"name": "Noxious blade",
+				"oneIn": 200.0
+			},
+			{
+				"name": "Noxious point",
+				"oneIn": 200.0
+			},
+			{
+				"name": "Noxious pommel",
+				"oneIn": 200.0
+			}
+		]
+	},
+	{
+		"id": "araxyte",
+		"name": "Araxyte",
+		"unit": "kills",
+		"npcs": [
+			"Araxyte"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Aranea boots",
+				"oneIn": 4000.0
+			},
+			{
+				"name": "Araxyte head",
+				"oneIn": 2000.0
+			}
+		]
+	},
+	{
+		"id": "armadylean-guard",
+		"name": "Armadylean guard",
+		"unit": "kills",
+		"npcs": [
+			"Armadylean guard"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Armadyl helmet",
+				"oneIn": 2000000.0
+			},
+			{
+				"name": "Bandos boots",
+				"oneIn": 2000000.0
+			}
+		]
+	},
+	{
+		"id": "armoured-kraken",
+		"name": "Armoured kraken",
+		"unit": "kills",
+		"npcs": [
+			"Armoured kraken"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Bottled storm",
+				"oneIn": 500.0
+			},
+			{
+				"name": "Dragon metal sheet",
+				"oneIn": 135.0
+			},
+			{
+				"name": "Inky paint",
+				"oneIn": 2000.0
+			}
+		]
+	},
+	{
+		"id": "armoured-zombie-defender-of-varrock",
+		"name": "Armoured zombie (Defender of Varrock)",
+		"unit": "kills",
+		"npcs": [
+			"Armoured zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "armoured-zombie-zemouregals-base",
+		"name": "Armoured zombie (Zemouregal's Base)",
+		"unit": "kills",
+		"npcs": [
+			"Armoured zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Broken zombie axe",
+				"oneIn": 800.0
+			},
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "armoured-zombie-zemouregals-fort",
+		"name": "Armoured zombie (Zemouregal's Fort)",
+		"unit": "kills",
+		"npcs": [
+			"Armoured zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Broken zombie axe",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Broken zombie helmet",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "artio",
+		"name": "Artio",
+		"unit": "kills",
+		"npcs": [
+			"Artio"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Callisto cub",
+				"oneIn": 2800.0,
+				"pet": true
+			},
+			{
+				"name": "Claws of Callisto",
+				"oneIn": 618.0
+			},
+			{
+				"name": "Dragon 2h sword",
+				"oneIn": 358.0
+			},
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 358.0
+			},
+			{
+				"name": "Tyrannical ring",
+				"oneIn": 716.0
+			},
+			{
+				"name": "Voidwaker hilt",
+				"oneIn": 912.0
+			}
+		]
+	},
+	{
+		"id": "balfrug-kreeyath",
+		"name": "Balfrug Kreeyath",
+		"unit": "kills",
+		"npcs": [
+			"Balfrug Kreeyath"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Zamorakian spear",
+				"oneIn": 5376.33
+			}
+		]
+	},
+	{
+		"id": "bandosian-guard",
+		"name": "Bandosian guard",
+		"unit": "kills",
+		"npcs": [
+			"Bandosian guard"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Armadyl helmet",
+				"oneIn": 2000000.0
+			},
+			{
+				"name": "Bandos boots",
+				"oneIn": 2000000.0
+			}
+		]
+	},
+	{
+		"id": "banshee",
+		"name": "Banshee",
+		"unit": "kills",
+		"npcs": [
+			"Banshee"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic gloves (dark)",
+				"oneIn": 512.0
+			}
 		]
 	},
 	{
@@ -200,13 +527,11287 @@
 		"unit": "deposits",
 		"category": "SKILLING",
 		"uniques": [
-			{"name": "Imcando hammer (broken)", "oneIn": 300},
-			{"name": "Barronite head", "oneIn": 200},
-			{"name": "Ancient globe", "oneIn": 350},
-			{"name": "Ancient ledger", "oneIn": 350},
-			{"name": "Ancient astroscope", "oneIn": 350},
-			{"name": "Ancient treatise", "oneIn": 350},
-			{"name": "Ancient carcanet", "oneIn": 350}
+			{
+				"name": "Ancient astroscope",
+				"oneIn": 350.0
+			},
+			{
+				"name": "Ancient carcanet",
+				"oneIn": 350.0
+			},
+			{
+				"name": "Ancient globe",
+				"oneIn": 350.0
+			},
+			{
+				"name": "Ancient ledger",
+				"oneIn": 350.0
+			},
+			{
+				"name": "Ancient treatise",
+				"oneIn": 350.0
+			},
+			{
+				"name": "Barronite head",
+				"oneIn": 200.0
+			},
+			{
+				"name": "Imcando hammer (broken)",
+				"oneIn": 300.0,
+				"logName": "Imcando hammer"
+			}
+		]
+	},
+	{
+		"id": "basilisk",
+		"name": "Basilisk",
+		"unit": "kills",
+		"npcs": [
+			"Basilisk"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Basilisk head",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Mystic hat (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "basilisk-knight",
+		"name": "Basilisk Knight",
+		"unit": "kills",
+		"npcs": [
+			"Basilisk Knight"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Basilisk head",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Basilisk jaw",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Mystic hat (light)",
+				"oneIn": 256.0
+			}
+		]
+	},
+	{
+		"id": "basilisk-sentinel",
+		"name": "Basilisk Sentinel",
+		"unit": "kills",
+		"npcs": [
+			"Basilisk Sentinel"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Basilisk head",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Basilisk jaw",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 217.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 760.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 760.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 217.0
+			},
+			{
+				"name": "Mystic hat (light)",
+				"oneIn": 256.0
+			}
+		]
+	},
+	{
+		"id": "black-chest-black",
+		"name": "Black Chest (black)",
+		"unit": "chests",
+		"event": "Black key black",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 372.2
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 372.2
+			}
+		]
+	},
+	{
+		"id": "black-chest-brown",
+		"name": "Black Chest (brown)",
+		"unit": "chests",
+		"event": "Black key brown",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 376.07
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 376.07
+			}
+		]
+	},
+	{
+		"id": "black-chest-crimson",
+		"name": "Black Chest (crimson)",
+		"unit": "chests",
+		"event": "Black key crimson",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 374.13
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 374.13
+			}
+		]
+	},
+	{
+		"id": "black-chest-purple",
+		"name": "Black Chest (purple)",
+		"unit": "chests",
+		"event": "Black key purple",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 370.28
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 370.28
+			}
+		]
+	},
+	{
+		"id": "black-chest-red",
+		"name": "Black Chest (red)",
+		"unit": "chests",
+		"event": "Black key red",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 378.0
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 378.0
+			}
+		]
+	},
+	{
+		"id": "black-knight-titan",
+		"name": "Black Knight Titan",
+		"unit": "kills",
+		"npcs": [
+			"Black Knight Titan"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Giant key",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "black-dragon",
+		"name": "Black dragon",
+		"unit": "kills",
+		"npcs": [
+			"Black dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "blood-reaver",
+		"name": "Blood Reaver",
+		"unit": "kills",
+		"npcs": [
+			"Blood Reaver"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ancient ceremonial boots",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial gloves",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial legs",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial mask",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial top",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Nihil shard",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "blood-starved-venator",
+		"name": "Blood-starved venator",
+		"unit": "kills",
+		"npcs": [
+			"Blood-starved venator"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 153.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 536.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 536.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 153.0
+			}
+		]
+	},
+	{
+		"id": "bloodveld",
+		"name": "Bloodveld",
+		"unit": "kills",
+		"npcs": [
+			"Bloodveld"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Black boots",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "body-golem",
+		"name": "Body Golem",
+		"unit": "kills",
+		"npcs": [
+			"Body Golem",
+			"Rubble"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Barronite guard",
+				"oneIn": 250.0
+			}
+		]
+	},
+	{
+		"id": "branda-the-fire-queen",
+		"name": "Branda the Fire Queen",
+		"unit": "kills",
+		"npcs": [
+			"Branda the Fire Queen"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Bran",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "bree",
+		"name": "Bree",
+		"unit": "kills",
+		"npcs": [
+			"Bree"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Saradomin sword",
+				"oneIn": 5376.33
+			}
+		]
+	},
+	{
+		"id": "brimstone-chest",
+		"name": "Brimstone chest",
+		"unit": "chests",
+		"event": "Brimstone Chest",
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Broken dragon hasta",
+				"oneIn": 200.0
+			},
+			{
+				"name": "Mystic boots (dusk)",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Mystic gloves (dusk)",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Mystic hat (dusk)",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Mystic robe bottom (dusk)",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Mystic robe top (dusk)",
+				"oneIn": 1000.0
+			}
+		]
+	},
+	{
+		"id": "brine-rat",
+		"name": "Brine rat",
+		"unit": "kills",
+		"npcs": [
+			"Brine rat"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Brine sabre",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "brutal-black-dragon",
+		"name": "Brutal black dragon",
+		"unit": "kills",
+		"npcs": [
+			"Brutal black dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "brutal-blue-dragon",
+		"name": "Brutal blue dragon",
+		"unit": "kills",
+		"npcs": [
+			"Brutal blue dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "brutal-red-dragon",
+		"name": "Brutal red dragon",
+		"unit": "kills",
+		"npcs": [
+			"Brutal red dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "brutus",
+		"name": "Brutus",
+		"unit": "kills",
+		"npcs": [
+			"Bull",
+			"Brutus"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Beef",
+				"oneIn": 1000.0,
+				"pet": true
+			},
+			{
+				"name": "Cow slippers",
+				"oneIn": 150.0
+			}
+		]
+	},
+	{
+		"id": "bryophyta",
+		"name": "Bryophyta",
+		"unit": "kills",
+		"npcs": [
+			"Bryophyta"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "callisto",
+		"name": "Callisto",
+		"unit": "kills",
+		"npcs": [
+			"Callisto"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Callisto cub",
+				"oneIn": 1500.0,
+				"pet": true
+			},
+			{
+				"name": "Claws of Callisto",
+				"oneIn": 196.0
+			},
+			{
+				"name": "Dragon 2h sword",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Tyrannical ring",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Voidwaker hilt",
+				"oneIn": 360.0
+			}
+		]
+	},
+	{
+		"id": "calvarion",
+		"name": "Calvar'ion",
+		"unit": "kills",
+		"npcs": [
+			"Calvar'ion"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon 2h sword",
+				"oneIn": 358.0
+			},
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 358.0
+			},
+			{
+				"name": "Ring of the gods",
+				"oneIn": 716.0
+			},
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Skull of Vet'ion",
+				"oneIn": 618.0
+			},
+			{
+				"name": "Vet'ion Jr.",
+				"oneIn": 2800.0,
+				"pet": true
+			},
+			{
+				"name": "Voidwaker blade",
+				"oneIn": 912.0
+			}
+		]
+	},
+	{
+		"id": "cave-abomination",
+		"name": "Cave abomination",
+		"unit": "kills",
+		"npcs": [
+			"Cave abomination"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Black mask (10)",
+				"oneIn": 171.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 784.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 784.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 224.0
+			}
+		]
+	},
+	{
+		"id": "cave-crawler",
+		"name": "Cave crawler",
+		"unit": "kills",
+		"npcs": [
+			"Cave crawler"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Bronze boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Frozen tear",
+				"oneIn": 134.0
+			}
+		]
+	},
+	{
+		"id": "cave-goblin-monster",
+		"name": "Cave goblin (monster)",
+		"unit": "kills",
+		"npcs": [
+			"Cave goblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "cave-goblin-guard",
+		"name": "Cave goblin guard",
+		"unit": "kills",
+		"npcs": [
+			"Cave goblin guard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "cave-horror",
+		"name": "Cave horror",
+		"unit": "kills",
+		"npcs": [
+			"Cave horror"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Black mask (10)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "cave-kraken",
+		"name": "Cave kraken",
+		"unit": "kills",
+		"npcs": [
+			"Cave kraken",
+			"Whirlpool"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Kraken tentacle",
+				"oneIn": 1200.0
+			},
+			{
+				"name": "Uncharged trident",
+				"oneIn": 200.0
+			}
+		]
+	},
+	{
+		"id": "cave-slime",
+		"name": "Cave slime",
+		"unit": "kills",
+		"npcs": [
+			"Cave slime"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Iron boots",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "cerberus",
+		"name": "Cerberus",
+		"unit": "kills",
+		"npcs": [
+			"Cerberus"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Eternal crystal",
+				"oneIn": 520.0
+			},
+			{
+				"name": "Hellpuppy",
+				"oneIn": 3000.0,
+				"pet": true
+			},
+			{
+				"name": "Jar of Souls",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Pegasian crystal",
+				"oneIn": 520.0
+			},
+			{
+				"name": "Primordial crystal",
+				"oneIn": 520.0
+			},
+			{
+				"name": "Smouldering stone",
+				"oneIn": 520.0
+			}
+		]
+	},
+	{
+		"id": "chaos-elemental",
+		"name": "Chaos Elemental",
+		"unit": "kills",
+		"npcs": [
+			"Chaos Elemental"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Pet chaos elemental",
+				"oneIn": 300.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "chaos-fanatic",
+		"name": "Chaos Fanatic",
+		"unit": "kills",
+		"npcs": [
+			"Chaos Fanatic"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Malediction shard 1",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Odium shard 1",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Pet chaos elemental",
+				"oneIn": 1000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "chaos-golem",
+		"name": "Chaos Golem",
+		"unit": "kills",
+		"npcs": [
+			"Chaos Golem",
+			"Rubble"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Barronite guard",
+				"oneIn": 150.0
+			}
+		]
+	},
+	{
+		"id": "chasm-crawler",
+		"name": "Chasm Crawler",
+		"unit": "kills",
+		"npcs": [
+			"Chasm Crawler"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 382.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1336.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1336.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 382.0
+			}
+		]
+	},
+	{
+		"id": "barrows",
+		"name": "Barrows",
+		"unit": "chests",
+		"event": "Barrows",
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Ahrim's hood",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Ahrim's robeskirt",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Ahrim's robetop",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Ahrim's staff",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Dharok's greataxe",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Dharok's helm",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Dharok's platebody",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Dharok's platelegs",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Guthan's chainskirt",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Guthan's helm",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Guthan's platebody",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Guthan's warspear",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Karil's coif",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Karil's crossbow",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Karil's leatherskirt",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Karil's leathertop",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Torag's hammers",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Torag's helm",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Torag's platebody",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Torag's platelegs",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Verac's brassard",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Verac's flail",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Verac's helm",
+				"oneIn": 350.14
+			},
+			{
+				"name": "Verac's plateskirt",
+				"oneIn": 350.14
+			}
+		]
+	},
+	{
+		"id": "choke-devil",
+		"name": "Choke devil",
+		"unit": "kills",
+		"npcs": [
+			"Choke devil"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dragon chainbody",
+				"oneIn": 10923.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 169.36
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 680.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 680.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 194.0
+			}
+		]
+	},
+	{
+		"id": "chompy-bird",
+		"name": "Chompy bird",
+		"unit": "kills",
+		"npcs": [
+			"Chompy bird"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Chompy chick",
+				"oneIn": 500.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "cockathrice",
+		"name": "Cockathrice",
+		"unit": "kills",
+		"npcs": [
+			"Cockathrice"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Cockatrice head",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 341.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1192.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1192.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 341.0
+			},
+			{
+				"name": "Mystic boots (light)",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "cockatrice",
+		"name": "Cockatrice",
+		"unit": "kills",
+		"npcs": [
+			"Cockatrice"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Cockatrice head",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Iron boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Mystic boots (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "colossal-hydra",
+		"name": "Colossal Hydra",
+		"unit": "kills",
+		"npcs": [
+			"Colossal Hydra"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon knife",
+				"oneIn": 2001.0
+			},
+			{
+				"name": "Dragon thrownaxe",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 160.0
+			},
+			{
+				"name": "Hydra tail",
+				"oneIn": 1001.0
+			},
+			{
+				"name": "Hydra's eye",
+				"oneIn": 360.72
+			},
+			{
+				"name": "Hydra's fang",
+				"oneIn": 360.72
+			},
+			{
+				"name": "Hydra's heart",
+				"oneIn": 360.72
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 160.0
+			}
+		]
+	},
+	{
+		"id": "commander-zilyana",
+		"name": "Commander Zilyana",
+		"unit": "kills",
+		"npcs": [
+			"Commander Zilyana"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Armadyl crossbow",
+				"oneIn": 508.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Pet Zilyana",
+				"oneIn": 5000.0,
+				"pet": true
+			},
+			{
+				"name": "Saradomin hilt",
+				"oneIn": 508.0
+			},
+			{
+				"name": "Saradomin sword",
+				"oneIn": 127.0
+			},
+			{
+				"name": "Saradomin's light",
+				"oneIn": 254.0
+			}
+		]
+	},
+	{
+		"id": "corporeal-beast",
+		"name": "Corporeal Beast",
+		"unit": "kills",
+		"npcs": [
+			"Corporeal Beast"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Arcane sigil",
+				"oneIn": 1365.0
+			},
+			{
+				"name": "Elysian sigil",
+				"oneIn": 4095.0
+			},
+			{
+				"name": "Holy elixir",
+				"oneIn": 170.67
+			},
+			{
+				"name": "Jar of Spirits",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Pet dark core",
+				"oneIn": 5000.0,
+				"pet": true
+			},
+			{
+				"name": "Spectral sigil",
+				"oneIn": 1365.0
+			}
+		]
+	},
+	{
+		"id": "crawling-hand",
+		"name": "Crawling Hand",
+		"unit": "kills",
+		"npcs": [
+			"Crawling Hand"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Crawling hand (item)",
+				"oneIn": 500.0
+			}
+		]
+	},
+	{
+		"id": "crazy-archaeologist",
+		"name": "Crazy archaeologist",
+		"unit": "kills",
+		"npcs": [
+			"Crazy archaeologist"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Fedora",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Malediction shard 2",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Odium shard 2",
+				"oneIn": 256.0
+			}
+		]
+	},
+	{
+		"id": "cruor",
+		"name": "Cruor",
+		"unit": "kills",
+		"npcs": [
+			"Cruor"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ancient ceremonial boots",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial gloves",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial legs",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial mask",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial top",
+				"oneIn": 1000.0
+			}
+		]
+	},
+	{
+		"id": "crushing-hand",
+		"name": "Crushing hand",
+		"unit": "kills",
+		"npcs": [
+			"Crushing hand"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Crawling hand (item)",
+				"oneIn": 500.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 393.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1376.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1376.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 393.0
+			}
+		]
+	},
+	{
+		"id": "crystal-impling",
+		"name": "Crystal impling",
+		"unit": "kills",
+		"npcs": [
+			"Crystal impling"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Elven signet",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "cyclops-ardougne-zoo",
+		"name": "Cyclops (Ardougne Zoo)",
+		"unit": "kills",
+		"npcs": [
+			"Cyclops"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Giant key",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "dagannoth-prime",
+		"name": "Dagannoth Prime",
+		"unit": "kills",
+		"npcs": [
+			"Dagannoth Prime"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon axe",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Mud battlestaff",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Pet Dagannoth Prime",
+				"oneIn": 5000.0,
+				"pet": true
+			},
+			{
+				"name": "Seers ring",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "dagannoth-rex",
+		"name": "Dagannoth Rex",
+		"unit": "kills",
+		"npcs": [
+			"Dagannoth Rex"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Berserker ring",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Dragon axe",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Pet Dagannoth Rex",
+				"oneIn": 5000.0,
+				"pet": true
+			},
+			{
+				"name": "Warrior ring",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "dagannoth-supreme",
+		"name": "Dagannoth Supreme",
+		"unit": "kills",
+		"npcs": [
+			"Dagannoth Supreme"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Archers ring",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Dragon axe",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Pet Dagannoth Supreme",
+				"oneIn": 5000.0,
+				"pet": true
+			},
+			{
+				"name": "Seercull",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "dark-beast",
+		"name": "Dark beast",
+		"unit": "kills",
+		"npcs": [
+			"Dark beast"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dark bow",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "demonic-brutus",
+		"name": "Demonic Brutus",
+		"unit": "kills",
+		"npcs": [
+			"Demonic Brutus"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Beef",
+				"oneIn": 400.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "demonic-gorilla",
+		"name": "Demonic gorilla",
+		"unit": "kills",
+		"npcs": [
+			"Demonic gorilla"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ballista limbs",
+				"oneIn": 500.0
+			},
+			{
+				"name": "Ballista spring",
+				"oneIn": 500.0
+			},
+			{
+				"name": "Heavy frame",
+				"oneIn": 1500.0
+			},
+			{
+				"name": "Light frame",
+				"oneIn": 750.0
+			},
+			{
+				"name": "Monkey tail",
+				"oneIn": 1500.0
+			},
+			{
+				"name": "Zenyte shard",
+				"oneIn": 300.0
+			}
+		]
+	},
+	{
+		"id": "desert-lizard",
+		"name": "Desert Lizard",
+		"unit": "kills",
+		"npcs": [
+			"Desert Lizard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic gloves (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "deviant-spectre",
+		"name": "Deviant spectre",
+		"unit": "kills",
+		"npcs": [
+			"Deviant spectre"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic robe bottom (dark)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "dire-gryphon",
+		"name": "Dire gryphon",
+		"unit": "kills",
+		"npcs": [
+			"Dire gryphon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 254.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 888.0
+			},
+			{
+				"name": "Horn of Plenty (empty)",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 888.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 254.0
+			}
+		]
+	},
+	{
+		"id": "dolphin",
+		"name": "Dolphin",
+		"unit": "kills",
+		"npcs": [
+			"Dolphin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Echo pearl",
+				"oneIn": 1200.0
+			}
+		]
+	},
+	{
+		"id": "doom-of-mokhaiotl",
+		"name": "Doom of Mokhaiotl",
+		"unit": "chests",
+		"event": "Doom of Mokhaiotl",
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Avernic treads",
+				"oneIn": 1350.0
+			},
+			{
+				"name": "Dom",
+				"oneIn": 1000.0,
+				"pet": true
+			},
+			{
+				"name": "Eye of Ayak (uncharged)",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Mokhaiotl cloth",
+				"oneIn": 2500.0
+			}
+		]
+	},
+	{
+		"id": "drake",
+		"name": "Drake",
+		"unit": "kills",
+		"npcs": [
+			"Drake"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon knife",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Dragon thrownaxe",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Drake's claw",
+				"oneIn": 2560.0
+			},
+			{
+				"name": "Drake's tooth",
+				"oneIn": 2560.0
+			}
+		]
+	},
+	{
+		"id": "dreadborn-araxyte",
+		"name": "Dreadborn Araxyte",
+		"unit": "kills",
+		"npcs": [
+			"Dreadborn Araxyte"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Aranea boots",
+				"oneIn": 133.67
+			},
+			{
+				"name": "Araxyte head",
+				"oneIn": 667.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 224.0
+			}
+		]
+	},
+	{
+		"id": "duke-sucellus",
+		"name": "Duke Sucellus",
+		"unit": "kills",
+		"npcs": [
+			"Duke Sucellus"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Baron",
+				"oneIn": 2500.0,
+				"pet": true
+			},
+			{
+				"name": "Chromium ingot",
+				"oneIn": 240.0
+			},
+			{
+				"name": "Eye of the Duke",
+				"oneIn": 720.0
+			},
+			{
+				"name": "Ice quartz",
+				"oneIn": 206.6
+			},
+			{
+				"name": "Magus vestige",
+				"oneIn": 720.0
+			},
+			{
+				"name": "Virtus mask",
+				"oneIn": 2160.0
+			},
+			{
+				"name": "Virtus robe bottom",
+				"oneIn": 2160.0
+			},
+			{
+				"name": "Virtus robe top",
+				"oneIn": 2160.0
+			}
+		]
+	},
+	{
+		"id": "dust-devil",
+		"name": "Dust devil",
+		"unit": "kills",
+		"npcs": [
+			"Dust devil"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon chainbody",
+				"oneIn": 32768.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 4000.0
+			}
+		]
+	},
+	{
+		"id": "earth-warrior",
+		"name": "Earth warrior",
+		"unit": "kills",
+		"npcs": [
+			"Earth warrior"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Earth warrior champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "earthen-nagua",
+		"name": "Earthen Nagua",
+		"unit": "kills",
+		"npcs": [
+			"Earthen Nagua"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Earthbound tecpatl",
+				"oneIn": 400.0
+			}
+		]
+	},
+	{
+		"id": "elder-chaos-druid",
+		"name": "Elder Chaos druid",
+		"unit": "kills",
+		"npcs": [
+			"Elder Chaos druid"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Elder chaos hood",
+				"oneIn": 1419.0
+			},
+			{
+				"name": "Elder chaos robe",
+				"oneIn": 1419.0
+			},
+			{
+				"name": "Elder chaos top",
+				"oneIn": 1419.0
+			}
+		]
+	},
+	{
+		"id": "elder-aquanite",
+		"name": "Elder aquanite",
+		"unit": "kills",
+		"npcs": [
+			"Elder aquanite"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Aquanite tendon",
+				"oneIn": 250.33
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 135.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 472.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 472.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 135.0
+			}
+		]
+	},
+	{
+		"id": "elder-custodian-stalker",
+		"name": "Elder custodian stalker",
+		"unit": "kills",
+		"npcs": [
+			"Elder custodian stalker"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Antler guard",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Huasca seed",
+				"oneIn": 124.0
+			}
+		]
+	},
+	{
+		"id": "eldric-the-ice-king",
+		"name": "Eldric the Ice King",
+		"unit": "kills",
+		"npcs": [
+			"Eldric the Ice King"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Bran",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "elven-crystal-chest",
+		"name": "Elven Crystal Chest",
+		"unit": "chests",
+		"event": "Elven Crystal Chest",
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dragonstone boots",
+				"oneIn": 2500.0
+			},
+			{
+				"name": "Dragonstone full helm",
+				"oneIn": 2500.0
+			},
+			{
+				"name": "Dragonstone gauntlets",
+				"oneIn": 2500.0
+			},
+			{
+				"name": "Dragonstone platebody",
+				"oneIn": 2500.0
+			},
+			{
+				"name": "Dragonstone platelegs",
+				"oneIn": 2500.0
+			},
+			{
+				"name": "Uncut onyx",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "experiment-no-2",
+		"name": "Experiment No.2",
+		"unit": "kills",
+		"npcs": [
+			"Experiment No.2"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Mole claw",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "fire-giant",
+		"name": "Fire giant",
+		"unit": "kills",
+		"npcs": [
+			"Fire giant"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "fishing-trawler",
+		"name": "Fishing Trawler",
+		"unit": "trips",
+		"event": "Fishing Trawler",
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Heron",
+				"oneIn": 5000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "flaming-pyrelord",
+		"name": "Flaming pyrelord",
+		"unit": "kills",
+		"npcs": [
+			"Flaming pyrelord"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 327.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1144.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1144.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 327.0
+			}
+		]
+	},
+	{
+		"id": "flawed-golem",
+		"name": "Flawed Golem",
+		"unit": "kills",
+		"npcs": [
+			"Flawed Golem",
+			"Rubble"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Barronite guard",
+				"oneIn": 800.0
+			}
+		]
+	},
+	{
+		"id": "flight-kilisa",
+		"name": "Flight Kilisa",
+		"unit": "kills",
+		"npcs": [
+			"Flight Kilisa"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Armadyl chainskirt",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Armadyl chestplate",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Armadyl helmet",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			}
+		]
+	},
+	{
+		"id": "flockleader-geerin",
+		"name": "Flockleader Geerin",
+		"unit": "kills",
+		"npcs": [
+			"Flockleader Geerin"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Armadyl chainskirt",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Armadyl chestplate",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Armadyl helmet",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			}
+		]
+	},
+	{
+		"id": "frost-nagua",
+		"name": "Frost Nagua",
+		"unit": "kills",
+		"npcs": [
+			"Frost Nagua"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Glacial temotli",
+				"oneIn": 500.0
+			}
+		]
+	},
+	{
+		"id": "frost-dragon",
+		"name": "Frost dragon",
+		"unit": "kills",
+		"npcs": [
+			"Frost dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "fumus",
+		"name": "Fumus",
+		"unit": "kills",
+		"npcs": [
+			"Fumus"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ancient ceremonial boots",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial gloves",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial legs",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial mask",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial top",
+				"oneIn": 1000.0
+			}
+		]
+	},
+	{
+		"id": "gargoyle",
+		"name": "Gargoyle",
+		"unit": "kills",
+		"npcs": [
+			"Gargoyle"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Adamant boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Granite maul",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Mystic robe top (dark)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "general-graardor",
+		"name": "General Graardor",
+		"unit": "kills",
+		"npcs": [
+			"General Graardor"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Bandos boots",
+				"oneIn": 381.0
+			},
+			{
+				"name": "Bandos chestplate",
+				"oneIn": 381.0
+			},
+			{
+				"name": "Bandos hilt",
+				"oneIn": 508.0
+			},
+			{
+				"name": "Bandos tassets",
+				"oneIn": 381.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Pet General Graardor",
+				"oneIn": 5000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "ghoul",
+		"name": "Ghoul",
+		"unit": "kills",
+		"npcs": [
+			"Ghoul"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ghoul champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "giant-mole",
+		"name": "Giant Mole",
+		"unit": "kills",
+		"npcs": [
+			"Giant Mole"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Baby Mole",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "giant-rockslug",
+		"name": "Giant rockslug",
+		"unit": "kills",
+		"npcs": [
+			"Giant rockslug"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 354.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1240.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1240.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 354.0
+			},
+			{
+				"name": "Mystic gloves (light)",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "giant-skeleton-shadow-dungeon",
+		"name": "Giant skeleton (Shadow Dungeon)",
+		"unit": "kills",
+		"npcs": [
+			"Giant skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "giant-skeleton-tarns-lair",
+		"name": "Giant skeleton (Tarn's Lair)",
+		"unit": "kills",
+		"npcs": [
+			"Giant skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "glacies",
+		"name": "Glacies",
+		"unit": "kills",
+		"npcs": [
+			"Glacies"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ancient ceremonial boots",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial gloves",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial legs",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial mask",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial top",
+				"oneIn": 1000.0
+			}
+		]
+	},
+	{
+		"id": "goblin",
+		"name": "Goblin",
+		"unit": "kills",
+		"npcs": [
+			"Goblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "goblin-goblin-village",
+		"name": "Goblin (Goblin Village)",
+		"unit": "kills",
+		"npcs": [
+			"Goblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "goblin-god-wars-dungeon",
+		"name": "Goblin (God Wars Dungeon)",
+		"unit": "kills",
+		"npcs": [
+			"Goblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "goblin-vault-of-war",
+		"name": "Goblin (Vault of War)",
+		"unit": "kills",
+		"npcs": [
+			"Goblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "goblin-guard",
+		"name": "Goblin guard",
+		"unit": "kills",
+		"npcs": [
+			"Goblin guard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "gold-chest-black",
+		"name": "Gold Chest (black)",
+		"unit": "chests",
+		"event": "Gold key black",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 103.73
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 103.73
+			},
+			{
+				"name": "Zealot's boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's helm",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe bottom",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe top",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "gold-chest-brown",
+		"name": "Gold Chest (brown)",
+		"unit": "chests",
+		"event": "Gold key brown",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 107.73
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 107.73
+			},
+			{
+				"name": "Zealot's boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's helm",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe bottom",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe top",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "gold-chest-crimson",
+		"name": "Gold Chest (crimson)",
+		"unit": "chests",
+		"event": "Gold key crimson",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 105.73
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 105.73
+			},
+			{
+				"name": "Zealot's boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's helm",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe bottom",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe top",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "gold-chest-purple",
+		"name": "Gold Chest (purple)",
+		"unit": "chests",
+		"event": "Gold key purple",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 101.72
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 101.72
+			},
+			{
+				"name": "Zealot's boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's helm",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe bottom",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe top",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "gold-chest-red",
+		"name": "Gold Chest (red)",
+		"unit": "chests",
+		"event": "Gold key red",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 109.74
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 109.74
+			},
+			{
+				"name": "Zealot's boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's helm",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe bottom",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Zealot's robe top",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "great-white-shark",
+		"name": "Great white shark",
+		"unit": "kills",
+		"npcs": [
+			"Great white shark"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Broken dragon hook",
+				"oneIn": 500.0
+			},
+			{
+				"name": "Dragon metal sheet",
+				"oneIn": 180.0
+			}
+		]
+	},
+	{
+		"id": "greater-nechryael",
+		"name": "Greater Nechryael",
+		"unit": "kills",
+		"npcs": [
+			"Greater Nechryael"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Rune boots",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "greater-skeleton-hellhound-calvarion",
+		"name": "Greater Skeleton Hellhound (Calvar'ion)",
+		"unit": "kills",
+		"npcs": [
+			"Greater Skeleton Hellhound"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "greater-skeleton-hellhound-vetion",
+		"name": "Greater Skeleton Hellhound (Vet'ion)",
+		"unit": "kills",
+		"npcs": [
+			"Greater Skeleton Hellhound"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "greater-abyssal-demon",
+		"name": "Greater abyssal demon",
+		"unit": "kills",
+		"npcs": [
+			"Greater abyssal demon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Abyssal dagger",
+				"oneIn": 10667.0
+			},
+			{
+				"name": "Abyssal head",
+				"oneIn": 6000.0
+			},
+			{
+				"name": "Abyssal whip",
+				"oneIn": 171.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 101.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 352.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 352.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 101.0
+			}
+		]
+	},
+	{
+		"id": "grimy-lizard",
+		"name": "Grimy Lizard",
+		"unit": "kills",
+		"npcs": [
+			"Grimy Lizard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic gloves (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "grotesque-guardians",
+		"name": "Grotesque Guardians",
+		"unit": "kills",
+		"npcs": [
+			"Dusk"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Black tourmaline core",
+				"oneIn": 500.25
+			},
+			{
+				"name": "Granite gloves",
+				"oneIn": 250.25
+			},
+			{
+				"name": "Granite hammer",
+				"oneIn": 375.25
+			},
+			{
+				"name": "Granite maul",
+				"oneIn": 125.25
+			},
+			{
+				"name": "Granite ring",
+				"oneIn": 250.25
+			},
+			{
+				"name": "Jar of Stone",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Noon",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "growler",
+		"name": "Growler",
+		"unit": "kills",
+		"npcs": [
+			"Growler"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Saradomin sword",
+				"oneIn": 5376.33
+			}
+		]
+	},
+	{
+		"id": "gryphon",
+		"name": "Gryphon",
+		"unit": "kills",
+		"npcs": [
+			"Gryphon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Horn of Plenty (empty)",
+				"oneIn": 2500.0
+			}
+		]
+	},
+	{
+		"id": "guard-cave-goblin",
+		"name": "Guard (Cave goblin)",
+		"unit": "kills",
+		"npcs": [
+			"Guard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "guard-prifddinas",
+		"name": "Guard (Prifddinas)",
+		"unit": "kills",
+		"npcs": [
+			"Guard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Enhanced crystal teleport seed",
+				"oneIn": 1024.0
+			}
+		]
+	},
+	{
+		"id": "guardian-drake",
+		"name": "Guardian Drake",
+		"unit": "kills",
+		"npcs": [
+			"Guardian Drake"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dragon knife",
+				"oneIn": 667.0
+			},
+			{
+				"name": "Dragon thrownaxe",
+				"oneIn": 667.0
+			},
+			{
+				"name": "Drake's claw",
+				"oneIn": 171.0
+			},
+			{
+				"name": "Drake's tooth",
+				"oneIn": 171.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 105.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 368.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 368.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 105.0
+			}
+		]
+	},
+	{
+		"id": "harpie-bug-swarm",
+		"name": "Harpie Bug Swarm",
+		"unit": "kills",
+		"npcs": [
+			"Harpie Bug Swarm"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Steel boots",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "hellhound",
+		"name": "Hellhound",
+		"unit": "kills",
+		"npcs": [
+			"Hellhound"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Smouldering stone",
+				"oneIn": 32768.0
+			}
+		]
+	},
+	{
+		"id": "hespori",
+		"name": "Hespori",
+		"unit": "kills",
+		"npcs": [
+			"Hespori"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Tangleroot",
+				"oneIn": 5375.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "hill-giant",
+		"name": "Hill Giant",
+		"unit": "kills",
+		"npcs": [
+			"Hill Giant"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Giant key",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "hobgoblin",
+		"name": "Hobgoblin",
+		"unit": "kills",
+		"npcs": [
+			"Hobgoblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Hobgoblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "hydra",
+		"name": "Hydra",
+		"unit": "kills",
+		"npcs": [
+			"Hydra"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon knife",
+				"oneIn": 10001.0
+			},
+			{
+				"name": "Dragon thrownaxe",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Hydra tail",
+				"oneIn": 5001.0
+			},
+			{
+				"name": "Hydra's eye",
+				"oneIn": 1800.72
+			},
+			{
+				"name": "Hydra's fang",
+				"oneIn": 1800.72
+			},
+			{
+				"name": "Hydra's heart",
+				"oneIn": 1800.72
+			}
+		]
+	},
+	{
+		"id": "ice-giant",
+		"name": "Ice giant",
+		"unit": "kills",
+		"npcs": [
+			"Ice giant"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "icefiend",
+		"name": "Icefiend",
+		"unit": "kills",
+		"npcs": [
+			"Icefiend"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Frozen tear",
+				"oneIn": 150.0
+			}
+		]
+	},
+	{
+		"id": "imp",
+		"name": "Imp",
+		"unit": "kills",
+		"npcs": [
+			"Imp"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Imp champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "infernal-mage",
+		"name": "Infernal Mage",
+		"unit": "kills",
+		"npcs": [
+			"Infernal Mage"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic boots (dark)",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Mystic hat (dark)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "infernal-pyrelord",
+		"name": "Infernal pyrelord",
+		"unit": "kills",
+		"npcs": [
+			"Infernal pyrelord"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 327.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1144.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1144.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 327.0
+			}
+		]
+	},
+	{
+		"id": "insatiable-bloodveld",
+		"name": "Insatiable Bloodveld",
+		"unit": "kills",
+		"npcs": [
+			"Insatiable Bloodveld"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 896.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 896.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 256.0
+			}
+		]
+	},
+	{
+		"id": "insatiable-mutated-bloodveld",
+		"name": "Insatiable mutated Bloodveld",
+		"unit": "kills",
+		"npcs": [
+			"Insatiable mutated Bloodveld"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 896.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 896.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 256.0
+			}
+		]
+	},
+	{
+		"id": "iorwerth-warrior",
+		"name": "Iorwerth Warrior",
+		"unit": "kills",
+		"npcs": [
+			"Iorwerth Warrior"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Enhanced crystal teleport seed",
+				"oneIn": 1024.0
+			}
+		]
+	},
+	{
+		"id": "iron-dragon",
+		"name": "Iron dragon",
+		"unit": "kills",
+		"npcs": [
+			"Iron dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "jelly",
+		"name": "Jelly",
+		"unit": "kills",
+		"npcs": [
+			"Jelly"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mithril boots",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "jogre",
+		"name": "Jogre",
+		"unit": "kills",
+		"npcs": [
+			"Jogre"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Jogre champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "kril-tsutsaroth",
+		"name": "K'ril Tsutsaroth",
+		"unit": "kills",
+		"npcs": [
+			"K'ril Tsutsaroth"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Pet K'ril Tsutsaroth",
+				"oneIn": 5000.0,
+				"pet": true
+			},
+			{
+				"name": "Staff of the Dead",
+				"oneIn": 508.0
+			},
+			{
+				"name": "Steam battlestaff",
+				"oneIn": 127.0
+			},
+			{
+				"name": "Zamorak hilt",
+				"oneIn": 508.0
+			},
+			{
+				"name": "Zamorakian spear",
+				"oneIn": 127.0
+			}
+		]
+	},
+	{
+		"id": "kalphite-queen",
+		"name": "Kalphite Queen",
+		"unit": "kills",
+		"npcs": [
+			"Kalphite Queen"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon 2h sword",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Dragon chainbody",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 400.0
+			},
+			{
+				"name": "Jar of Sand",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Kalphite Princess",
+				"oneIn": 3000.0,
+				"pet": true
+			},
+			{
+				"name": "Kq head",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "king-black-dragon",
+		"name": "King Black Dragon",
+		"unit": "kills",
+		"npcs": [
+			"King Black Dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Kbd heads",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Prince Black Dragon",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "king-kurask",
+		"name": "King kurask",
+		"unit": "kills",
+		"npcs": [
+			"King kurask"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 171.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Kurask head",
+				"oneIn": 3000.0
+			},
+			{
+				"name": "Leaf-bladed battleaxe",
+				"oneIn": 342.33
+			},
+			{
+				"name": "Leaf-bladed sword",
+				"oneIn": 128.33
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 171.0
+			},
+			{
+				"name": "Mystic robe top (light)",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "kraken",
+		"name": "Kraken",
+		"unit": "kills",
+		"npcs": [
+			"Kraken",
+			"Whirlpool"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Jar of Dirt",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Kraken tentacle",
+				"oneIn": 400.0
+			},
+			{
+				"name": "Pet Kraken",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "kreearra",
+		"name": "Kree'arra",
+		"unit": "kills",
+		"npcs": [
+			"Kree'arra"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Armadyl chainskirt",
+				"oneIn": 381.0
+			},
+			{
+				"name": "Armadyl chestplate",
+				"oneIn": 381.0
+			},
+			{
+				"name": "Armadyl helmet",
+				"oneIn": 381.0
+			},
+			{
+				"name": "Armadyl hilt",
+				"oneIn": 508.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 762.0
+			},
+			{
+				"name": "Pet Kree'arra",
+				"oneIn": 5000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "kurask",
+		"name": "Kurask",
+		"unit": "kills",
+		"npcs": [
+			"Kurask"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Kurask head",
+				"oneIn": 3000.0
+			},
+			{
+				"name": "Leaf-bladed battleaxe",
+				"oneIn": 1026.0
+			},
+			{
+				"name": "Leaf-bladed sword",
+				"oneIn": 384.0
+			},
+			{
+				"name": "Mystic robe top (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "lava-strykewyrm",
+		"name": "Lava Strykewyrm",
+		"unit": "kills",
+		"npcs": [
+			"Lava Strykewyrm"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dragon metal sheet",
+				"oneIn": 115.0
+			}
+		]
+	},
+	{
+		"id": "lava-dragon",
+		"name": "Lava dragon",
+		"unit": "kills",
+		"npcs": [
+			"Lava dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "lesser-demon",
+		"name": "Lesser demon",
+		"unit": "kills",
+		"npcs": [
+			"Lesser demon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Lesser demon champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "lesser-demon-the-scar",
+		"name": "Lesser demon (The Scar)",
+		"unit": "kills",
+		"npcs": [
+			"Lesser demon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Lesser demon champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "lizard",
+		"name": "Lizard",
+		"unit": "kills",
+		"npcs": [
+			"Lizard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic gloves (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "lizardman",
+		"name": "Lizardman",
+		"unit": "kills",
+		"npcs": [
+			"Lizardman"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Xeric's talisman (inert)",
+				"oneIn": 250.0
+			}
+		]
+	},
+	{
+		"id": "lizardman-brute",
+		"name": "Lizardman brute",
+		"unit": "kills",
+		"npcs": [
+			"Lizardman brute"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Xeric's talisman (inert)",
+				"oneIn": 250.0
+			}
+		]
+	},
+	{
+		"id": "lizardman-shaman",
+		"name": "Lizardman shaman",
+		"unit": "kills",
+		"npcs": [
+			"Lizardman shaman"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dragon warhammer",
+				"oneIn": 3000.0
+			},
+			{
+				"name": "Xeric's talisman (inert)",
+				"oneIn": 250.0
+			}
+		]
+	},
+	{
+		"id": "long-tailed-wyvern",
+		"name": "Long-tailed Wyvern",
+		"unit": "kills",
+		"npcs": [
+			"Long-tailed Wyvern"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Granite boots",
+				"oneIn": 2560.0
+			},
+			{
+				"name": "Granite longsword",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Wyvern visage",
+				"oneIn": 12000.0
+			}
+		]
+	},
+	{
+		"id": "moons-of-peril",
+		"name": "Moons of Peril",
+		"unit": "chests",
+		"event": "Lunar Chest",
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Blood Moon chestplate",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Blood Moon helm",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Blood Moon tassets",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Blue Moon chestplate",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Blue Moon helm",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Blue Moon spear",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Blue Moon tassets",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Dual macuahuitl",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Eclipse Moon chestplate",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Eclipse Moon helm",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Eclipse Moon tassets",
+				"oneIn": 224.0
+			},
+			{
+				"name": "Eclipse atlatl",
+				"oneIn": 224.0
+			}
+		]
+	},
+	{
+		"id": "mad-angel",
+		"name": "Mad Angel",
+		"unit": "kills",
+		"npcs": [
+			"Mad Angel"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Aggy",
+				"oneIn": 2000.0,
+				"pet": true
+			},
+			{
+				"name": "Hallowfell",
+				"oneIn": 127.0
+			},
+			{
+				"name": "Jar of Light",
+				"oneIn": 1000.0
+			}
+		]
+	},
+	{
+		"id": "maggot-king",
+		"name": "Maggot King",
+		"unit": "kills",
+		"npcs": [
+			"Maggot King"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Crimson kisten",
+				"oneIn": 520.0
+			},
+			{
+				"name": "Elder venator fang",
+				"oneIn": 340.0
+			},
+			{
+				"name": "Maggot marquess",
+				"oneIn": 3500.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "magma-strykewyrm",
+		"name": "Magma strykewyrm",
+		"unit": "kills",
+		"npcs": [
+			"Magma strykewyrm"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 208.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 728.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 728.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 208.0
+			}
+		]
+	},
+	{
+		"id": "malevolent-mage",
+		"name": "Malevolent Mage",
+		"unit": "kills",
+		"npcs": [
+			"Malevolent Mage"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 274.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 960.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 960.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 274.0
+			},
+			{
+				"name": "Mystic boots (dark)",
+				"oneIn": 171.0
+			},
+			{
+				"name": "Mystic hat (dark)",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "marble-gargoyle",
+		"name": "Marble gargoyle",
+		"unit": "kills",
+		"npcs": [
+			"Marble gargoyle"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 149.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 520.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 520.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 149.0
+			},
+			{
+				"name": "Mystic robe top (dark)",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "mature-custodian-stalker",
+		"name": "Mature custodian stalker",
+		"unit": "kills",
+		"npcs": [
+			"Mature custodian stalker"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Antler guard",
+				"oneIn": 800.0
+			},
+			{
+				"name": "Huasca seed",
+				"oneIn": 107.0
+			}
+		]
+	},
+	{
+		"id": "mind-golem",
+		"name": "Mind Golem",
+		"unit": "kills",
+		"npcs": [
+			"Mind Golem",
+			"Rubble"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Barronite guard",
+				"oneIn": 500.0
+			}
+		]
+	},
+	{
+		"id": "mithril-dragon",
+		"name": "Mithril dragon",
+		"unit": "kills",
+		"npcs": [
+			"Mithril dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Dragon full helm",
+				"oneIn": 32768.0
+			}
+		]
+	},
+	{
+		"id": "molanisk",
+		"name": "Molanisk",
+		"unit": "kills",
+		"npcs": [
+			"Molanisk"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Mole claw",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "monkey-zombie",
+		"name": "Monkey Zombie",
+		"unit": "kills",
+		"npcs": [
+			"Monkey Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "monstrous-basilisk",
+		"name": "Monstrous basilisk",
+		"unit": "kills",
+		"npcs": [
+			"Monstrous basilisk"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Basilisk head",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 293.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1024.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1024.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 293.0
+			},
+			{
+				"name": "Mystic hat (light)",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "moonlight-cockatrice",
+		"name": "Moonlight Cockatrice",
+		"unit": "kills",
+		"npcs": [
+			"Moonlight Cockatrice"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Cockatrice head",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Iron boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Mystic boots (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "moss-giant-iorwerth-dungeon",
+		"name": "Moss Giant (Iorwerth Dungeon)",
+		"unit": "kills",
+		"npcs": [
+			"Moss Giant"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Mossy key",
+				"oneIn": 120.0
+			}
+		]
+	},
+	{
+		"id": "moss-giant",
+		"name": "Moss giant",
+		"unit": "kills",
+		"npcs": [
+			"Moss giant"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Mossy key",
+				"oneIn": 150.0
+			}
+		]
+	},
+	{
+		"id": "mutated-bloodveld",
+		"name": "Mutated Bloodveld",
+		"unit": "kills",
+		"npcs": [
+			"Mutated Bloodveld"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Black boots",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "mutated-terrorbird",
+		"name": "Mutated Terrorbird",
+		"unit": "kills",
+		"npcs": [
+			"Mutated Terrorbird"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 233.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 816.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 816.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 233.0
+			},
+			{
+				"name": "Warped sceptre (uncharged)",
+				"oneIn": 320.0
+			}
+		]
+	},
+	{
+		"id": "mutated-tortoise",
+		"name": "Mutated Tortoise",
+		"unit": "kills",
+		"npcs": [
+			"Mutated Tortoise"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 233.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 816.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 816.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 233.0
+			},
+			{
+				"name": "Warped sceptre (uncharged)",
+				"oneIn": 320.0
+			}
+		]
+	},
+	{
+		"id": "nazastarool",
+		"name": "Nazastarool",
+		"unit": "kills",
+		"npcs": [
+			"Nazastarool"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "nechryael",
+		"name": "Nechryael",
+		"unit": "kills",
+		"npcs": [
+			"Nechryael"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Rune boots",
+				"oneIn": 116.0
+			}
+		]
+	},
+	{
+		"id": "nechryarch",
+		"name": "Nechryarch",
+		"unit": "kills",
+		"npcs": [
+			"Nechryarch"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 126.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 440.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 440.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 126.0
+			}
+		]
+	},
+	{
+		"id": "nex",
+		"name": "Nex",
+		"unit": "kills",
+		"npcs": [
+			"Nex"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Ancient hilt",
+				"oneIn": 516.0
+			},
+			{
+				"name": "Nexling",
+				"oneIn": 500.0,
+				"pet": true
+			},
+			{
+				"name": "Nihil horn",
+				"oneIn": 258.0
+			},
+			{
+				"name": "Torva full helm (damaged)",
+				"oneIn": 258.0
+			},
+			{
+				"name": "Torva platebody (damaged)",
+				"oneIn": 258.0
+			},
+			{
+				"name": "Torva platelegs (damaged)",
+				"oneIn": 258.0
+			},
+			{
+				"name": "Zaryte vambraces",
+				"oneIn": 172.0
+			}
+		]
+	},
+	{
+		"id": "night-beast",
+		"name": "Night beast",
+		"unit": "kills",
+		"npcs": [
+			"Night beast"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dark bow",
+				"oneIn": 171.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 256.0
+			}
+		]
+	},
+	{
+		"id": "nuclear-smoke-devil",
+		"name": "Nuclear smoke devil",
+		"unit": "kills",
+		"npcs": [
+			"Nuclear smoke devil"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon chainbody",
+				"oneIn": 10923.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 200.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 200.0
+			},
+			{
+				"name": "Occult necklace",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "obor",
+		"name": "Obor",
+		"unit": "kills",
+		"npcs": [
+			"Obor"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "ogress-shaman",
+		"name": "Ogress Shaman",
+		"unit": "kills",
+		"npcs": [
+			"Ogress Shaman"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Shaman mask",
+				"oneIn": 1200.0
+			}
+		]
+	},
+	{
+		"id": "ogress-warrior",
+		"name": "Ogress Warrior",
+		"unit": "kills",
+		"npcs": [
+			"Ogress Warrior"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Shaman mask",
+				"oneIn": 1200.0
+			}
+		]
+	},
+	{
+		"id": "orca",
+		"name": "Orca",
+		"unit": "kills",
+		"npcs": [
+			"Orca"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dragon metal sheet",
+				"oneIn": 200.0
+			}
+		]
+	},
+	{
+		"id": "phantom-muspah",
+		"name": "Phantom Muspah",
+		"unit": "kills",
+		"npcs": [
+			"Phantom Muspah",
+			"Strange Creature"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Muphin",
+				"oneIn": 2500.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "phosanis-nightmare",
+		"name": "Phosani's Nightmare",
+		"unit": "kills",
+		"npcs": [
+			"Phosani's Nightmare"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Eldritch orb",
+				"oneIn": 1600.0
+			},
+			{
+				"name": "Harmonised orb",
+				"oneIn": 1600.0
+			},
+			{
+				"name": "Inquisitor's great helm",
+				"oneIn": 700.0
+			},
+			{
+				"name": "Inquisitor's hauberk",
+				"oneIn": 700.0
+			},
+			{
+				"name": "Inquisitor's mace",
+				"oneIn": 1129.03
+			},
+			{
+				"name": "Inquisitor's plateskirt",
+				"oneIn": 700.0
+			},
+			{
+				"name": "Jar of Dreams",
+				"oneIn": 4000.0
+			},
+			{
+				"name": "Little Nightmare",
+				"oneIn": 1400.0,
+				"pet": true
+			},
+			{
+				"name": "Nightmare staff",
+				"oneIn": 507.25
+			},
+			{
+				"name": "Parasitic egg",
+				"oneIn": 200.0
+			},
+			{
+				"name": "Volatile orb",
+				"oneIn": 1600.0
+			}
+		]
+	},
+	{
+		"id": "pygmy-kraken",
+		"name": "Pygmy kraken",
+		"unit": "kills",
+		"npcs": [
+			"Pygmy kraken"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Inky paint",
+				"oneIn": 3000.0
+			}
+		]
+	},
+	{
+		"id": "pyrefiend",
+		"name": "Pyrefiend",
+		"unit": "kills",
+		"npcs": [
+			"Pyrefiend"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Steel boots",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "pyrelord",
+		"name": "Pyrelord",
+		"unit": "kills",
+		"npcs": [
+			"Pyrelord"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Steel boots",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "reanimated-giant",
+		"name": "Reanimated giant",
+		"unit": "kills",
+		"npcs": [
+			"Reanimated giant"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Giant champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "reanimated-goblin",
+		"name": "Reanimated goblin",
+		"unit": "kills",
+		"npcs": [
+			"Reanimated goblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "reanimated-imp",
+		"name": "Reanimated imp",
+		"unit": "kills",
+		"npcs": [
+			"Reanimated imp"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Imp champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "repugnant-spectre",
+		"name": "Repugnant spectre",
+		"unit": "kills",
+		"npcs": [
+			"Repugnant spectre"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 217.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 760.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 760.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 217.0
+			},
+			{
+				"name": "Mystic robe bottom (dark)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "revenant-cyclops",
+		"name": "Revenant cyclops",
+		"unit": "kills",
+		"npcs": [
+			"Revenant cyclops"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 16266.87
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 3253.33
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 1626.67
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 4880.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 2440.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 32533.74
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 32533.74
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 32533.74
+			}
+		]
+	},
+	{
+		"id": "revenant-dark-beast",
+		"name": "Revenant dark beast",
+		"unit": "kills",
+		"npcs": [
+			"Revenant dark beast"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 14666.85
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 2933.33
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 8800.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 1466.67
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 8800.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 8800.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 4400.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 2200.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 29333.7
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 29333.7
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 29333.7
+			}
+		]
+	},
+	{
+		"id": "revenant-demon",
+		"name": "Revenant demon",
+		"unit": "kills",
+		"npcs": [
+			"Revenant demon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 16266.87
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 3253.33
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 1626.67
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 4880.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 2440.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 32533.74
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 32533.74
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 32533.74
+			}
+		]
+	},
+	{
+		"id": "revenant-dragon",
+		"name": "Revenant dragon",
+		"unit": "kills",
+		"npcs": [
+			"Revenant dragon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 13333.5
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 2666.67
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 1333.33
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 4000.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 26667.0
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 26667.0
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 26667.0
+			}
+		]
+	},
+	{
+		"id": "revenant-goblin",
+		"name": "Revenant goblin",
+		"unit": "kills",
+		"npcs": [
+			"Revenant goblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 48867.28
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 9773.33
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 29320.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 4886.67
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 29320.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 29320.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 14660.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 7330.0
+			},
+			{
+				"name": "Bracelet of ethereum (uncharged)",
+				"oneIn": 115.19
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 97734.56
+			},
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 97734.56
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 97734.56
+			}
+		]
+	},
+	{
+		"id": "revenant-hellhound",
+		"name": "Revenant hellhound",
+		"unit": "kills",
+		"npcs": [
+			"Revenant hellhound"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 16266.87
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 3253.33
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 1626.67
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 9760.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 4880.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 2440.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 32533.74
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 32533.74
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 32533.74
+			}
+		]
+	},
+	{
+		"id": "revenant-hobgoblin",
+		"name": "Revenant hobgoblin",
+		"unit": "kills",
+		"npcs": [
+			"Revenant hobgoblin"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 20933.6
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 4186.67
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 12560.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 2093.33
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 12560.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 12560.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 6280.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 3140.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 41867.19
+			},
+			{
+				"name": "Hobgoblin champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 41867.19
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 41867.19
+			}
+		]
+	},
+	{
+		"id": "revenant-imp",
+		"name": "Revenant imp",
+		"unit": "kills",
+		"npcs": [
+			"Revenant imp"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 73334.25
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 14666.67
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 44000.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 7333.33
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 44000.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 44000.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 22000.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 11000.0
+			},
+			{
+				"name": "Bracelet of ethereum (uncharged)",
+				"oneIn": 201.67
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 146668.5
+			},
+			{
+				"name": "Imp champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 146668.5
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 146668.5
+			}
+		]
+	},
+	{
+		"id": "revenant-knight",
+		"name": "Revenant knight",
+		"unit": "kills",
+		"npcs": [
+			"Revenant knight"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 13333.5
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 2666.67
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 1333.33
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 4000.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 26667.0
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 26667.0
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 26667.0
+			}
+		]
+	},
+	{
+		"id": "revenant-maledictus",
+		"name": "Revenant maledictus",
+		"unit": "kills",
+		"npcs": [
+			"Revenant maledictus"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 13333.5
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 2666.67
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 1333.33
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 4000.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 26667.0
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 26667.0
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 26667.0
+			}
+		]
+	},
+	{
+		"id": "revenant-ork",
+		"name": "Revenant ork",
+		"unit": "kills",
+		"npcs": [
+			"Revenant ork"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 14666.85
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 2933.33
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 8800.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 1466.67
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 8800.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 8800.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 4400.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 2200.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 29333.7
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 29333.7
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 29333.7
+			}
+		]
+	},
+	{
+		"id": "revenant-pyrefiend",
+		"name": "Revenant pyrefiend",
+		"unit": "kills",
+		"npcs": [
+			"Revenant pyrefiend"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Amulet of avarice",
+				"oneIn": 20933.6
+			},
+			{
+				"name": "Ancient crystal",
+				"oneIn": 4186.67
+			},
+			{
+				"name": "Ancient effigy",
+				"oneIn": 12560.0
+			},
+			{
+				"name": "Ancient emblem",
+				"oneIn": 2093.33
+			},
+			{
+				"name": "Ancient medallion",
+				"oneIn": 12560.0
+			},
+			{
+				"name": "Ancient relic",
+				"oneIn": 12560.0
+			},
+			{
+				"name": "Ancient statuette",
+				"oneIn": 6280.0
+			},
+			{
+				"name": "Ancient totem",
+				"oneIn": 3140.0
+			},
+			{
+				"name": "Craw's bow (u)",
+				"oneIn": 41867.19
+			},
+			{
+				"name": "Thammaron's sceptre (u)",
+				"oneIn": 41867.19
+			},
+			{
+				"name": "Viggora's chainmace (u)",
+				"oneIn": 41867.19
+			}
+		]
+	},
+	{
+		"id": "wintertodt",
+		"name": "Wintertodt",
+		"unit": "games",
+		"event": "Reward cart (Wintertodt)",
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Bruma torch",
+				"oneIn": 150.0
+			},
+			{
+				"name": "Dragon axe",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Phoenix",
+				"oneIn": 5000.0,
+				"pet": true
+			},
+			{
+				"name": "Pyromancer boots",
+				"oneIn": 150.0
+			},
+			{
+				"name": "Pyromancer garb",
+				"oneIn": 150.0
+			},
+			{
+				"name": "Pyromancer hood",
+				"oneIn": 150.0
+			},
+			{
+				"name": "Pyromancer robe",
+				"oneIn": 150.0
+			},
+			{
+				"name": "Tome of Fire (empty)",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Warm gloves",
+				"oneIn": 150.0
+			}
+		]
+	},
+	{
+		"id": "reward-casket-beginner",
+		"name": "beginner clues",
+		"unit": "caskets",
+		"event": "Clue Scroll (Beginner)",
+		"category": "CLUE",
+		"uniques": [
+			{
+				"name": "Amulet of defence (t)",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Bear feet",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Black pickaxe",
+				"oneIn": 805.09
+			},
+			{
+				"name": "Demon feet",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Frog slippers",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Jester cape",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Mole slippers",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Monk's robe (t)",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Monk's robe top (t)",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Rune scimitar ornament kit (Guthix)",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Rune scimitar ornament kit (Saradomin)",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Rune scimitar ornament kit (Zamorak)",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Sandwich lady bottom",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Sandwich lady hat",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Sandwich lady top",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Shoulder parrot",
+				"oneIn": 360.0
+			}
+		]
+	},
+	{
+		"id": "reward-casket-easy",
+		"name": "easy clues",
+		"unit": "caskets",
+		"event": "Clue Scroll (Easy)",
+		"category": "CLUE",
+		"uniques": [
+			{
+				"name": "A powdered wig",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Amulet of magic (t)",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Amulet of power (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Ancient blessing",
+				"oneIn": 2160.0
+			},
+			{
+				"name": "Ancient page 1",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Ancient page 2",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Ancient page 3",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Ancient page 4",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Ancient robe legs",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Ancient robe top",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Armadyl page 1",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Armadyl page 2",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Armadyl page 3",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Armadyl page 4",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Armadyl robe legs",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Armadyl robe top",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bandos page 1",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Bandos page 2",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Bandos page 3",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Bandos page 4",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Bandos robe legs",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bandos robe top",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Beanie",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black beret",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black cane",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black full helm (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black full helm (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black helm (h1)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black helm (h2)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black helm (h3)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black helm (h4)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black helm (h5)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black kiteshield (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black kiteshield (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platebody (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platebody (h1)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platebody (h2)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platebody (h3)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platebody (h4)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platebody (h5)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platebody (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platelegs (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black platelegs (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black plateskirt (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black plateskirt (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black shield (h1)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black shield (h2)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black shield (h3)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black shield (h4)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black shield (h5)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black skirt (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black skirt (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black wizard hat (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black wizard hat (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black wizard robe (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Black wizard robe (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Blue beret",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Blue elegant blouse",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Blue elegant legs",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Blue elegant shirt",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Blue elegant skirt",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Blue firelighter",
+				"oneIn": 180.0
+			},
+			{
+				"name": "Blue skirt (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Blue skirt (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Blue wizard hat (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Blue wizard hat (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Blue wizard robe (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Blue wizard robe (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bob's black shirt",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bob's blue shirt",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bob's green shirt",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bob's purple shirt",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bob's red shirt",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze full helm (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze full helm (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze kiteshield (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze kiteshield (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze platebody (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze platebody (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze platelegs (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze platelegs (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze plateskirt (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Bronze plateskirt (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Cape of skulls",
+				"oneIn": 5616.0
+			},
+			{
+				"name": "Charge dragonstone jewellery scroll",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Digsite teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Feldip hills teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Flared trousers",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Goblin mask",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Golden apron",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Golden chef's hat",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Green elegant blouse",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Green elegant legs",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Green elegant shirt",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Green elegant skirt",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Green firelighter",
+				"oneIn": 180.0
+			},
+			{
+				"name": "Guthix page 1",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Guthix page 2",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Guthix page 3",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Guthix page 4",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Guthix robe legs",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Guthix robe top",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Ham joint",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Highwayman mask",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Holy blessing",
+				"oneIn": 2160.0
+			},
+			{
+				"name": "Honourable blessing",
+				"oneIn": 2160.0
+			},
+			{
+				"name": "Imp mask",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iorwerth camp teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Iron full helm (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron full helm (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron kiteshield (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron kiteshield (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron platebody (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron platebody (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron platelegs (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron platelegs (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron plateskirt (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Iron plateskirt (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Leather body (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Leather chaps (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Lumberyard teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Lunar isle teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Monk's robe (g)",
+				"oneIn": 14040.0
+			},
+			{
+				"name": "Monk's robe top (g)",
+				"oneIn": 14040.0
+			},
+			{
+				"name": "Mort'ton teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Mos le'harmless teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Nardah teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Pantaloons",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Peaceful blessing",
+				"oneIn": 2160.0
+			},
+			{
+				"name": "Pest control teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Piscatoris teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Purple firelighter",
+				"oneIn": 180.0
+			},
+			{
+				"name": "Rain bow",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Red beret",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Red elegant blouse",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Red elegant legs",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Red elegant shirt",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Red elegant skirt",
+				"oneIn": 2808.0
+			},
+			{
+				"name": "Red firelighter",
+				"oneIn": 180.0
+			},
+			{
+				"name": "Saradomin page 1",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Saradomin page 2",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Saradomin page 3",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Saradomin page 4",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Saradomin robe legs",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Saradomin robe top",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Sleeping cap",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Staff of Bob the Cat",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel full helm (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel full helm (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel kiteshield (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel kiteshield (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel platebody (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel platebody (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel platelegs (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel platelegs (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel plateskirt (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Steel plateskirt (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Studded body (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Studded body (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Studded chaps (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Studded chaps (t)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Tai bwo wannai teleport",
+				"oneIn": 452.57
+			},
+			{
+				"name": "Team cape i",
+				"oneIn": 5616.0
+			},
+			{
+				"name": "Team cape x",
+				"oneIn": 5616.0
+			},
+			{
+				"name": "Team cape zero",
+				"oneIn": 5616.0
+			},
+			{
+				"name": "Unholy blessing",
+				"oneIn": 2160.0
+			},
+			{
+				"name": "War blessing",
+				"oneIn": 2160.0
+			},
+			{
+				"name": "White beret",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "White firelighter",
+				"oneIn": 180.0
+			},
+			{
+				"name": "Willow comp bow",
+				"oneIn": 360.0
+			},
+			{
+				"name": "Wooden shield (g)",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Zamorak page 1",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Zamorak page 2",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Zamorak page 3",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Zamorak page 4",
+				"oneIn": 864.0
+			},
+			{
+				"name": "Zamorak robe legs",
+				"oneIn": 1404.0
+			},
+			{
+				"name": "Zamorak robe top",
+				"oneIn": 1404.0
+			}
+		]
+	},
+	{
+		"id": "reward-casket-elite",
+		"name": "elite clues",
+		"unit": "caskets",
+		"event": "Clue Scroll (Elite)",
+		"category": "CLUE",
+		"uniques": [
+			{
+				"name": "3rd Age amulet",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age bow",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age cloak",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age full helmet",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age kiteshield",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age longsword",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age mage hat",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age platebody",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age platelegs",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age plateskirt",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age range coif",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age range legs",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age range top",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age robe",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age robe top",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age vambraces",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "3rd Age wand",
+				"oneIn": 249262.5
+			},
+			{
+				"name": "Adamant dragon mask",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Afro",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Ancient blessing",
+				"oneIn": 645.8
+			},
+			{
+				"name": "Ancient page 1",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Ancient page 2",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Ancient page 3",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Ancient page 4",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Arceuus scarf",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Armadyl page 1",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Armadyl page 2",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Armadyl page 3",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Armadyl page 4",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Bandos page 1",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Bandos page 2",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Bandos page 3",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Bandos page 4",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Big pirate hat",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Black d'hide body (g)",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Black d'hide body (t)",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Black d'hide chaps (g)",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Black d'hide chaps (t)",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Blacksmith's helm",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Blue firelighter",
+				"oneIn": 161.5
+			},
+			{
+				"name": "Briefcase",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Bronze dragon mask",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Bucket helm",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Charge dragonstone jewellery scroll",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Dark bow tie",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Dark infinity colour kit",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Dark trousers",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Dark tuxedo cuffs",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Dark tuxedo jacket",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Dark tuxedo shoes",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Deerstalker",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Digsite teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Dragon cane",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Dragon chainbody ornament kit",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Dragon full helm ornament kit",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Dragon legs/skirt ornament kit",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Dragon scimitar ornament kit",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Dragon sq shield ornament kit",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Feldip hills teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Fremennik kilt",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Fury ornament kit",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Giant boot",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Gilded 2h sword",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded axe",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded boots",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded chainbody",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded coif",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded d'hide body",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded d'hide chaps",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded d'hide vambraces",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded full helm",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded hasta",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded kiteshield",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded med helm",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded pickaxe",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded platebody",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded platelegs",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded plateskirt",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded scimitar",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded spade",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Gilded spear",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Gilded sq shield",
+				"oneIn": 32257.5
+			},
+			{
+				"name": "Green firelighter",
+				"oneIn": 161.5
+			},
+			{
+				"name": "Guthix page 1",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Guthix page 2",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Guthix page 3",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Guthix page 4",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Holy blessing",
+				"oneIn": 645.8
+			},
+			{
+				"name": "Holy wraps",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Honourable blessing",
+				"oneIn": 645.8
+			},
+			{
+				"name": "Hosidius scarf",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Iorwerth camp teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Iron dragon mask",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Katana",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Lava dragon mask",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Light bow tie",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Light infinity colour kit",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Light trousers",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Light tuxedo cuffs",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Light tuxedo jacket",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Light tuxedo shoes",
+				"oneIn": 12750.0
+			},
+			{
+				"name": "Lovakengj scarf",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Lumberyard teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Lunar isle teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Mithril dragon mask",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Monocle",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Mort'ton teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Mos le'harmless teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Musketeer hat",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Musketeer pants",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Musketeer tabard",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Nardah teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Peaceful blessing",
+				"oneIn": 645.8
+			},
+			{
+				"name": "Pest control teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Piscarilius scarf",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Piscatoris teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Purple firelighter",
+				"oneIn": 161.5
+			},
+			{
+				"name": "Ranger gloves",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Rangers' tights",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Rangers' tunic",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Red firelighter",
+				"oneIn": 161.5
+			},
+			{
+				"name": "Ring of nature",
+				"oneIn": 14662.5
+			},
+			{
+				"name": "Royal crown",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Royal gown bottom",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Royal gown top",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Royal sceptre",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Rune dragon mask",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Sagacious spectacles",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Saradomin page 1",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Saradomin page 2",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Saradomin page 3",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Saradomin page 4",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Shayzien scarf",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Steel dragon mask",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Tai bwo wannai teleport",
+				"oneIn": 203.0
+			},
+			{
+				"name": "Top hat",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "Unholy blessing",
+				"oneIn": 645.8
+			},
+			{
+				"name": "Uri's hat",
+				"oneIn": 1275.0
+			},
+			{
+				"name": "War blessing",
+				"oneIn": 645.8
+			},
+			{
+				"name": "White firelighter",
+				"oneIn": 161.5
+			},
+			{
+				"name": "Zamorak page 1",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Zamorak page 2",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Zamorak page 3",
+				"oneIn": 775.0
+			},
+			{
+				"name": "Zamorak page 4",
+				"oneIn": 775.0
+			}
+		]
+	},
+	{
+		"id": "reward-casket-hard",
+		"name": "hard clues",
+		"unit": "caskets",
+		"event": "Clue Scroll (Hard)",
+		"category": "CLUE",
+		"uniques": [
+			{
+				"name": "3rd Age amulet",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age full helmet",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age kiteshield",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age mage hat",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age platebody",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age platelegs",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age plateskirt",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age range coif",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age range legs",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age range top",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age robe",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age robe top",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "3rd Age vambraces",
+				"oneIn": 211250.0
+			},
+			{
+				"name": "Ancient blessing",
+				"oneIn": 541.7
+			},
+			{
+				"name": "Ancient bracers",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient chaps",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient coif",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient d'hide body",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient d'hide boots",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient d'hide shield",
+				"oneIn": 9750.0
+			},
+			{
+				"name": "Ancient full helm",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient kiteshield",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient page 1",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Ancient page 2",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Ancient page 3",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Ancient page 4",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Ancient platebody",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient platelegs",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Ancient plateskirt",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl bracers",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl chaps",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl coif",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl d'hide body",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl d'hide boots",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl d'hide shield",
+				"oneIn": 9750.0
+			},
+			{
+				"name": "Armadyl full helm",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl kiteshield",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl page 1",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Armadyl page 2",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Armadyl page 3",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Armadyl page 4",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Armadyl platebody",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl platelegs",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Armadyl plateskirt",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos bracers",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos chaps",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos coif",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos d'hide body",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos d'hide boots",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos d'hide shield",
+				"oneIn": 9750.0
+			},
+			{
+				"name": "Bandos full helm",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos kiteshield",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos page 1",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Bandos page 2",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Bandos page 3",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Bandos page 4",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Bandos platebody",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos platelegs",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Bandos plateskirt",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Berserker necklace ornament kit",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Black cavalier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Black dragon mask",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Blue d'hide body (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Blue d'hide body (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Blue d'hide chaps (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Blue d'hide chaps (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Blue dragon mask",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Blue firelighter",
+				"oneIn": 135.4
+			},
+			{
+				"name": "Charge dragonstone jewellery scroll",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Cyclops head",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Dark cavalier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Digsite teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Dragon boots ornament kit",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Dual sai",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Enchanted hat",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Enchanted robe",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Enchanted top",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Explorer backpack",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Feldip hills teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Gilded 2h sword",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded chainbody",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded full helm",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded hasta",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded kiteshield",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded med helm",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded platebody",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded platelegs",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded plateskirt",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded spear",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Gilded sq shield",
+				"oneIn": 35750.0
+			},
+			{
+				"name": "Green dragon mask",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Green firelighter",
+				"oneIn": 135.4
+			},
+			{
+				"name": "Guthix bracers",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix chaps",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix coif",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix crozier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix d'hide body",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix d'hide boots",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix d'hide shield",
+				"oneIn": 9750.0
+			},
+			{
+				"name": "Guthix full helm",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix kiteshield",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix page 1",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Guthix page 2",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Guthix page 3",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Guthix page 4",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Guthix platebody",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix platelegs",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix plateskirt",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Guthix stole",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Holy blessing",
+				"oneIn": 541.7
+			},
+			{
+				"name": "Honourable blessing",
+				"oneIn": 541.7
+			},
+			{
+				"name": "Iorwerth camp teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Lumberyard teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Lunar isle teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Magic comp bow",
+				"oneIn": 270.8
+			},
+			{
+				"name": "Mort'ton teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Mos le'harmless teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Nardah teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Navy cavalier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Nunchaku",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Peaceful blessing",
+				"oneIn": 541.7
+			},
+			{
+				"name": "Pest control teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Pirate's hat",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Piscatoris teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Pith helmet",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Purple firelighter",
+				"oneIn": 135.4
+			},
+			{
+				"name": "Red cavalier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Red d'hide body (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Red d'hide body (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Red d'hide chaps (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Red d'hide chaps (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Red dragon mask",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Red firelighter",
+				"oneIn": 135.4
+			},
+			{
+				"name": "Robin Hood hat",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune cane",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune defender ornament kit",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune full helm (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune full helm (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune helm (h1)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune helm (h2)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune helm (h3)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune helm (h4)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune helm (h5)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune kiteshield (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune kiteshield (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune platebody (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune platebody (h1)",
+				"oneIn": 8125.0
+			},
+			{
+				"name": "Rune platebody (h2)",
+				"oneIn": 8125.0
+			},
+			{
+				"name": "Rune platebody (h3)",
+				"oneIn": 8125.0
+			},
+			{
+				"name": "Rune platebody (h4)",
+				"oneIn": 8125.0
+			},
+			{
+				"name": "Rune platebody (h5)",
+				"oneIn": 8125.0
+			},
+			{
+				"name": "Rune platebody (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune platelegs (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune platelegs (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune plateskirt (g)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune plateskirt (t)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune shield (h1)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune shield (h2)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune shield (h3)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune shield (h4)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Rune shield (h5)",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin bracers",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin chaps",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin coif",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin crozier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin d'hide body",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin d'hide boots",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin d'hide shield",
+				"oneIn": 9750.0
+			},
+			{
+				"name": "Saradomin full helm",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin kiteshield",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin page 1",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Saradomin page 2",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Saradomin page 3",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Saradomin page 4",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Saradomin platebody",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin platelegs",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin plateskirt",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Saradomin stole",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Tai bwo wannai teleport",
+				"oneIn": 340.5
+			},
+			{
+				"name": "Tan cavalier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Thieving bag",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Tzhaar-ket-om ornament kit",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Unholy blessing",
+				"oneIn": 541.7
+			},
+			{
+				"name": "War blessing",
+				"oneIn": 541.7
+			},
+			{
+				"name": "White cavalier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "White firelighter",
+				"oneIn": 135.4
+			},
+			{
+				"name": "Zamorak bracers",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak chaps",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak coif",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak crozier",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak d'hide body",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak d'hide boots",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak d'hide shield",
+				"oneIn": 9750.0
+			},
+			{
+				"name": "Zamorak full helm",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak kiteshield",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak page 1",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Zamorak page 2",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Zamorak page 3",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Zamorak page 4",
+				"oneIn": 650.0
+			},
+			{
+				"name": "Zamorak platebody",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak platelegs",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak plateskirt",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zamorak stole",
+				"oneIn": 1625.0
+			},
+			{
+				"name": "Zombie head (Treasure Trails)",
+				"oneIn": 1625.0
+			}
+		]
+	},
+	{
+		"id": "reward-casket-master",
+		"name": "master clues",
+		"unit": "caskets",
+		"event": "Clue Scroll (Master)",
+		"category": "CLUE",
+		"uniques": [
+			{
+				"name": "3rd Age amulet",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age axe",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age bow",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age cloak",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age druidic cloak",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age druidic robe bottoms",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age druidic robe top",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age druidic staff",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age full helmet",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age kiteshield",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age longsword",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age mage hat",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age pickaxe",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age platebody",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age platelegs",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age plateskirt",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age range coif",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age range legs",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age range top",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age robe",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age robe top",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age vambraces",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "3rd Age wand",
+				"oneIn": 313168.0
+			},
+			{
+				"name": "Ale of the gods",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Ancient blessing",
+				"oneIn": 606.4
+			},
+			{
+				"name": "Ancient page 1",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Ancient page 2",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Ancient page 3",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Ancient page 4",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Anguish ornament kit",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Ankou gloves",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Ankou mask",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Ankou socks",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Ankou top",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Ankou's leggings",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Arceuus hood",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Armadyl godsword ornament kit",
+				"oneIn": 3404.0
+			},
+			{
+				"name": "Armadyl page 1",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Armadyl page 2",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Armadyl page 3",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Armadyl page 4",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Bandos godsword ornament kit",
+				"oneIn": 3404.0
+			},
+			{
+				"name": "Bandos page 1",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Bandos page 2",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Bandos page 3",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Bandos page 4",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Black demon mask",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Bloodhound",
+				"oneIn": 1000.0,
+				"pet": true
+			},
+			{
+				"name": "Blue firelighter",
+				"oneIn": 151.6
+			},
+			{
+				"name": "Boots of darkness",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Bowl wig",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Bucket helm (g)",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Charge dragonstone jewellery scroll",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Digsite teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Dragon defender ornament kit",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Dragon kiteshield ornament kit",
+				"oneIn": 25530.0
+			},
+			{
+				"name": "Dragon platebody ornament kit",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Fancy tiara",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Feldip hills teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Gilded 2h sword",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded axe",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded boots",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded chainbody",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded coif",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded d'hide body",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded d'hide chaps",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded d'hide vambraces",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded full helm",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded hasta",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded kiteshield",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded med helm",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded pickaxe",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded platebody",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded platelegs",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded plateskirt",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded scimitar",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded spade",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Gilded spear",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gilded sq shield",
+				"oneIn": 149776.0
+			},
+			{
+				"name": "Gloves of darkness",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Greater demon mask",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Green firelighter",
+				"oneIn": 151.6
+			},
+			{
+				"name": "Guthix page 1",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Guthix page 2",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Guthix page 3",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Guthix page 4",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Half moon spectacles",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Holy blessing",
+				"oneIn": 606.4
+			},
+			{
+				"name": "Honourable blessing",
+				"oneIn": 606.4
+			},
+			{
+				"name": "Hood of darkness",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Hosidius hood",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Iorwerth camp teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Jungle demon mask",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Left eye patch",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Lesser demon mask",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Lovakengj hood",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Lumberyard teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Lunar isle teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Mort'ton teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Mos le'harmless teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Mummy's body",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Mummy's feet",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Mummy's hands",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Mummy's head",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Mummy's legs",
+				"oneIn": 12765.0
+			},
+			{
+				"name": "Nardah teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Obsidian cape (r)",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Occult ornament kit",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Old demon mask",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Peaceful blessing",
+				"oneIn": 606.4
+			},
+			{
+				"name": "Pest control teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Piscarilius hood",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Piscatoris teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Purple firelighter",
+				"oneIn": 151.6
+			},
+			{
+				"name": "Red firelighter",
+				"oneIn": 151.6
+			},
+			{
+				"name": "Ring of coins",
+				"oneIn": 13616.0
+			},
+			{
+				"name": "Robe bottom of darkness",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Robe top of darkness",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Samurai boots",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Samurai gloves",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Samurai greaves",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Samurai kasa",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Samurai shirt",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Saradomin godsword ornament kit",
+				"oneIn": 3404.0
+			},
+			{
+				"name": "Saradomin page 1",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Saradomin page 2",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Saradomin page 3",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Saradomin page 4",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Shayzien hood",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Tai bwo wannai teleport",
+				"oneIn": 190.6
+			},
+			{
+				"name": "Tormented ornament kit",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Torture ornament kit",
+				"oneIn": 851.0
+			},
+			{
+				"name": "Unholy blessing",
+				"oneIn": 606.4
+			},
+			{
+				"name": "War blessing",
+				"oneIn": 606.4
+			},
+			{
+				"name": "White firelighter",
+				"oneIn": 151.6
+			},
+			{
+				"name": "Zamorak godsword ornament kit",
+				"oneIn": 3404.0
+			},
+			{
+				"name": "Zamorak page 1",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Zamorak page 2",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Zamorak page 3",
+				"oneIn": 702.6
+			},
+			{
+				"name": "Zamorak page 4",
+				"oneIn": 702.6
+			}
+		]
+	},
+	{
+		"id": "reward-casket-medium",
+		"name": "medium clues",
+		"unit": "caskets",
+		"event": "Clue Scroll (Medium)",
+		"category": "CLUE",
+		"uniques": [
+			{
+				"name": "Adamant cane",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant full helm (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant full helm (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant helm (h1)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant helm (h2)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant helm (h3)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant helm (h4)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant helm (h5)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant kiteshield (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant kiteshield (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platebody (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platebody (h1)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platebody (h2)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platebody (h3)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platebody (h4)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platebody (h5)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platebody (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platelegs (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant platelegs (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant plateskirt (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant plateskirt (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant shield (h1)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant shield (h2)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant shield (h3)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant shield (h4)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Adamant shield (h5)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Ancient blessing",
+				"oneIn": 682.0
+			},
+			{
+				"name": "Ancient cloak",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Ancient crozier",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Ancient mitre",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Ancient page 1",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Ancient page 2",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Ancient page 3",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Ancient page 4",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Ancient stole",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Arceuus banner",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Armadyl cloak",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Armadyl crozier",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Armadyl mitre",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Armadyl page 1",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Armadyl page 2",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Armadyl page 3",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Armadyl page 4",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Armadyl stole",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Bandos cloak",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Bandos crozier",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Bandos mitre",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Bandos page 1",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Bandos page 2",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Bandos page 3",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Bandos page 4",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Bandos stole",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Black boater",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Black elegant legs",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Black elegant shirt",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Black headband",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Black leprechaun hat",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Black unicorn mask",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Blue boater",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Blue firelighter",
+				"oneIn": 189.44
+			},
+			{
+				"name": "Blue headband",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Brown headband",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Cabbage round shield",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Cat mask",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Charge dragonstone jewellery scroll",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Climbing boots (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Crier bell",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Crier coat",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Crier hat",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Digsite teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Feldip hills teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Gnomish firelighter",
+				"oneIn": 341.0
+			},
+			{
+				"name": "Gold elegant blouse",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Gold elegant legs",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Gold elegant shirt",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Gold elegant skirt",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Gold headband",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Green boater",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Green d'hide body (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Green d'hide body (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Green d'hide chaps (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Green d'hide chaps (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Green firelighter",
+				"oneIn": 189.44
+			},
+			{
+				"name": "Green headband",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Guthix cloak",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Guthix mitre",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Guthix page 1",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Guthix page 2",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Guthix page 3",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Guthix page 4",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Holy blessing",
+				"oneIn": 682.0
+			},
+			{
+				"name": "Holy sandals",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Honourable blessing",
+				"oneIn": 682.0
+			},
+			{
+				"name": "Hosidius banner",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Iorwerth camp teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Leprechaun hat",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Lovakengj banner",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Lumberyard teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Lunar isle teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Mithril full helm (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril full helm (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril kiteshield (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril kiteshield (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril platebody (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril platebody (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril platelegs (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril platelegs (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril plateskirt (g)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mithril plateskirt (t)",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Mort'ton teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Mos le'harmless teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Nardah teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Orange boater",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Peaceful blessing",
+				"oneIn": 682.0
+			},
+			{
+				"name": "Penguin mask",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Pest control teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Pink boater",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Pink elegant blouse",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Pink elegant legs",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Pink elegant shirt",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Pink elegant skirt",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Pink headband",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Piscarilius banner",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Piscatoris teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Purple boater",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Purple elegant blouse",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Purple elegant legs",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Purple elegant shirt",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Purple elegant skirt",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Purple firelighter",
+				"oneIn": 189.44
+			},
+			{
+				"name": "Ranger boots",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Red boater",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Red firelighter",
+				"oneIn": 189.44
+			},
+			{
+				"name": "Red headband",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Saradomin cloak",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Saradomin mitre",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Saradomin page 1",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Saradomin page 2",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Saradomin page 3",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Saradomin page 4",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Shayzien banner",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Spiked manacles",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Strength amulet (t)",
+				"oneIn": 341.0
+			},
+			{
+				"name": "Tai bwo wannai teleport",
+				"oneIn": 428.69
+			},
+			{
+				"name": "Unholy blessing",
+				"oneIn": 682.0
+			},
+			{
+				"name": "War blessing",
+				"oneIn": 682.0
+			},
+			{
+				"name": "White boater",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "White elegant blouse",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "White elegant skirt",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "White firelighter",
+				"oneIn": 189.44
+			},
+			{
+				"name": "White headband",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "White unicorn mask",
+				"oneIn": 2266.0
+			},
+			{
+				"name": "Wizard boots",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Wolf cloak",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Wolf mask",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Yew comp bow",
+				"oneIn": 341.0
+			},
+			{
+				"name": "Zamorak cloak",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Zamorak mitre",
+				"oneIn": 1133.0
+			},
+			{
+				"name": "Zamorak page 1",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Zamorak page 2",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Zamorak page 3",
+				"oneIn": 818.4
+			},
+			{
+				"name": "Zamorak page 4",
+				"oneIn": 818.4
+			}
+		]
+	},
+	{
+		"id": "tempoross",
+		"name": "Tempoross",
+		"unit": "games",
+		"event": "Reward pool (Tempoross)",
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Big harpoonfish",
+				"oneIn": 1600.0
+			},
+			{
+				"name": "Dragon harpoon",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Fish barrel",
+				"oneIn": 400.0
+			},
+			{
+				"name": "Tackle box",
+				"oneIn": 400.0
+			},
+			{
+				"name": "Tiny tempor",
+				"oneIn": 8000.0,
+				"pet": true
+			},
+			{
+				"name": "Tome of Water (empty)",
+				"oneIn": 1600.0
+			}
+		]
+	},
+	{
+		"id": "fortis-colosseum",
+		"name": "the Colosseum",
+		"unit": "runs",
+		"event": "Fortis Colosseum",
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Echo crystal",
+				"oneIn": 310.0
+			},
+			{
+				"name": "Smol Heredit",
+				"oneIn": 200.0,
+				"pet": true
+			},
+			{
+				"name": "Sunfire fanatic chausses",
+				"oneIn": 620.0
+			},
+			{
+				"name": "Sunfire fanatic cuirass",
+				"oneIn": 620.0
+			},
+			{
+				"name": "Sunfire fanatic helm",
+				"oneIn": 620.0
+			},
+			{
+				"name": "Tonalztics of Ralos (uncharged)",
+				"oneIn": 1312.0
+			}
+		]
+	},
+	{
+		"id": "guardians-of-the-rift",
+		"name": "Guardians of the Rift",
+		"unit": "searches",
+		"event": "Guardians of the Rift",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Abyssal blue dye",
+				"oneIn": 1200.0
+			},
+			{
+				"name": "Abyssal green dye",
+				"oneIn": 1200.0
+			},
+			{
+				"name": "Abyssal lantern",
+				"oneIn": 700.0
+			},
+			{
+				"name": "Abyssal needle",
+				"oneIn": 300.0
+			},
+			{
+				"name": "Abyssal protector",
+				"oneIn": 4000.0,
+				"pet": true
+			},
+			{
+				"name": "Abyssal red dye",
+				"oneIn": 1200.0
+			},
+			{
+				"name": "Catalytic talisman",
+				"oneIn": 200.0
+			}
+		]
+	},
+	{
+		"id": "rockslug",
+		"name": "Rockslug",
+		"unit": "kills",
+		"npcs": [
+			"Rockslug"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic gloves (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "rune-dragon",
+		"name": "Rune dragon",
+		"unit": "kills",
+		"npcs": [
+			"Rune dragon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Dragon limbs",
+				"oneIn": 800.0
+			},
+			{
+				"name": "Dragon metal lump",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "sarachnis",
+		"name": "Sarachnis",
+		"unit": "kills",
+		"npcs": [
+			"Sarachnis"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Jar of Eyes",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Sarachnis cudgel",
+				"oneIn": 384.0
+			},
+			{
+				"name": "Sraracha",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "scorpia",
+		"name": "Scorpia",
+		"unit": "kills",
+		"npcs": [
+			"Scorpia"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon 2h sword",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Malediction shard 3",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Odium shard 3",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Scorpia's offspring",
+				"oneIn": 2015.75,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "screaming-banshee",
+		"name": "Screaming banshee",
+		"unit": "kills",
+		"npcs": [
+			"Screaming banshee"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 368.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1288.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1288.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 368.0
+			},
+			{
+				"name": "Mystic gloves (dark)",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "screaming-twisted-banshee",
+		"name": "Screaming twisted banshee",
+		"unit": "kills",
+		"npcs": [
+			"Screaming twisted banshee"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 368.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 1288.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 1288.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 368.0
+			}
+		]
+	},
+	{
+		"id": "scurrius",
+		"name": "Scurrius",
+		"unit": "kills",
+		"npcs": [
+			"Scurrius"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Scurry",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "sergeant-grimspike",
+		"name": "Sergeant Grimspike",
+		"unit": "kills",
+		"npcs": [
+			"Sergeant Grimspike"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Bandos boots",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Bandos chestplate",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Bandos tassets",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			}
+		]
+	},
+	{
+		"id": "sergeant-steelwill",
+		"name": "Sergeant Steelwill",
+		"unit": "kills",
+		"npcs": [
+			"Sergeant Steelwill"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Bandos boots",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Bandos chestplate",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Bandos tassets",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			}
+		]
+	},
+	{
+		"id": "sergeant-strongstack",
+		"name": "Sergeant Strongstack",
+		"unit": "kills",
+		"npcs": [
+			"Sergeant Strongstack"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Bandos boots",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Bandos chestplate",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Bandos tassets",
+				"oneIn": 16256.0
+			},
+			{
+				"name": "Goblin champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			}
+		]
+	},
+	{
+		"id": "shadow-wyrm",
+		"name": "Shadow Wyrm",
+		"unit": "kills",
+		"npcs": [
+			"Shadow Wyrm"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dragon harpoon",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Dragon knife",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Dragon shortsword",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Dragon thrownaxe",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 208.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 728.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 728.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 208.0
+			}
+		]
+	},
+	{
+		"id": "shellbane-gryphon",
+		"name": "Shellbane gryphon",
+		"unit": "kills",
+		"npcs": [
+			"Shellbane gryphon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Gull (pet)",
+				"oneIn": 3000.0,
+				"pet": true
+			},
+			{
+				"name": "Jar of Feathers",
+				"oneIn": 2000.0
+			}
+		]
+	},
+	{
+		"id": "silver-chest-black",
+		"name": "Silver Chest (black)",
+		"unit": "chests",
+		"event": "Silver key black",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 148.47
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 148.47
+			}
+		]
+	},
+	{
+		"id": "silver-chest-brown",
+		"name": "Silver Chest (brown)",
+		"unit": "chests",
+		"event": "Silver key brown",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 152.46
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 152.46
+			}
+		]
+	},
+	{
+		"id": "silver-chest-crimson",
+		"name": "Silver Chest (crimson)",
+		"unit": "chests",
+		"event": "Silver key crimson",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 150.5
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 150.5
+			}
+		]
+	},
+	{
+		"id": "silver-chest-purple",
+		"name": "Silver Chest (purple)",
+		"unit": "chests",
+		"event": "Silver key purple",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 146.48
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 146.48
+			}
+		]
+	},
+	{
+		"id": "silver-chest-red",
+		"name": "Silver Chest (red)",
+		"unit": "chests",
+		"event": "Silver key red",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 154.45
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 154.45
+			}
+		]
+	},
+	{
+		"id": "skeletal-wyvern",
+		"name": "Skeletal Wyvern",
+		"unit": "kills",
+		"npcs": [
+			"Skeletal Wyvern"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Granite legs",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "skeleton",
+		"name": "Skeleton",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-ape-atoll",
+		"name": "Skeleton (Ape Atoll)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-barrows",
+		"name": "Skeleton (Barrows)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-catacombs-of-kourend",
+		"name": "Skeleton (Catacombs of Kourend)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-forthos-ruin",
+		"name": "Skeleton (Forthos Ruin)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-luciens-camp",
+		"name": "Skeleton (Lucien's camp)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-melzars-maze",
+		"name": "Skeleton (Melzar's Maze)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-shayzien-crypts",
+		"name": "Skeleton (Shayzien Crypts)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-stronghold-of-security",
+		"name": "Skeleton (Stronghold of Security)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-tarns-lair",
+		"name": "Skeleton (Tarn's Lair)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-the-restless-ghost",
+		"name": "Skeleton (The Restless Ghost)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-wilderness-agility-course",
+		"name": "Skeleton (Wilderness Agility Course)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-mage",
+		"name": "Skeleton (mage)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-hellhound-calvarion",
+		"name": "Skeleton Hellhound (Calvar'ion)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton Hellhound"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-hellhound-vetion",
+		"name": "Skeleton Hellhound (Vet'ion)",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton Hellhound"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-mage-2",
+		"name": "Skeleton Mage",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton Mage"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-brute",
+		"name": "Skeleton brute",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton brute"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-heavy",
+		"name": "Skeleton heavy",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton heavy"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-hero",
+		"name": "Skeleton hero",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton hero"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-thug",
+		"name": "Skeleton thug",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton thug"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skeleton-warlord",
+		"name": "Skeleton warlord",
+		"unit": "kills",
+		"npcs": [
+			"Skeleton warlord"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skogre",
+		"name": "Skogre",
+		"unit": "kills",
+		"npcs": [
+			"Skogre"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "skotizo",
+		"name": "Skotizo",
+		"unit": "kills",
+		"npcs": [
+			"Skotizo"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dark totem",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Jar of Darkness",
+				"oneIn": 200.0
+			},
+			{
+				"name": "Uncut onyx",
+				"oneIn": 1000.0
+			}
+		]
+	},
+	{
+		"id": "slash-bash",
+		"name": "Slash Bash",
+		"unit": "kills",
+		"npcs": [
+			"Slash Bash"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "small-lizard",
+		"name": "Small Lizard",
+		"unit": "kills",
+		"npcs": [
+			"Small Lizard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic gloves (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "smoke-devil",
+		"name": "Smoke devil",
+		"unit": "kills",
+		"npcs": [
+			"Smoke devil"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon chainbody",
+				"oneIn": 32768.0
+			},
+			{
+				"name": "Occult necklace",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "sorebones",
+		"name": "Sorebones",
+		"unit": "kills",
+		"npcs": [
+			"Sorebones"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "spiked-turoth",
+		"name": "Spiked Turoth",
+		"unit": "kills",
+		"npcs": [
+			"Spiked Turoth"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 238.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 832.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 832.0
+			},
+			{
+				"name": "Leaf-bladed sword",
+				"oneIn": 167.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 238.0
+			},
+			{
+				"name": "Mystic robe bottom (light)",
+				"oneIn": 171.0
+			}
+		]
+	},
+	{
+		"id": "spindel",
+		"name": "Spindel",
+		"unit": "kills",
+		"npcs": [
+			"Spindel"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon 2h sword",
+				"oneIn": 358.0
+			},
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 358.0
+			},
+			{
+				"name": "Fangs of Venenatis",
+				"oneIn": 618.0
+			},
+			{
+				"name": "Treasonous ring",
+				"oneIn": 716.0
+			},
+			{
+				"name": "Venenatis spiderling",
+				"oneIn": 2800.0,
+				"pet": true
+			},
+			{
+				"name": "Voidwaker gem",
+				"oneIn": 912.0
+			}
+		]
+	},
+	{
+		"id": "spined-kraken",
+		"name": "Spined kraken",
+		"unit": "kills",
+		"npcs": [
+			"Spined kraken"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Inky paint",
+				"oneIn": 2500.0
+			}
+		]
+	},
+	{
+		"id": "spiritual-mage",
+		"name": "Spiritual mage",
+		"unit": "kills",
+		"npcs": [
+			"Spiritual Mage",
+			"Spiritual mage"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ancient ceremonial boots",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial gloves",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial legs",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial mask",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial top",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Dragon boots",
+				"oneIn": 128.0
+			},
+			{
+				"name": "Nihil shard",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "spiritual-ranger",
+		"name": "Spiritual ranger",
+		"unit": "kills",
+		"npcs": [
+			"Spiritual Ranger",
+			"Spiritual ranger"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ancient ceremonial boots",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial gloves",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial legs",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial mask",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial top",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Nihil shard",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "spiritual-warrior",
+		"name": "Spiritual warrior",
+		"unit": "kills",
+		"npcs": [
+			"Spiritual Warrior",
+			"Spiritual warrior"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ancient ceremonial boots",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial gloves",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial legs",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial mask",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Ancient ceremonial top",
+				"oneIn": 640.0
+			},
+			{
+				"name": "Nihil shard",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "spitting-wyvern",
+		"name": "Spitting Wyvern",
+		"unit": "kills",
+		"npcs": [
+			"Spitting Wyvern"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Granite boots",
+				"oneIn": 2560.0
+			},
+			{
+				"name": "Granite longsword",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Wyvern visage",
+				"oneIn": 12000.0
+			}
+		]
+	},
+	{
+		"id": "soul-wars",
+		"name": "Soul Wars",
+		"unit": "spoils",
+		"event": "Spoils of war",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Lil' Creator",
+				"oneIn": 400.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "starlight",
+		"name": "Starlight",
+		"unit": "kills",
+		"npcs": [
+			"Starlight"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Saradomin sword",
+				"oneIn": 5376.33
+			}
+		]
+	},
+	{
+		"id": "steel-chest-black",
+		"name": "Steel Chest (black)",
+		"unit": "chests",
+		"event": "Steel key black",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 1212.2
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 1212.2
+			}
+		]
+	},
+	{
+		"id": "steel-chest-brown",
+		"name": "Steel Chest (brown)",
+		"unit": "chests",
+		"event": "Steel key brown",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 1215.61
+			},
+			{
+				"name": "Fine cloth",
+				"oneIn": 134.39
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 1215.61
+			}
+		]
+	},
+	{
+		"id": "steel-chest-crimson",
+		"name": "Steel Chest (crimson)",
+		"unit": "chests",
+		"event": "Steel key crimson",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 1213.9
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 1213.9
+			}
+		]
+	},
+	{
+		"id": "steel-chest-purple",
+		"name": "Steel Chest (purple)",
+		"unit": "chests",
+		"event": "Steel key purple",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 1210.52
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 1210.52
+			}
+		]
+	},
+	{
+		"id": "steel-chest-red",
+		"name": "Steel Chest (red)",
+		"unit": "chests",
+		"event": "Steel key red",
+		"category": "MINIGAME",
+		"uniques": [
+			{
+				"name": "Bloody notes",
+				"oneIn": 1217.32
+			},
+			{
+				"name": "Fine cloth",
+				"oneIn": 1679.42
+			},
+			{
+				"name": "Tree wizards' journal",
+				"oneIn": 1217.32
+			}
+		]
+	},
+	{
+		"id": "steel-dragon",
+		"name": "Steel dragon",
+		"unit": "kills",
+		"npcs": [
+			"Steel dragon"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "sulphur-lizard",
+		"name": "Sulphur Lizard",
+		"unit": "kills",
+		"npcs": [
+			"Sulphur Lizard"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic gloves (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "sulphur-nagua",
+		"name": "Sulphur Nagua",
+		"unit": "kills",
+		"npcs": [
+			"Sulphur Nagua"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Sulphur blades",
+				"oneIn": 450.0
+			}
+		]
+	},
+	{
+		"id": "taloned-wyvern",
+		"name": "Taloned Wyvern",
+		"unit": "kills",
+		"npcs": [
+			"Taloned Wyvern"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Granite boots",
+				"oneIn": 2560.0
+			},
+			{
+				"name": "Granite longsword",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Wyvern visage",
+				"oneIn": 12000.0
+			}
+		]
+	},
+	{
+		"id": "terror-dog",
+		"name": "Terror dog",
+		"unit": "kills",
+		"npcs": [
+			"Terror dog"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Granite helm",
+				"oneIn": 128.0
+			}
+		]
+	},
+	{
+		"id": "the-hueycoatl",
+		"name": "The Hueycoatl",
+		"unit": "kills",
+		"npcs": [
+			"The Hueycoatl",
+			"Hueycoatl body",
+			"Hueycoatl tail (broken)",
+			"Hueycoatl tail"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon hunter wand",
+				"oneIn": 105.0
+			},
+			{
+				"name": "Huberte",
+				"oneIn": 400.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "the-leviathan",
+		"name": "The Leviathan",
+		"unit": "kills",
+		"npcs": [
+			"The Leviathan"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Chromium ingot",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Leviathan's lure",
+				"oneIn": 768.0
+			},
+			{
+				"name": "Lil'viathan",
+				"oneIn": 2500.0,
+				"pet": true
+			},
+			{
+				"name": "Smoke quartz",
+				"oneIn": 206.0
+			},
+			{
+				"name": "Venator vestige",
+				"oneIn": 768.0
+			},
+			{
+				"name": "Virtus mask",
+				"oneIn": 2304.0
+			},
+			{
+				"name": "Virtus robe bottom",
+				"oneIn": 2304.0
+			},
+			{
+				"name": "Virtus robe top",
+				"oneIn": 2304.0
+			}
+		]
+	},
+	{
+		"id": "the-mimic",
+		"name": "The Mimic",
+		"unit": "kills",
+		"npcs": [
+			"The Mimic"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "3rd Age amulet",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age axe",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age bow",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age cloak",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age druidic cloak",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age druidic robe bottoms",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age druidic robe top",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age druidic staff",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age full helmet",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age kiteshield",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age longsword",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age mage hat",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age pickaxe",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age platebody",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age platelegs",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age plateskirt",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age range coif",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age range legs",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age range top",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age robe",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age robe top",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age vambraces",
+				"oneIn": 5750.0
+			},
+			{
+				"name": "3rd Age wand",
+				"oneIn": 5750.0
+			}
+		]
+	},
+	{
+		"id": "the-nightmare",
+		"name": "The Nightmare",
+		"unit": "kills",
+		"npcs": [
+			"The Nightmare"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Eldritch orb",
+				"oneIn": 960.0
+			},
+			{
+				"name": "Harmonised orb",
+				"oneIn": 960.0
+			},
+			{
+				"name": "Inquisitor's great helm",
+				"oneIn": 420.0
+			},
+			{
+				"name": "Inquisitor's hauberk",
+				"oneIn": 420.0
+			},
+			{
+				"name": "Inquisitor's mace",
+				"oneIn": 750.0
+			},
+			{
+				"name": "Inquisitor's plateskirt",
+				"oneIn": 420.0
+			},
+			{
+				"name": "Jar of Dreams",
+				"oneIn": 1900.0
+			},
+			{
+				"name": "Little Nightmare",
+				"oneIn": 800.0,
+				"pet": true
+			},
+			{
+				"name": "Nightmare staff",
+				"oneIn": 300.0
+			},
+			{
+				"name": "Volatile orb",
+				"oneIn": 960.0
+			}
+		]
+	},
+	{
+		"id": "the-whisperer",
+		"name": "The Whisperer",
+		"unit": "kills",
+		"npcs": [
+			"The Whisperer"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Bellator vestige",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Chromium ingot",
+				"oneIn": 170.67
+			},
+			{
+				"name": "Shadow quartz",
+				"oneIn": 209.3
+			},
+			{
+				"name": "Siren's staff",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Virtus mask",
+				"oneIn": 1536.0
+			},
+			{
+				"name": "Virtus robe bottom",
+				"oneIn": 1536.0
+			},
+			{
+				"name": "Virtus robe top",
+				"oneIn": 1536.0
+			},
+			{
+				"name": "Wisp",
+				"oneIn": 2000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "thermonuclear-smoke-devil",
+		"name": "Thermonuclear smoke devil",
+		"unit": "kills",
+		"npcs": [
+			"Thermonuclear smoke devil"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon chainbody",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Jar of Smoke",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Occult necklace",
+				"oneIn": 350.0
+			},
+			{
+				"name": "Pet Smoke Devil",
+				"oneIn": 3000.0,
+				"pet": true
+			},
+			{
+				"name": "Smoke battlestaff",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "tormented-demon",
+		"name": "Tormented Demon",
+		"unit": "kills",
+		"npcs": [
+			"Tormented Demon"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Burning claw",
+				"oneIn": 501.0
+			},
+			{
+				"name": "Tormented synapse",
+				"oneIn": 500.0
+			}
+		]
+	},
+	{
+		"id": "tortured-gorilla",
+		"name": "Tortured gorilla",
+		"unit": "kills",
+		"npcs": [
+			"Tortured gorilla"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ballista limbs",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Ballista spring",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Heavy frame",
+				"oneIn": 15000.0
+			},
+			{
+				"name": "Light frame",
+				"oneIn": 7500.0
+			},
+			{
+				"name": "Monkey tail",
+				"oneIn": 15000.0
+			},
+			{
+				"name": "Zenyte shard",
+				"oneIn": 3000.0
+			}
+		]
+	},
+	{
+		"id": "tstanon-karlak",
+		"name": "Tstanon Karlak",
+		"unit": "kills",
+		"npcs": [
+			"Tstanon Karlak"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Zamorakian spear",
+				"oneIn": 5376.33
+			}
+		]
+	},
+	{
+		"id": "turoth",
+		"name": "Turoth",
+		"unit": "kills",
+		"npcs": [
+			"Turoth"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Leaf-bladed sword",
+				"oneIn": 500.0
+			},
+			{
+				"name": "Mystic robe bottom (light)",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Necklace of Fangs",
+				"oneIn": 129.0
+			}
+		]
+	},
+	{
+		"id": "twisted-banshee",
+		"name": "Twisted Banshee",
+		"unit": "kills",
+		"npcs": [
+			"Twisted Banshee"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic gloves (dark)",
+				"oneIn": 256.0
+			}
+		]
+	},
+	{
+		"id": "tzhaar-ket",
+		"name": "TzHaar-Ket",
+		"unit": "kills",
+		"npcs": [
+			"TzHaar-Ket"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Obsidian cape",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Obsidian helmet",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Obsidian platebody",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Obsidian platelegs",
+				"oneIn": 2000.0
+			},
+			{
+				"name": "Toktz-ket-xil",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Tzhaar-ket-om",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "tzhaar-mej",
+		"name": "TzHaar-Mej",
+		"unit": "kills",
+		"npcs": [
+			"TzHaar-Mej"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Obsidian cape",
+				"oneIn": 4096.0
+			},
+			{
+				"name": "Toktz-mej-tal",
+				"oneIn": 4096.0
+			}
+		]
+	},
+	{
+		"id": "tzhaar-xil",
+		"name": "TzHaar-Xil",
+		"unit": "kills",
+		"npcs": [
+			"TzHaar-Xil"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Obsidian cape",
+				"oneIn": 341.33
+			},
+			{
+				"name": "Toktz-xil-ak",
+				"oneIn": 682.67
+			},
+			{
+				"name": "Toktz-xil-ek",
+				"oneIn": 682.67
+			},
+			{
+				"name": "Toktz-xil-ul",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "tztok-jad",
+		"name": "TzTok-Jad",
+		"unit": "kills",
+		"npcs": [
+			"TzTok-Jad"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "TzRek-Jad",
+				"oneIn": 200.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "umbra",
+		"name": "Umbra",
+		"unit": "kills",
+		"npcs": [
+			"Umbra"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Ancient ceremonial boots",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial gloves",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial legs",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial mask",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Ancient ceremonial top",
+				"oneIn": 1000.0
+			}
+		]
+	},
+	{
+		"id": "undead-druid",
+		"name": "Undead Druid",
+		"unit": "kills",
+		"npcs": [
+			"Undead Druid"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mask of Ranul",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "undead-lumberjack",
+		"name": "Undead Lumberjack",
+		"unit": "kills",
+		"npcs": [
+			"Undead Lumberjack"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "undead-zealot",
+		"name": "Undead Zealot",
+		"unit": "kills",
+		"npcs": [
+			"Undead Zealot"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "undead-one",
+		"name": "Undead one",
+		"unit": "kills",
+		"npcs": [
+			"Undead one"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "vampyre-kraken",
+		"name": "Vampyre kraken",
+		"unit": "kills",
+		"npcs": [
+			"Vampyre kraken"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Bottled storm",
+				"oneIn": 350.0
+			},
+			{
+				"name": "Dragon metal sheet",
+				"oneIn": 160.0
+			},
+			{
+				"name": "Inky paint",
+				"oneIn": 1500.0
+			}
+		]
+	},
+	{
+		"id": "vardorvis",
+		"name": "Vardorvis",
+		"unit": "kills",
+		"npcs": [
+			"Vardorvis"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Blood quartz",
+				"oneIn": 204.0
+			},
+			{
+				"name": "Butch",
+				"oneIn": 3000.0,
+				"pet": true
+			},
+			{
+				"name": "Chromium ingot",
+				"oneIn": 362.67
+			},
+			{
+				"name": "Executioner's axe head",
+				"oneIn": 1088.0
+			},
+			{
+				"name": "Ultor vestige",
+				"oneIn": 1088.0
+			},
+			{
+				"name": "Virtus mask",
+				"oneIn": 3264.0
+			},
+			{
+				"name": "Virtus robe bottom",
+				"oneIn": 3264.0
+			},
+			{
+				"name": "Virtus robe top",
+				"oneIn": 3264.0
+			}
+		]
+	},
+	{
+		"id": "veiled-kraken",
+		"name": "Veiled kraken",
+		"unit": "kills",
+		"npcs": [
+			"Veiled kraken"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dragon cannon barrel",
+				"oneIn": 500.0
+			},
+			{
+				"name": "Dragon metal sheet",
+				"oneIn": 180.0
+			},
+			{
+				"name": "Inky paint",
+				"oneIn": 1900.0
+			}
+		]
+	},
+	{
+		"id": "venator",
+		"name": "Venator",
+		"unit": "kills",
+		"npcs": [
+			"Venator"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Blood shard",
+				"oneIn": 860.0
+			}
+		]
+	},
+	{
+		"id": "venenatis",
+		"name": "Venenatis",
+		"unit": "kills",
+		"npcs": [
+			"Venenatis"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon 2h sword",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Fangs of Venenatis",
+				"oneIn": 196.0
+			},
+			{
+				"name": "Treasonous ring",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Venenatis spiderling",
+				"oneIn": 1500.0,
+				"pet": true
+			},
+			{
+				"name": "Voidwaker gem",
+				"oneIn": 360.0
+			}
+		]
+	},
+	{
+		"id": "vetion",
+		"name": "Vet'ion",
+		"unit": "kills",
+		"npcs": [
+			"Vet'ion"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon 2h sword",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Dragon pickaxe",
+				"oneIn": 256.0
+			},
+			{
+				"name": "Ring of the gods",
+				"oneIn": 512.0
+			},
+			{
+				"name": "Skeleton champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Skull of Vet'ion",
+				"oneIn": 196.0
+			},
+			{
+				"name": "Vet'ion Jr.",
+				"oneIn": 1500.0,
+				"pet": true
+			},
+			{
+				"name": "Voidwaker blade",
+				"oneIn": 360.0
+			}
+		]
+	},
+	{
+		"id": "vitreous-chilled-jelly",
+		"name": "Vitreous Chilled Jelly",
+		"unit": "kills",
+		"npcs": [
+			"Vitreous Chilled Jelly"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 249.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 872.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 872.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 249.0
+			}
+		]
+	},
+	{
+		"id": "vitreous-jelly",
+		"name": "Vitreous Jelly",
+		"unit": "kills",
+		"npcs": [
+			"Vitreous Jelly"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 249.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 872.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 872.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 249.0
+			}
+		]
+	},
+	{
+		"id": "vitreous-warped-jelly",
+		"name": "Vitreous Warped Jelly",
+		"unit": "kills",
+		"npcs": [
+			"Vitreous Warped Jelly"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Dust battlestaff",
+				"oneIn": 249.0
+			},
+			{
+				"name": "Eternal gem",
+				"oneIn": 872.0
+			},
+			{
+				"name": "Imbued heart",
+				"oneIn": 872.0
+			},
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 249.0
+			}
+		]
+	},
+	{
+		"id": "vorkath",
+		"name": "Vorkath",
+		"unit": "kills",
+		"npcs": [
+			"Vorkath"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Draconic visage",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Dragonbone necklace",
+				"oneIn": 1000.0
+			},
+			{
+				"name": "Jar of Decay",
+				"oneIn": 3000.0
+			},
+			{
+				"name": "Skeletal visage",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Vorki",
+				"oneIn": 3000.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "vyrewatch-sentinel",
+		"name": "Vyrewatch Sentinel",
+		"unit": "kills",
+		"npcs": [
+			"Vyrewatch Sentinel"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Blood shard",
+				"oneIn": 1500.0
+			}
+		]
+	},
+	{
+		"id": "wall-beast",
+		"name": "Wall beast",
+		"unit": "kills",
+		"npcs": [
+			"Wall beast",
+			"Hole in the wall"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mystic hat (light)",
+				"oneIn": 512.0
+			}
+		]
+	},
+	{
+		"id": "warped-terrorbird",
+		"name": "Warped Terrorbird",
+		"unit": "kills",
+		"npcs": [
+			"Warped Terrorbird"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Warped sceptre (uncharged)",
+				"oneIn": 320.0
+			}
+		]
+	},
+	{
+		"id": "warped-tortoise",
+		"name": "Warped Tortoise",
+		"unit": "kills",
+		"npcs": [
+			"Warped Tortoise"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Warped sceptre (uncharged)",
+				"oneIn": 320.0
+			}
+		]
+	},
+	{
+		"id": "waterfiend",
+		"name": "Waterfiend",
+		"unit": "kills",
+		"npcs": [
+			"Waterfiend"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Mist battlestaff",
+				"oneIn": 3000.0
+			}
+		]
+	},
+	{
+		"id": "wingman-skree",
+		"name": "Wingman Skree",
+		"unit": "kills",
+		"npcs": [
+			"Wingman Skree"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Armadyl chainskirt",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Armadyl chestplate",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Armadyl helmet",
+				"oneIn": 16129.0
+			},
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			}
+		]
+	},
+	{
+		"id": "wyrm",
+		"name": "Wyrm",
+		"unit": "kills",
+		"npcs": [
+			"Wyrm"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Dragon harpoon",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Dragon knife",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Dragon shortsword",
+				"oneIn": 10000.0
+			},
+			{
+				"name": "Dragon thrownaxe",
+				"oneIn": 10000.0
+			}
+		]
+	},
+	{
+		"id": "yama",
+		"name": "Yama",
+		"unit": "kills",
+		"npcs": [
+			"Yama"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Oathplate chest",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Oathplate helm",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Oathplate legs",
+				"oneIn": 600.0
+			},
+			{
+				"name": "Soulflame horn",
+				"oneIn": 300.0
+			},
+			{
+				"name": "Yami",
+				"oneIn": 2500.0,
+				"pet": true
+			}
+		]
+	},
+	{
+		"id": "zakln-gritch",
+		"name": "Zakl'n Gritch",
+		"unit": "kills",
+		"npcs": [
+			"Zakl'n Gritch"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Godsword shard 1",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 2",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Godsword shard 3",
+				"oneIn": 1524.0
+			},
+			{
+				"name": "Lesser demon champion scroll",
+				"oneIn": 5000.0
+			},
+			{
+				"name": "Zamorakian spear",
+				"oneIn": 5376.33
+			}
+		]
+	},
+	{
+		"id": "zalcano",
+		"name": "Zalcano",
+		"unit": "kills",
+		"npcs": [
+			"Zalcano"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Crystal tool seed",
+				"oneIn": 205.13
+			},
+			{
+				"name": "Smolcano",
+				"oneIn": 2250.0,
+				"pet": true
+			},
+			{
+				"name": "Uncut onyx",
+				"oneIn": 8000.0
+			},
+			{
+				"name": "Zalcano shard",
+				"oneIn": 750.0
+			}
+		]
+	},
+	{
+		"id": "zogre",
+		"name": "Zogre",
+		"unit": "kills",
+		"npcs": [
+			"Zogre"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie",
+		"name": "Zombie",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-entrana-dungeon",
+		"name": "Zombie (Entrana Dungeon)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-kourend",
+		"name": "Zombie (Kourend)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-melzars-maze",
+		"name": "Zombie (Melzar's Maze)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-shayzien-crypts",
+		"name": "Zombie (Shayzien Crypts)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-stronghold-of-security",
+		"name": "Zombie (Stronghold of Security)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-tarns-lair",
+		"name": "Zombie (Tarn's Lair)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-temple-trekking",
+		"name": "Zombie (Temple Trekking)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-wilderness",
+		"name": "Zombie (Wilderness)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-zogre-flesh-eaters",
+		"name": "Zombie (Zogre Flesh Eaters)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-pirate",
+		"name": "Zombie pirate",
+		"unit": "kills",
+		"npcs": [
+			"Zombie pirate"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Teleport anchoring scroll",
+				"oneIn": 66666.67
+			},
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-pirate-braindeath-island",
+		"name": "Zombie pirate (Braindeath Island)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie pirate"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-pirate-harmony-island",
+		"name": "Zombie pirate (Harmony Island)",
+		"unit": "kills",
+		"npcs": [
+			"Zombie pirate"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zombie-swab",
+		"name": "Zombie swab",
+		"unit": "kills",
+		"npcs": [
+			"Zombie swab"
+		],
+		"category": "MONSTER",
+		"uniques": [
+			{
+				"name": "Zombie champion scroll",
+				"oneIn": 5000.0
+			}
+		]
+	},
+	{
+		"id": "zulrah",
+		"name": "Zulrah",
+		"unit": "kills",
+		"npcs": [
+			"Zulrah"
+		],
+		"category": "BOSS",
+		"uniques": [
+			{
+				"name": "Jar of Swamp",
+				"oneIn": 3000.0
+			},
+			{
+				"name": "Magic fang",
+				"oneIn": 512.25
+			},
+			{
+				"name": "Magma mutagen",
+				"oneIn": 6553.75
+			},
+			{
+				"name": "Pet Snakeling",
+				"oneIn": 4000.0,
+				"pet": true
+			},
+			{
+				"name": "Serpentine visage",
+				"oneIn": 512.25
+			},
+			{
+				"name": "Tanzanite fang",
+				"oneIn": 512.25
+			},
+			{
+				"name": "Tanzanite mutagen",
+				"oneIn": 6553.75
+			},
+			{
+				"name": "Uncut onyx",
+				"oneIn": 512.25
+			}
 		]
 	}
 ]

@@ -202,7 +202,7 @@ public class DryBanterPluginIntegrationTest
 		when(client.getSkillExperience(Skill.SMITHING)).thenReturn(1060);
 		plugin.onGameTick(new GameTick());
 		assertEquals("0", profile.get("dry.barronite"));
-		assertTrue(profile.get(CollectionLog.KEY).contains("imcando hammer (broken)"));
+		assertTrue(profile.get(CollectionLog.KEY).contains("imcando hammer"));
 		assertNotNull(saidOverhead());
 	}
 }

@@ -171,6 +171,18 @@ public class BanterEngineTest
 	}
 
 	@Test
+	public void dropsAreCheckedAgainstTheCollectionLogName()
+	{
+		Source s = new Source("deposit", "Deposits", "deposits", Category.SKILLING, null, null, Collections.singletonList(
+			new Unique("Hammer (broken)", 100, false, "Hammer")));
+		log.add("Hammer");
+		assertTrue(engine.targets(s).isEmpty());
+		log.readPage(Collections.singletonMap("Hammer", false));
+		engine.onAttempts(s, 1, Collections.singletonList("Hammer (broken)"));
+		assertTrue(log.has("Hammer"));
+	}
+
+	@Test
 	public void milestoneDetection()
 	{
 		assertTrue(BanterEngine.passedMilestone(199, 200, 0.01));

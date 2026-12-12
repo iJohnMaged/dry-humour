@@ -98,12 +98,12 @@
 				"I've seen every rotation. I've seen no uniques."
 			]
 		},
-		"graardor": {
+		"general-graardor": {
 			"dry": ["Bandos would be proud of my grinding, at least."],
 			"veryDry": ["Graardor yells a lot. I'm starting to yell back."],
 			"cursed": ["All glory to Bandos. None of the loot, though."]
 		},
-		"zilyana": {
+		"commander-zilyana": {
 			"dry": ["Zilyana, I come in peace. And for loot."],
 			"veryDry": ["Saradomin, please. Just one sword."],
 			"cursed": ["I've run around this room so much I'm a Saradomin follower now."]
@@ -113,7 +113,7 @@
 			"veryDry": ["I've seen more feathers than an Armadyl hat shop."],
 			"cursed": ["Kree'arra is just a pigeon with a drop table it refuses to use."]
 		},
-		"kril": {
+		"kril-tsutsaroth": {
 			"dry": ["K'ril, buddy. Pal. Share a little."],
 			"veryDry": ["Zamorak wants chaos. I want a spear."],
 			"cursed": ["The most chaotic thing about Zamorak is my loot."]
@@ -122,15 +122,15 @@
 			"dry": ["Vardorvis swings an axe. I don't get the axe."],
 			"cursed": ["I've been strangled so often I'm used to it."]
 		},
-		"duke": {
+		"duke-sucellus": {
 			"dry": ["Duke, wake up. Give me something."],
 			"cursed": ["The Duke sleeps better than I do."]
 		},
-		"leviathan": {
+		"the-leviathan": {
 			"dry": ["I have caught nothing but rocks from this fish."],
 			"cursed": ["This fish owes me rent."]
 		},
-		"whisperer": {
+		"the-whisperer": {
 			"dry": ["The Whisperer says nothing about loot."],
 			"cursed": ["I can hear the whispers. They say no."]
 		},
