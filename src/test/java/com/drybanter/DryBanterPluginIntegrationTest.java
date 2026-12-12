@@ -128,10 +128,10 @@ public class DryBanterPluginIntegrationTest
 	public void passingTwiceTheRateSpeaksOverheadAndInChat()
 	{
 		double rate = Dryness.combinedRate(SourceCatalog.load(new Gson()).byId("vorkath").getUniques());
-		int justUnderTwice = (int) Math.ceil(2 / rate) - 1;
-		profile.put("dry.vorkath", Integer.toString(justUnderTwice));
+		profile.put("dry.vorkath", "1071");
+		profile.put("exp.vorkath", Double.toString(2 - rate / 2));
 		killVorkath(BONES_ID);
-		assertEquals(Integer.toString(justUnderTwice + 1), profile.get("dry.vorkath"));
+		assertEquals("1072", profile.get("dry.vorkath"));
 		assertNotNull(saidOverhead());
 		verify(player).setOverheadCycle(Speaker.OVERHEAD_CYCLES);
 		verify(client).addChatMessage(eq(ChatMessageType.PUBLICCHAT), eq("Me"), anyString(), eq(null));
@@ -172,6 +172,19 @@ public class DryBanterPluginIntegrationTest
 		assertTrue(profile.get(CollectionLog.KEY).contains("ahrim's hood"));
 		String line = saidOverhead();
 		assertTrue(line, line.contains("Ahrim's hood") || line.contains("1"));
+	}
+
+	@Test
+	public void raidChanceComesFromYourPoints()
+	{
+		when(client.getVarbitValue(net.runelite.api.gameval.VarbitID.RAIDS_CLIENT_INDUNGEON)).thenReturn(1);
+		when(client.getVarpValue(net.runelite.api.gameval.VarPlayerID.RAIDS_PLAYERSCORE)).thenReturn(43_380);
+		plugin.onGameTick(new GameTick());
+		plugin.onLootReceived(new LootReceived("Chambers of Xeric", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null));
+		assertEquals("1", profile.get("dry.cox"));
+		// 43,380 points is a 5% chance of a unique
+		assertEquals(0.05, Double.parseDouble(profile.get("exp.cox")), 1e-3);
 	}
 
 	@Test

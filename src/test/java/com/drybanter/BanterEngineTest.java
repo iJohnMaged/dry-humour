@@ -183,11 +183,38 @@ public class BanterEngineTest
 	}
 
 	@Test
+	public void raidsScaleSharesByThisRaidsChance()
+	{
+		Source raid = new Source("cox", "Chambers of Xeric", "raids", Category.RAID, null, "Chambers of Xeric",
+			Arrays.asList(new Unique("Twisted bow", 30, false), new Unique("Dex", 2, false),
+				new Unique("Claws", 30d / 14, false)), Raid.COX);
+		assertEquals(0.04, BanterEngine.rate(raid, raid.getUniques(), 0.04), 1e-9);
+		log.add("Dex");
+		assertEquals(0.04 * 15 / 30, BanterEngine.rate(raid, engine.targets(raid), 0.04), 1e-9);
+
+		engine.onAttempts(raid, 1, Collections.emptyList(), 0.5);
+		engine.onAttempts(raid, 1, Collections.emptyList(), 0.0);
+		assertEquals(2, engine.dryCount(raid));
+		assertEquals(0.25, engine.expected(raid), 1e-9);
+		assertEquals(0.75, engine.chanceThisDry(raid), 1e-9);
+	}
+
+	@Test
+	public void targetDropClearsTheAccumulatedDryness()
+	{
+		attempt(150);
+		assertTrue(engine.expected(source) > 3);
+		attempt(1, "Globe");
+		assertEquals(0, engine.expected(source), 0);
+		assertEquals(1, engine.chanceThisDry(source), 0);
+	}
+
+	@Test
 	public void milestoneDetection()
 	{
-		assertTrue(BanterEngine.passedMilestone(199, 200, 0.01));
-		assertTrue(BanterEngine.passedMilestone(100, 600, 0.01));
-		assertEquals(false, BanterEngine.passedMilestone(200, 250, 0.01));
+		assertTrue(BanterEngine.passedMilestone(1.99, 2.0));
+		assertTrue(BanterEngine.passedMilestone(1.0, 6.0));
+		assertEquals(false, BanterEngine.passedMilestone(2.0, 2.5));
 	}
 
 	@Test

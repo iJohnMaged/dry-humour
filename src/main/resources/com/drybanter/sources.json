@@ -11809,5 +11809,139 @@
 				"oneIn": 512.25
 			}
 		]
+	},
+	{
+		"id": "cox",
+		"name": "Chambers of Xeric",
+		"unit": "raids",
+		"category": "RAID",
+		"event": "Chambers of Xeric",
+		"raid": "COX",
+		"uniques": [
+			{
+				"name": "Ancestral hat",
+				"oneIn": 15.0
+			},
+			{
+				"name": "Ancestral robe bottom",
+				"oneIn": 15.0
+			},
+			{
+				"name": "Ancestral robe top",
+				"oneIn": 15.0
+			},
+			{
+				"name": "Arcane prayer scroll",
+				"oneIn": 4.29
+			},
+			{
+				"name": "Dexterous prayer scroll",
+				"oneIn": 4.29
+			},
+			{
+				"name": "Dinh's bulwark",
+				"oneIn": 20.0
+			},
+			{
+				"name": "Dragon claws",
+				"oneIn": 20.0
+			},
+			{
+				"name": "Dragon hunter crossbow",
+				"oneIn": 15.0
+			},
+			{
+				"name": "Elder maul",
+				"oneIn": 30.0
+			},
+			{
+				"name": "Kodai insignia",
+				"oneIn": 30.0
+			},
+			{
+				"name": "Twisted bow",
+				"oneIn": 30.0
+			},
+			{
+				"name": "Twisted buckler",
+				"oneIn": 15.0
+			}
+		]
+	},
+	{
+		"id": "tob",
+		"name": "Theatre of Blood",
+		"unit": "raids",
+		"category": "RAID",
+		"event": "Theatre of Blood",
+		"raid": "TOB",
+		"uniques": [
+			{
+				"name": "Avernic defender hilt",
+				"oneIn": 2.38
+			},
+			{
+				"name": "Ghrazi rapier",
+				"oneIn": 9.5
+			},
+			{
+				"name": "Justiciar chestguard",
+				"oneIn": 9.5
+			},
+			{
+				"name": "Justiciar faceguard",
+				"oneIn": 9.5
+			},
+			{
+				"name": "Justiciar legguards",
+				"oneIn": 9.5
+			},
+			{
+				"name": "Sanguinesti staff (uncharged)",
+				"oneIn": 9.5
+			},
+			{
+				"name": "Scythe of Vitur (uncharged)",
+				"oneIn": 19.0
+			}
+		]
+	},
+	{
+		"id": "toa",
+		"name": "Tombs of Amascut",
+		"unit": "raids",
+		"category": "RAID",
+		"event": "Tombs of Amascut",
+		"raid": "TOA",
+		"uniques": [
+			{
+				"name": "Elidinis' ward",
+				"oneIn": 8.0
+			},
+			{
+				"name": "Lightbearer",
+				"oneIn": 3.43
+			},
+			{
+				"name": "Masori body",
+				"oneIn": 12.0
+			},
+			{
+				"name": "Masori chaps",
+				"oneIn": 12.0
+			},
+			{
+				"name": "Masori mask",
+				"oneIn": 12.0
+			},
+			{
+				"name": "Osmumten's fang",
+				"oneIn": 3.43
+			},
+			{
+				"name": "Tumeken's shadow (uncharged)",
+				"oneIn": 24.0
+			}
+		]
 	}
 ]

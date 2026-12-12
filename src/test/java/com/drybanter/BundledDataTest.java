@@ -76,12 +76,29 @@ public class BundledDataTest
 	}
 
 	@Test
+	public void raidUniquesAreSharesOfAUniqueRoll()
+	{
+		for (String event : new String[]{"Chambers of Xeric", "Theatre of Blood", "Tombs of Amascut"})
+		{
+			Source raid = catalog.byEvent(event);
+			assertTrue(event, raid.isRaid());
+			assertEquals(event, 1, BanterEngine.rate(raid, raid.getUniques(), 1), 0.01);
+		}
+		assertEquals(30, catalog.byEvent("Chambers of Xeric").unique("Twisted bow").getOneIn(), 0.01);
+		assertEquals(24, catalog.byEvent("Tombs of Amascut").unique("Tumeken's shadow (uncharged)").getOneIn(), 0.01);
+	}
+
+	@Test
 	public void sharedTablesAndCommonItemsAreNotUniques()
 	{
 		for (Source s : catalog.all())
 		{
 			assertEquals(s.getId(), null, s.unique("Dragon spear"));
 			assertEquals(s.getId(), null, s.unique("Shield left half"));
+			if (s.isRaid())
+			{
+				continue;
+			}
 			for (Unique u : s.getUniques())
 			{
 				assertTrue(s.getId() + " " + u.getName(), u.getOneIn() >= 100);

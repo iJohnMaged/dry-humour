@@ -39,8 +39,13 @@ final class Dryness
 
 	static Tier tier(int attempts, double rate)
 	{
-		double x = times(attempts, rate);
-		if (x >= 3 || (x >= 1 && chanceThisDry(attempts, rate) < CURSED_CHANCE))
+		return tier(times(attempts, rate), chanceThisDry(attempts, rate));
+	}
+
+	/** Tier from the expected number of drops by now and the chance of having none. */
+	static Tier tier(double x, double chanceThisDry)
+	{
+		if (x >= 3 || (x >= 1 && chanceThisDry < CURSED_CHANCE))
 		{
 			return Tier.CURSED;
 		}

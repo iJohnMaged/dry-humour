@@ -55,8 +55,16 @@ EVENTS = {
 # Shades of Mort'ton chests: "Gold Chest (red)" is the event "Gold key red".
 METAL_CHEST = re.compile(r"^(Bronze|Steel|Black|Silver|Gold) Chest \((\w+)\)$")
 
-# Raid chest rates on the wiki are shares of a purple, not chances per raid: left out for now.
-SKIP_PAGES = {"Ancient chest", "Monumental chest", "Chest (Tombs of Amascut)", "Chest (The Fractured Archive)"}
+# Raid chests: the wiki gives each unique's share of a unique roll ("2/60"), not a chance per raid.
+# The plugin scales the shares by your chance of a unique in each raid. Only the unique table is
+# used (rows out of these totals; Normal Mode where there are modes).
+RAIDS = {
+    "Ancient chest": ("cox", "Chambers of Xeric", "COX", "Chambers of Xeric", {60}),
+    "Monumental chest": ("tob", "Theatre of Blood", "TOB", "Theatre of Blood", {19}),
+    "Chest (Tombs of Amascut)": ("toa", "Tombs of Amascut", "TOA", "Tombs of Amascut", {24}),
+}
+SKIP_PAGES = set(RAIDS) | {"Chest (The Fractured Archive)"}
+SHARE = re.compile(r"^(\d+)/(\d+)$")
 
 # Sources with their own detection in the plugin.
 SPECIAL = {"Barronite deposit": "barronite"}
@@ -217,6 +225,8 @@ def build(data):
         source["uniques"] = uniques
         sources.append(source)
 
+    sources += raid_sources(rows, log, pets)
+
     # Pages differing only in case or punctuation get -2, -3... so ids stay unique
     seen = collections.Counter()
     for s in sources:
@@ -224,6 +234,29 @@ def build(data):
         if seen[s["id"]] > 1:
             s["id"] = f"{s['id']}-{seen[s['id']]}"
     return sources, skipped, log
+
+
+def raid_sources(rows, log, pets):
+    out = []
+    for page, (sid, name, raid, event, totals) in RAIDS.items():
+        uniques = {}
+        for r in rows:
+            if r["page_name"] != page:
+                continue
+            d = json.loads(r["drop_json"])
+            m = SHARE.match(str(d.get("Rarity", "")).replace(",", ""))
+            variant = d.get("Dropped from", "").partition("#")[2]
+            if not m or int(m.group(2)) not in totals or variant not in ("", "Normal Mode"):
+                continue
+            item = r["item_name"]
+            if item.lower() not in log:
+                continue
+            uniques[item] = {"name": item, "oneIn": round(int(m.group(2)) / int(m.group(1)), 2)}
+        share = sum(1 / u["oneIn"] for u in uniques.values())
+        assert abs(share - 1) < 0.01, (page, share)
+        out.append({"id": sid, "name": name, "unit": "raids", "category": "RAID", "event": event, "raid": raid,
+                    "uniques": sorted(uniques.values(), key=lambda u: u["name"])})
+    return out
 
 
 def main():

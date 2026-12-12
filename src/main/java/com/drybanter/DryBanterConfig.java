@@ -63,6 +63,19 @@ public interface DryBanterConfig extends Config
 	}
 
 	@ConfigItem(
+		keyName = "raids",
+		name = "Raids",
+		description = "Chambers of Xeric, Theatre of Blood and Tombs of Amascut. Your chance per raid comes from"
+			+ " your points, party size and raid level. Needs RuneLite's Loot Tracker plugin to be on.",
+		section = contentSection,
+		position = 16
+	)
+	default boolean raids()
+	{
+		return true;
+	}
+
+	@ConfigItem(
 		keyName = "clues",
 		name = "Clue scrolls",
 		description = "Clue scroll caskets of every tier. Needs RuneLite's Loot Tracker plugin to be on.",

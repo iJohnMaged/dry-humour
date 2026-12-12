@@ -50,7 +50,19 @@ class BanterEngine
 	/** Attempts since the last missing unique, for this account. */
 	int dryCount(Source source)
 	{
-		return store.getInt(key(source));
+		return store.getInt("dry." + source.getId());
+	}
+
+	/** Expected number of missing uniques by now: how many times over the rate you are. */
+	double expected(Source source)
+	{
+		return getDouble("exp." + source.getId());
+	}
+
+	/** Chance of having had no missing unique in all these attempts. */
+	double chanceThisDry(Source source)
+	{
+		return Math.exp(getDouble("lnp." + source.getId()));
 	}
 
 	/** The uniques of a source that are not in the collection log yet. */
@@ -69,14 +81,40 @@ class BanterEngine
 	}
 
 	/**
+	 * Chance per attempt of one of these uniques. For raids the uniques' rates are shares of a
+	 * unique roll, scaled by this raid's chance of a unique for you.
+	 */
+	static double rate(Source source, List<Unique> targets, double raidChance)
+	{
+		if (!source.isRaid())
+		{
+			return Dryness.combinedRate(targets);
+		}
+		double share = 0;
+		for (Unique u : targets)
+		{
+			share += u.rate();
+		}
+		return Math.min(1, raidChance * Math.min(1, share));
+	}
+
+	String onAttempts(Source source, int attempts, Collection<String> items)
+	{
+		return onAttempts(source, attempts, items, source.getRaidChance());
+	}
+
+	/**
 	 * Some attempts happened at a source, with these item names received (any items; only the
 	 * source's uniques matter). Returns the line to say, or null to stay quiet.
 	 */
-	String onAttempts(Source source, int attempts, Collection<String> items)
+	String onAttempts(Source source, int attempts, Collection<String> items, double raidChance)
 	{
 		List<Unique> targets = targets(source);
-		int before = dryCount(source);
-		int count = before + attempts;
+		double rate = rate(source, targets, raidChance);
+		int count = dryCount(source) + attempts;
+		double before = expected(source);
+		double expected = before + attempts * rate;
+		double lnp = getDouble("lnp." + source.getId()) + attempts * Math.log1p(-Math.min(rate, 0.999999));
 
 		Unique gotTarget = null;
 		Unique gotDuplicate = null;
@@ -99,9 +137,8 @@ class BanterEngine
 
 		if (gotTarget != null)
 		{
-			double rate = Dryness.combinedRate(targets);
-			Tier tier = Dryness.times(count, rate) < Dryness.SPOONED_TIMES ? Tier.SPOONED : Tier.RELIEF;
-			store.setInt(key(source), 0);
+			Tier tier = expected < Dryness.SPOONED_TIMES ? Tier.SPOONED : Tier.RELIEF;
+			save(source, 0, 0, 0);
 			for (String item : items)
 			{
 				Unique u = source.unique(item);
@@ -110,36 +147,34 @@ class BanterEngine
 					log.add(u.logName());
 				}
 			}
-			return say(tier, source, gotTarget, count, rate, null);
+			return say(tier, source, gotTarget, count, expected, Math.exp(lnp), null);
 		}
 
-		store.setInt(key(source), count);
+		save(source, count, expected, lnp);
 		if (targets.isEmpty())
 		{
-			return chance(DONE_CHANCE) ? say(Tier.DONE, source, null, count, 0, null) : null;
+			return chance(DONE_CHANCE) ? say(Tier.DONE, source, null, count, 0, 1, null) : null;
 		}
 
-		double rate = Dryness.combinedRate(targets);
 		Unique wanted = targets.get(random.nextInt(targets.size()));
 		if (gotDuplicate != null)
 		{
-			return say(Tier.DUPLICATE, source, gotDuplicate, count, rate, wanted);
+			return say(Tier.DUPLICATE, source, gotDuplicate, count, expected, Math.exp(lnp), wanted);
 		}
 
-		Tier tier = Dryness.tier(count, rate);
-		boolean milestone = passedMilestone(before, count, rate);
-		if (milestone || (chance(speakChance(tier)) && cooledDown()))
+		Tier tier = Dryness.tier(expected, Math.exp(lnp));
+		if (passedMilestone(before, expected) || (chance(speakChance(tier)) && cooledDown()))
 		{
-			return say(tier, source, wanted, count, rate, null);
+			return say(tier, source, wanted, count, expected, Math.exp(lnp), null);
 		}
 		return null;
 	}
 
-	static boolean passedMilestone(int before, int after, double rate)
+	static boolean passedMilestone(double before, double after)
 	{
 		for (double m : MILESTONES)
 		{
-			if (Dryness.times(before, rate) < m && Dryness.times(after, rate) >= m)
+			if (before < m && after >= m)
 			{
 				return true;
 			}
@@ -174,7 +209,8 @@ class BanterEngine
 		return clock.getAsLong() - lastSpoke >= chattiness.cooldownMillis;
 	}
 
-	private String say(Tier tier, Source source, Unique item, int count, double rate, Unique wanted)
+	private String say(Tier tier, Source source, Unique item, int count, double expected, double chanceThisDry,
+		Unique wanted)
 	{
 		Map<String, String> vars = new HashMap<>();
 		vars.put("kc", Integer.toString(count));
@@ -182,14 +218,34 @@ class BanterEngine
 		vars.put("unit", source.getUnit());
 		vars.put("item", item == null ? "" : item.getName());
 		vars.put("target", wanted == null ? "" : wanted.getName());
-		vars.put("x", formatTimes(Dryness.times(count, rate)));
-		vars.put("pct", formatPercent(Dryness.chanceThisDry(count, rate)));
+		vars.put("x", formatTimes(expected));
+		vars.put("pct", formatPercent(chanceThisDry));
 		String line = picker.pick(tier, source.getId(), item == null ? null : item.getName(), vars);
 		if (line != null)
 		{
 			lastSpoke = clock.getAsLong();
 		}
 		return line;
+	}
+
+	private void save(Source source, int count, double expected, double lnp)
+	{
+		store.setInt("dry." + source.getId(), count);
+		store.set("exp." + source.getId(), Double.toString(expected));
+		store.set("lnp." + source.getId(), Double.toString(lnp));
+	}
+
+	private double getDouble(String key)
+	{
+		String v = store.get(key);
+		try
+		{
+			return v == null ? 0 : Double.parseDouble(v);
+		}
+		catch (NumberFormatException e)
+		{
+			return 0;
+		}
 	}
 
 	static String formatTimes(double x)
@@ -205,10 +261,5 @@ class BanterEngine
 			return Math.round(pct) + "%";
 		}
 		return String.format(Locale.ROOT, pct >= 1 ? "%.1f%%" : "%.2f%%", pct);
-	}
-
-	private static String key(Source source)
-	{
-		return "dry." + source.getId();
 	}
 }

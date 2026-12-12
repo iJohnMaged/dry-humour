@@ -4,6 +4,7 @@ package com.drybanter;
 enum Category
 {
 	BOSS,
+	RAID,
 	CLUE,
 	MINIGAME,
 	MONSTER,

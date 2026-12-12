@@ -23,6 +23,25 @@ class Source
 	/** Loot tracker event name that counts as one attempt (reward chests). */
 	private String event;
 	private List<Unique> uniques;
+	/** Set for raids: the uniques' rates are shares of a unique roll, not chances per raid. */
+	private Raid raid;
+
+	/** Source(...) without a raid, for ordinary sources. */
+	Source(String id, String name, String unit, Category category, List<String> npcs, String event, List<Unique> uniques)
+	{
+		this(id, name, unit, category, npcs, event, uniques, null);
+	}
+
+	boolean isRaid()
+	{
+		return raid != null;
+	}
+
+	/** A typical chance of a unique for you per raid, used when the game gives nothing better. */
+	double getRaidChance()
+	{
+		return raid == null ? 0 : raid.typicalChance;
+	}
 
 	List<String> npcNames()
 	{

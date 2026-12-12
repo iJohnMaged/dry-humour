@@ -134,6 +134,48 @@
 			"dry": ["The Whisperer says nothing about loot."],
 			"cursed": ["I can hear the whispers. They say no."]
 		},
+		"cox": {
+			"dry": [
+				"Olm, my old friend. Same time tomorrow?",
+				"Another raid, another pile of herbs."
+			],
+			"veryDry": [
+				"I've seen Olm's head more than my own reflection.",
+				"Prayer scroll? I'd settle for a prayer scroll."
+			],
+			"cursed": [
+				"{kc} raids. I'm basically a Xeric employee now.",
+				"The purple light is a myth told to new raiders."
+			]
+		},
+		"tob": {
+			"dry": [
+				"Verzik, babe, share a little.",
+				"Another chest full of runes. The Theatre loves me."
+			],
+			"veryDry": [
+				"I've died to Maiden's blood more than I've seen purple.",
+				"Even a hilt would do. Just a hilt."
+			],
+			"cursed": [
+				"{kc} Theatres. The Theatre should pay me for performing.",
+				"I'd take a rapier. I'd take a pebble. Anything purple."
+			]
+		},
+		"toa": {
+			"dry": [
+				"Another raid, another bag of sand.",
+				"Wardens, I'm begging. One fang."
+			],
+			"veryDry": [
+				"I've done so many raids the sand is in my bank.",
+				"The Akkha shadows have more loot than me."
+			],
+			"cursed": [
+				"{kc} raids. Tumeken has left the chat.",
+				"I'm not dry. I'm mummified."
+			]
+		},
 		"barrows": {
 			"dry": [
 				"Another chest of death runes. Lovely.",
@@ -192,6 +234,15 @@
 		},
 		"armadyl crossbow": {
 			"cursed": ["The ACB is a legend. Like dragons. Wait."]
+		},
+		"twisted bow": {
+			"cursed": ["The Twisted bow is real. I've seen it. On other people."]
+		},
+		"dexterous prayer scroll": {
+			"duplicate": ["Another dex. I can only learn it once, Olm."]
+		},
+		"avernic defender hilt": {
+			"duplicate": ["Another hilt. My defender has a defender now."]
 		},
 		"chromium ingot": {
 			"duplicate": ["More chromium. I could build a car."]

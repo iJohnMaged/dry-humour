@@ -26,6 +26,8 @@ import net.runelite.api.events.ScriptPostFired;
 import net.runelite.api.gameval.InterfaceID;
 import net.runelite.api.gameval.InventoryID;
 import net.runelite.api.gameval.ItemID;
+import net.runelite.api.gameval.VarPlayerID;
+import net.runelite.api.gameval.VarbitID;
 import net.runelite.api.widgets.Widget;
 import net.runelite.client.config.ConfigManager;
 import net.runelite.client.eventbus.Subscribe;
@@ -48,6 +50,8 @@ import net.runelite.http.api.loottracker.LootRecordType;
 public class DryBanterPlugin extends Plugin
 {
 	static final String BARRONITE = "barronite";
+	private static final int[] TOB_ORBS = {
+		VarbitID.TOB_CLIENT_P0, VarbitID.TOB_CLIENT_P1, VarbitID.TOB_CLIENT_P2, VarbitID.TOB_CLIENT_P3, VarbitID.TOB_CLIENT_P4};
 
 	@Inject
 	private Client client;
@@ -69,6 +73,7 @@ public class DryBanterPlugin extends Plugin
 	private BanterEngine engine;
 	private Speaker speaker;
 	private DepositWatcher deposits;
+	private final RaidTracker raids = new RaidTracker();
 	private Source lastSource;
 	private long lastAttemptAt;
 
@@ -134,10 +139,16 @@ public class DryBanterPlugin extends Plugin
 			return;
 		}
 		Source source = catalog.byEvent(event.getName());
-		if (source != null)
+		if (source == null)
 		{
-			attempt(source, Math.max(1, event.getAmount()), names(event.getItems()));
+			return;
 		}
+		if (source.isRaid())
+		{
+			attempt(source, 1, names(event.getItems()), raids.takeChance(source.getRaid()));
+			return;
+		}
+		attempt(source, Math.max(1, event.getAmount()), names(event.getItems()));
 	}
 
 	@Subscribe
@@ -148,6 +159,7 @@ public class DryBanterPlugin extends Plugin
 			return;
 		}
 		String message = Text.removeTags(event.getMessage());
+		raids.onGameMessage(message);
 		String item = CollectionLog.newItem(message);
 		if (item != null)
 		{
@@ -193,6 +205,7 @@ public class DryBanterPlugin extends Plugin
 	@Subscribe
 	public void onGameTick(GameTick event)
 	{
+		trackRaids();
 		if (!config.skilling())
 		{
 			return;
@@ -221,7 +234,35 @@ public class DryBanterPlugin extends Plugin
 		}
 	}
 
+	/** Remembers raid points, party size and raid level while inside a raid. */
+	private void trackRaids()
+	{
+		if (client.getVarbitValue(VarbitID.RAIDS_CLIENT_INDUNGEON) == 1)
+		{
+			raids.cox(client.getVarpValue(VarPlayerID.RAIDS_PLAYERSCORE));
+		}
+		if (client.getVarbitValue(VarbitID.TOA_CLIENT_PARTYSTATUS) > 0)
+		{
+			raids.toa(client.getVarbitValue(VarbitID.TOA_CLIENT_RAID_LEVEL),
+				client.getVarpValue(VarPlayerID.TOA_PERSONAL_CONTRIBUTION));
+		}
+		if (client.getVarbitValue(VarbitID.TOB_CLIENT_PARTYSTATUS) > 0)
+		{
+			int players = 0;
+			for (int orb : TOB_ORBS)
+			{
+				players += client.getVarbitValue(orb) != 0 ? 1 : 0;
+			}
+			raids.tobParty(players);
+		}
+	}
+
 	private void attempt(Source source, int attempts, Collection<String> items)
+	{
+		attempt(source, attempts, items, source.getRaidChance());
+	}
+
+	private void attempt(Source source, int attempts, Collection<String> items, double raidChance)
 	{
 		if (source == null || !enabled(source.getCategory()))
 		{
@@ -233,7 +274,7 @@ public class DryBanterPlugin extends Plugin
 			lastAttemptAt = System.currentTimeMillis();
 		}
 		engine.setChattiness(config.chattiness());
-		String line = engine.onAttempts(source, attempts, items);
+		String line = engine.onAttempts(source, attempts, items, raidChance);
 		log.debug("{} +{} (dry {}): {}", source.getId(), attempts, engine.dryCount(source), line);
 		if (line != null)
 		{
@@ -247,6 +288,8 @@ public class DryBanterPlugin extends Plugin
 		{
 			case BOSS:
 				return config.bosses();
+			case RAID:
+				return config.raids();
 			case CLUE:
 				return config.clues();
 			case MINIGAME:
