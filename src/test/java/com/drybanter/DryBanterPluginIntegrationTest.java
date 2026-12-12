@@ -1,0 +1,208 @@
+package com.drybanter;
+
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNotNull;
+import static org.junit.Assert.assertTrue;
+import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
+import com.google.gson.Gson;
+import com.google.inject.AbstractModule;
+import com.google.inject.Guice;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
+import net.runelite.api.ChatMessageType;
+import net.runelite.api.Client;
+import net.runelite.api.Item;
+import net.runelite.api.ItemComposition;
+import net.runelite.api.ItemContainer;
+import net.runelite.api.NPC;
+import net.runelite.api.Player;
+import net.runelite.api.Skill;
+import net.runelite.api.events.ChatMessage;
+import net.runelite.api.events.GameTick;
+import net.runelite.api.gameval.InventoryID;
+import net.runelite.api.gameval.ItemID;
+import net.runelite.client.config.ConfigManager;
+import net.runelite.client.events.NpcLootReceived;
+import net.runelite.client.game.ItemManager;
+import net.runelite.client.game.ItemStack;
+import net.runelite.client.plugins.loottracker.LootReceived;
+import net.runelite.http.api.loottracker.LootRecordType;
+import org.junit.Before;
+import org.junit.Test;
+import org.mockito.ArgumentCaptor;
+
+/** The plugin wired to mocked RuneLite services, driven by game events. */
+public class DryBanterPluginIntegrationTest
+{
+	private static final int HAMMER_ID = ItemID.IMCANDO_HAMMER_BROKEN;
+	private static final int SHARDS_ID = 1;
+	private static final int BONES_ID = 2;
+	private static final int ARMOUR_ID = 3;
+
+	private final Client client = mock(Client.class);
+	private final Player player = mock(Player.class);
+	private final ConfigManager configManager = mock(ConfigManager.class);
+	private final ItemManager itemManager = mock(ItemManager.class);
+	private final Map<String, String> profile = new HashMap<>();
+	private final Map<Integer, String> itemNames = new HashMap<>();
+	private boolean bosses = true;
+	private DryBanterPlugin plugin;
+
+	@Before
+	public void setUp()
+	{
+		when(client.getLocalPlayer()).thenReturn(player);
+		when(player.getName()).thenReturn("Me");
+		when(configManager.getRSProfileConfiguration(eq(DryBanterConfig.GROUP), anyString()))
+			.thenAnswer(a -> profile.get(a.getArgument(1)));
+		org.mockito.Mockito.doAnswer(a ->
+		{
+			profile.put(a.getArgument(1), String.valueOf((Object) a.getArgument(2)));
+			return null;
+		}).when(configManager).setRSProfileConfiguration(eq(DryBanterConfig.GROUP), anyString(), org.mockito.ArgumentMatchers.any());
+
+		itemNames.put(HAMMER_ID, "Imcando hammer (broken)");
+		itemNames.put(SHARDS_ID, "Barronite shards");
+		itemNames.put(BONES_ID, "Superior dragon bones");
+		itemNames.put(ARMOUR_ID, "Ahrim's hood");
+		when(itemManager.getItemComposition(anyInt())).thenAnswer(a ->
+		{
+			ItemComposition c = mock(ItemComposition.class);
+			when(c.getName()).thenReturn(itemNames.getOrDefault((Integer) a.getArgument(0), "Junk"));
+			return c;
+		});
+
+		DryBanterConfig config = new DryBanterConfig()
+		{
+			@Override
+			public boolean bosses()
+			{
+				return bosses;
+			}
+		};
+		plugin = new DryBanterPlugin();
+		Guice.createInjector(new AbstractModule()
+		{
+			@Override
+			protected void configure()
+			{
+				bind(Client.class).toInstance(client);
+				bind(DryBanterConfig.class).toInstance(config);
+				bind(ConfigManager.class).toInstance(configManager);
+				bind(ItemManager.class).toInstance(itemManager);
+				bind(Gson.class).toInstance(new Gson());
+			}
+		}).injectMembers(plugin);
+		plugin.startUp();
+	}
+
+	private void killVorkath(int... itemIds)
+	{
+		NPC npc = mock(NPC.class);
+		when(npc.getName()).thenReturn("Vorkath");
+		ItemStack[] stacks = Arrays.stream(itemIds).mapToObj(id -> new ItemStack(id, 1)).toArray(ItemStack[]::new);
+		plugin.onNpcLootReceived(new NpcLootReceived(npc, Arrays.asList(stacks)));
+	}
+
+	private static ChatMessage game(String text)
+	{
+		return new ChatMessage(null, ChatMessageType.GAMEMESSAGE, "", text, null, 0);
+	}
+
+	private String saidOverhead()
+	{
+		ArgumentCaptor<String> line = ArgumentCaptor.forClass(String.class);
+		verify(player, org.mockito.Mockito.atLeastOnce()).setOverheadText(line.capture());
+		return line.getValue();
+	}
+
+	@Test
+	public void passingTwiceTheRateSpeaksOverheadAndInChat()
+	{
+		double rate = Dryness.combinedRate(SourceCatalog.load(new Gson()).byId("vorkath").getUniques());
+		int justUnderTwice = (int) Math.ceil(2 / rate) - 1;
+		profile.put("dry.vorkath", Integer.toString(justUnderTwice));
+		killVorkath(BONES_ID);
+		assertEquals(Integer.toString(justUnderTwice + 1), profile.get("dry.vorkath"));
+		assertNotNull(saidOverhead());
+		verify(player).setOverheadCycle(Speaker.OVERHEAD_CYCLES);
+		verify(client).addChatMessage(eq(ChatMessageType.PUBLICCHAT), eq("Me"), anyString(), eq(null));
+	}
+
+	@Test
+	public void petMessageAfterAKillIsARelief()
+	{
+		profile.put("dry.vorkath", "40");
+		killVorkath(BONES_ID);
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		assertEquals("0", profile.get("dry.vorkath"));
+		assertTrue(profile.get(CollectionLog.KEY).contains("vorki"));
+	}
+
+	@Test
+	public void newCollectionLogItemMessageIsRemembered()
+	{
+		plugin.onChatMessage(game("New item added to your collection log: <col=ef1020>Ancient globe</col>"));
+		assertTrue(profile.get(CollectionLog.KEY).contains("ancient globe"));
+	}
+
+	@Test
+	public void switchedOffContentIsIgnored()
+	{
+		bosses = false;
+		profile.put("dry.vorkath", "1071");
+		killVorkath(BONES_ID);
+		assertEquals("1071", profile.get("dry.vorkath"));
+		verify(player, never()).setOverheadText(anyString());
+	}
+
+	@Test
+	public void barrowsChestFromTheLootTracker()
+	{
+		plugin.onLootReceived(new LootReceived("Barrows", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(ARMOUR_ID, 1)), 1, null));
+		assertTrue(profile.get(CollectionLog.KEY).contains("ahrim's hood"));
+		String line = saidOverhead();
+		assertTrue(line, line.contains("Ahrim's hood") || line.contains("1"));
+	}
+
+	@Test
+	public void npcLootFromTheLootTrackerIsNotCountedTwice()
+	{
+		plugin.onLootReceived(new LootReceived("Vorkath", 732, LootRecordType.NPC,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null));
+		assertEquals(null, profile.get("dry.vorkath"));
+	}
+
+	@Test
+	public void crushingDepositsCountsAndTheHammerIsAlwaysSaid()
+	{
+		ItemContainer inv = mock(ItemContainer.class);
+		when(client.getItemContainer(InventoryID.INV)).thenReturn(inv);
+		int deposit = ItemID.CAMDOZAAL_BARRONITE_DEPOSIT;
+
+		when(inv.getItems()).thenReturn(new Item[]{new Item(deposit, 1), new Item(deposit, 1), new Item(deposit, 1)});
+		when(client.getSkillExperience(Skill.SMITHING)).thenReturn(1000);
+		plugin.onGameTick(new GameTick());
+
+		when(inv.getItems()).thenReturn(new Item[]{new Item(deposit, 1), new Item(deposit, 1), new Item(SHARDS_ID, 7)});
+		when(client.getSkillExperience(Skill.SMITHING)).thenReturn(1030);
+		plugin.onGameTick(new GameTick());
+		assertEquals("1", profile.get("dry.barronite"));
+
+		when(inv.getItems()).thenReturn(new Item[]{new Item(deposit, 1), new Item(SHARDS_ID, 7), new Item(HAMMER_ID, 1)});
+		when(client.getSkillExperience(Skill.SMITHING)).thenReturn(1060);
+		plugin.onGameTick(new GameTick());
+		assertEquals("0", profile.get("dry.barronite"));
+		assertTrue(profile.get(CollectionLog.KEY).contains("imcando hammer (broken)"));
+		assertNotNull(saidOverhead());
+	}
+}

@@ -1,0 +1,200 @@
+{
+	"generic": {
+		"fresh": [
+			"Just warming up.",
+			"{kc} {unit}. Early days.",
+			"Any minute now.",
+			"I can feel it. Next one."
+		],
+		"dry": [
+			"{kc} {unit} and no {item}. This is fine.",
+			"Starting to think {item} is a myth.",
+			"{kc} {unit}. Cool. Cool cool cool.",
+			"Past the rate. Totally normal. Totally fine.",
+			"Is {item} even on the drop table?",
+			"One more. Then one more after that.",
+			"I'm not dry, I'm building suspense.",
+			"{x}x the rate. Still smiling. Barely.",
+			"The RNG is just shy around me.",
+			"I've seen more {item} on the GE than in my life."
+		],
+		"veryDry": [
+			"{kc} {unit}. Only {pct} of people are this dry.",
+			"{x}x the rate. I'm a statistic now.",
+			"Hey RNG, it's me. Again.",
+			"My {item} is out there. Probably on someone's alt.",
+			"I'm going to start talking to the loot pile.",
+			"{kc} {unit} of pure character development.",
+			"At this point I'm farming XP for my patience.",
+			"Somebody check if {item} still exists.",
+			"Dry? I'm a raisin.",
+			"I've stopped looking at the loot. It hurts less."
+		],
+		"cursed": [
+			"{kc} {unit}. Only {pct} of people are this dry. Lucky me.",
+			"{x}x the rate. Someone screenshot this, it's historic.",
+			"I've done {kc} {unit}. I am the drop table now.",
+			"No {item}. No hope. No thoughts. Only {unit}.",
+			"I think {item} was removed from the game and nobody told me.",
+			"{x}x the rate. I'm not unlucky, I'm a cautionary tale.",
+			"Every one of these {unit} takes a little more of my soul.",
+			"Do I need to sacrifice something? I'll sacrifice something.",
+			"Attempt {kc} of asking nicely for {item}.",
+			"I'm not even mad. I'm just... still here."
+		],
+		"relief": [
+			"{item}! {kc} {unit}. I'm framing this.",
+			"FINALLY. {item}. Only took {kc} {unit}.",
+			"{item}!!! I take back everything I said about you, RNG.",
+			"{kc} {unit} and it was worth it. Mostly.",
+			"IT EXISTS. {item} EXISTS."
+		],
+		"spooned": [
+			"{item} at {kc} {unit}? Skill issue, everyone else.",
+			"First try energy. {item}.",
+			"{item} in {kc}. Don't tell the people who are still dry.",
+			"Oh, is {item} supposed to be rare?"
+		],
+		"duplicate": [
+			"Another {item}. I wanted {target}.",
+			"{item}. Again. Great. Love that for me.",
+			"Thanks for the {item}. Again. Where's {target}?",
+			"I'm starting a {item} collection, apparently.",
+			"Duplicate {item}. {target} sends its regards. From nowhere."
+		],
+		"done": [
+			"Why are we still here? We have everything.",
+			"Log's done. I just like it here now.",
+			"Nothing left to get. I'm here for the vibes.",
+			"Completed {boss}. Back for... reasons."
+		]
+	},
+	"sources": {
+		"vorkath": {
+			"dry": [
+				"Vorkath has seen me more than my family has.",
+				"Another blue dragon nap. Another nothing."
+			],
+			"veryDry": [
+				"I've dodged more fireballs than I've had hot dinners.",
+				"Vorkath's head count: high. Visage count: zero."
+			],
+			"cursed": [
+				"I'm on first-name terms with Vorkath now. It's Vorky.",
+				"The zombie spawn has had a longer career than my luck."
+			]
+		},
+		"zulrah": {
+			"dry": [
+				"Round and round the snake goes.",
+				"Another rotation, another pile of scales."
+			],
+			"veryDry": [
+				"I could draw Zulrah's rotations in my sleep. I do.",
+				"I've had more venom than food."
+			],
+			"cursed": [
+				"Zulrah has started recognising me.",
+				"I've seen every rotation. I've seen no uniques."
+			]
+		},
+		"graardor": {
+			"dry": ["Bandos would be proud of my grinding, at least."],
+			"veryDry": ["Graardor yells a lot. I'm starting to yell back."],
+			"cursed": ["All glory to Bandos. None of the loot, though."]
+		},
+		"zilyana": {
+			"dry": ["Zilyana, I come in peace. And for loot."],
+			"veryDry": ["Saradomin, please. Just one sword."],
+			"cursed": ["I've run around this room so much I'm a Saradomin follower now."]
+		},
+		"kreearra": {
+			"dry": ["Kree'arra, my old feathery friend."],
+			"veryDry": ["I've seen more feathers than an Armadyl hat shop."],
+			"cursed": ["Kree'arra is just a pigeon with a drop table it refuses to use."]
+		},
+		"kril": {
+			"dry": ["K'ril, buddy. Pal. Share a little."],
+			"veryDry": ["Zamorak wants chaos. I want a spear."],
+			"cursed": ["The most chaotic thing about Zamorak is my loot."]
+		},
+		"vardorvis": {
+			"dry": ["Vardorvis swings an axe. I don't get the axe."],
+			"cursed": ["I've been strangled so often I'm used to it."]
+		},
+		"duke": {
+			"dry": ["Duke, wake up. Give me something."],
+			"cursed": ["The Duke sleeps better than I do."]
+		},
+		"leviathan": {
+			"dry": ["I have caught nothing but rocks from this fish."],
+			"cursed": ["This fish owes me rent."]
+		},
+		"whisperer": {
+			"dry": ["The Whisperer says nothing about loot."],
+			"cursed": ["I can hear the whispers. They say no."]
+		},
+		"barrows": {
+			"dry": [
+				"Another chest of death runes. Lovely.",
+				"Six brothers and none of them share."
+			],
+			"veryDry": [
+				"I know these tunnels better than the brothers do.",
+				"Bolt racks. Again. I'm rich in bolt racks."
+			],
+			"cursed": [
+				"The brothers aren't dead, they're just ignoring me.",
+				"I've opened {kc} chests. The chest has given me nothing back."
+			]
+		},
+		"barronite": {
+			"dry": [
+				"Ramarno is lying to me.",
+				"{kc} rocks smashed. The Imcando would be proud. Or not."
+			],
+			"veryDry": [
+				"I've smashed more rocks than the Imcando ever did.",
+				"Ramarno, I think you're keeping the good stuff."
+			],
+			"cursed": [
+				"I am now a professional rock smasher. Unpaid.",
+				"{kc} deposits. Camdozaal should name a tunnel after me."
+			]
+		}
+	},
+	"items": {
+		"imcando hammer (broken)": {
+			"dry": ["A hammer. I just want a hammer. A broken one is fine."],
+			"cursed": ["I'm hitting rocks with a hammer to find a hammer."],
+			"relief": ["It's BROKEN. Of course it's broken. {kc} deposits."]
+		},
+		"ancient globe": {
+			"duplicate": ["Another globe. I have a globe collection now."]
+		},
+		"ancient ledger": {
+			"duplicate": ["Another ledger. Maybe it says where {target} is."]
+		},
+		"skeletal visage": {
+			"cursed": ["The visage is a myth told to young dragon slayers."]
+		},
+		"jar of decay": {
+			"relief": ["A jar of decay. It's like looking in a mirror after {kc} kills."]
+		},
+		"vorki": {
+			"relief": ["Vorki! You were worth every single fireball."]
+		},
+		"tanzanite fang": {
+			"dry": ["One fang. That's all I ask. One."]
+		},
+		"bandos chestplate": {
+			"duplicate": ["Another chestplate. I only have one chest, Bandos."]
+		},
+		"armadyl crossbow": {
+			"cursed": ["The ACB is a legend. Like dragons. Wait."]
+		},
+		"chromium ingot": {
+			"duplicate": ["More chromium. I could build a car."]
+		}
+	}
+}

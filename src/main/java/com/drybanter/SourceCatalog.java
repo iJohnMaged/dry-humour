@@ -1,0 +1,73 @@
+package com.drybanter;
+
+import com.google.gson.Gson;
+import com.google.gson.reflect.TypeToken;
+import java.io.InputStreamReader;
+import java.io.Reader;
+import java.nio.charset.StandardCharsets;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+
+/** All tracked sources, looked up by id, NPC name or loot event name. */
+class SourceCatalog
+{
+	private final List<Source> sources;
+	private final Map<String, Source> byId = new HashMap<>();
+	private final Map<String, Source> byNpc = new HashMap<>();
+	private final Map<String, Source> byEvent = new HashMap<>();
+
+	SourceCatalog(List<Source> sources)
+	{
+		this.sources = sources;
+		for (Source s : sources)
+		{
+			byId.put(s.getId(), s);
+			for (String npc : s.npcNames())
+			{
+				byNpc.put(npc.toLowerCase(Locale.ROOT), s);
+			}
+			if (s.getEvent() != null)
+			{
+				byEvent.put(s.getEvent().toLowerCase(Locale.ROOT), s);
+			}
+		}
+	}
+
+	/** Reads the bundled sources.json. */
+	static SourceCatalog load(Gson gson)
+	{
+		try (Reader r = new InputStreamReader(SourceCatalog.class.getResourceAsStream("sources.json"), StandardCharsets.UTF_8))
+		{
+			List<Source> list = gson.fromJson(r, new TypeToken<List<Source>>()
+			{
+			}.getType());
+			return new SourceCatalog(list);
+		}
+		catch (Exception e)
+		{
+			throw new IllegalStateException("Could not read sources.json", e);
+		}
+	}
+
+	List<Source> all()
+	{
+		return sources;
+	}
+
+	Source byId(String id)
+	{
+		return byId.get(id);
+	}
+
+	Source byNpc(String npcName)
+	{
+		return npcName == null ? null : byNpc.get(npcName.toLowerCase(Locale.ROOT));
+	}
+
+	Source byEvent(String eventName)
+	{
+		return eventName == null ? null : byEvent.get(eventName.toLowerCase(Locale.ROOT));
+	}
+}

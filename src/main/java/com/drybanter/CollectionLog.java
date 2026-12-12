@@ -1,0 +1,89 @@
+package com.drybanter;
+
+import java.util.Arrays;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import java.util.TreeSet;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * The collection log items this account has, as far as we have seen. Learned when the player
+ * opens log pages and from "New item added" messages. Items never seen count as missing.
+ */
+class CollectionLog
+{
+	static final String KEY = "clog";
+	private static final Pattern NEW_ITEM = Pattern.compile("New item added to your collection log: (.+)");
+
+	private final StreakStore store;
+	private final Set<String> obtained = new TreeSet<>();
+
+	CollectionLog(StreakStore store)
+	{
+		this.store = store;
+		reload();
+	}
+
+	/** Re-reads the saved items, e.g. after switching accounts. */
+	void reload()
+	{
+		obtained.clear();
+		String saved = store.get(KEY);
+		if (saved != null && !saved.isEmpty())
+		{
+			obtained.addAll(Arrays.asList(saved.split("\n")));
+		}
+	}
+
+	boolean has(String itemName)
+	{
+		return obtained.contains(key(itemName));
+	}
+
+	void add(String itemName)
+	{
+		if (obtained.add(key(itemName)))
+		{
+			save();
+		}
+	}
+
+	/** One opened log page: item name to whether it is obtained. */
+	void readPage(Map<String, Boolean> items)
+	{
+		boolean changed = false;
+		for (Map.Entry<String, Boolean> e : items.entrySet())
+		{
+			String k = key(e.getKey());
+			changed |= e.getValue() ? obtained.add(k) : obtained.remove(k);
+		}
+		if (changed)
+		{
+			save();
+		}
+	}
+
+	/** The item named in a "New item added to your collection log" message (tags removed), or null. */
+	static String newItem(String message)
+	{
+		Matcher m = NEW_ITEM.matcher(message.trim());
+		if (!m.matches())
+		{
+			return null;
+		}
+		String item = m.group(1).trim();
+		return item.endsWith(".") ? item.substring(0, item.length() - 1) : item;
+	}
+
+	private void save()
+	{
+		store.set(KEY, String.join("\n", obtained));
+	}
+
+	private static String key(String itemName)
+	{
+		return itemName.trim().toLowerCase(Locale.ROOT);
+	}
+}

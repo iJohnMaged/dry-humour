@@ -1,0 +1,212 @@
+[
+	{
+		"id": "vorkath",
+		"name": "Vorkath",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["Vorkath"],
+		"uniques": [
+			{"name": "Skeletal visage", "oneIn": 5000},
+			{"name": "Dragonbone necklace", "oneIn": 1000},
+			{"name": "Jar of Decay", "oneIn": 3000},
+			{"name": "Vorki", "oneIn": 3000, "pet": true}
+		]
+	},
+	{
+		"id": "zulrah",
+		"name": "Zulrah",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["Zulrah"],
+		"uniques": [
+			{"name": "Tanzanite fang", "oneIn": 512},
+			{"name": "Magic fang", "oneIn": 512},
+			{"name": "Serpentine visage", "oneIn": 512},
+			{"name": "Uncut onyx", "oneIn": 512},
+			{"name": "Tanzanite mutagen", "oneIn": 6554},
+			{"name": "Magma mutagen", "oneIn": 6554},
+			{"name": "Jar of swamp", "oneIn": 3000},
+			{"name": "Pet snakeling", "oneIn": 4000, "pet": true}
+		]
+	},
+	{
+		"id": "graardor",
+		"name": "General Graardor",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["General Graardor"],
+		"uniques": [
+			{"name": "Bandos chestplate", "oneIn": 381},
+			{"name": "Bandos tassets", "oneIn": 381},
+			{"name": "Bandos boots", "oneIn": 381},
+			{"name": "Bandos hilt", "oneIn": 508},
+			{"name": "Godsword shard 1", "oneIn": 762},
+			{"name": "Godsword shard 2", "oneIn": 762},
+			{"name": "Godsword shard 3", "oneIn": 762},
+			{"name": "Pet general graardor", "oneIn": 5000, "pet": true}
+		]
+	},
+	{
+		"id": "zilyana",
+		"name": "Commander Zilyana",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["Commander Zilyana"],
+		"uniques": [
+			{"name": "Saradomin sword", "oneIn": 127},
+			{"name": "Saradomin's light", "oneIn": 254},
+			{"name": "Armadyl crossbow", "oneIn": 508},
+			{"name": "Saradomin hilt", "oneIn": 508},
+			{"name": "Godsword shard 1", "oneIn": 762},
+			{"name": "Godsword shard 2", "oneIn": 762},
+			{"name": "Godsword shard 3", "oneIn": 762},
+			{"name": "Pet zilyana", "oneIn": 5000, "pet": true}
+		]
+	},
+	{
+		"id": "kreearra",
+		"name": "Kree'arra",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["Kree'arra"],
+		"uniques": [
+			{"name": "Armadyl helmet", "oneIn": 381},
+			{"name": "Armadyl chestplate", "oneIn": 381},
+			{"name": "Armadyl chainskirt", "oneIn": 381},
+			{"name": "Armadyl hilt", "oneIn": 508},
+			{"name": "Godsword shard 1", "oneIn": 762},
+			{"name": "Godsword shard 2", "oneIn": 762},
+			{"name": "Godsword shard 3", "oneIn": 762},
+			{"name": "Pet kree'arra", "oneIn": 5000, "pet": true}
+		]
+	},
+	{
+		"id": "kril",
+		"name": "K'ril Tsutsaroth",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["K'ril Tsutsaroth"],
+		"uniques": [
+			{"name": "Steam battlestaff", "oneIn": 127},
+			{"name": "Zamorakian spear", "oneIn": 127},
+			{"name": "Staff of the dead", "oneIn": 508},
+			{"name": "Zamorak hilt", "oneIn": 508},
+			{"name": "Godsword shard 1", "oneIn": 762},
+			{"name": "Godsword shard 2", "oneIn": 762},
+			{"name": "Godsword shard 3", "oneIn": 762},
+			{"name": "Pet k'ril tsutsaroth", "oneIn": 5000, "pet": true}
+		]
+	},
+	{
+		"id": "vardorvis",
+		"name": "Vardorvis",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["Vardorvis"],
+		"uniques": [
+			{"name": "Ultor vestige", "oneIn": 1088},
+			{"name": "Executioner's axe head", "oneIn": 1088},
+			{"name": "Chromium ingot", "oneIn": 362.67},
+			{"name": "Virtus mask", "oneIn": 3264},
+			{"name": "Virtus robe top", "oneIn": 3264},
+			{"name": "Virtus robe bottom", "oneIn": 3264},
+			{"name": "Butch", "oneIn": 3000, "pet": true}
+		]
+	},
+	{
+		"id": "duke",
+		"name": "Duke Sucellus",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["Duke Sucellus"],
+		"uniques": [
+			{"name": "Magus vestige", "oneIn": 720},
+			{"name": "Eye of the duke", "oneIn": 720},
+			{"name": "Chromium ingot", "oneIn": 240},
+			{"name": "Virtus mask", "oneIn": 2160},
+			{"name": "Virtus robe top", "oneIn": 2160},
+			{"name": "Virtus robe bottom", "oneIn": 2160},
+			{"name": "Baron", "oneIn": 2500, "pet": true}
+		]
+	},
+	{
+		"id": "leviathan",
+		"name": "The Leviathan",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["The Leviathan"],
+		"uniques": [
+			{"name": "Venator vestige", "oneIn": 768},
+			{"name": "Leviathan's lure", "oneIn": 768},
+			{"name": "Chromium ingot", "oneIn": 256},
+			{"name": "Virtus mask", "oneIn": 2304},
+			{"name": "Virtus robe top", "oneIn": 2304},
+			{"name": "Virtus robe bottom", "oneIn": 2304},
+			{"name": "Lil'viathan", "oneIn": 2500, "pet": true}
+		]
+	},
+	{
+		"id": "whisperer",
+		"name": "The Whisperer",
+		"unit": "kills",
+		"category": "BOSS",
+		"npcs": ["The Whisperer"],
+		"uniques": [
+			{"name": "Bellator vestige", "oneIn": 512},
+			{"name": "Siren's staff", "oneIn": 512},
+			{"name": "Chromium ingot", "oneIn": 170.67},
+			{"name": "Virtus mask", "oneIn": 1536},
+			{"name": "Virtus robe top", "oneIn": 1536},
+			{"name": "Virtus robe bottom", "oneIn": 1536},
+			{"name": "Wisp", "oneIn": 2000, "pet": true}
+		]
+	},
+	{
+		"id": "barrows",
+		"name": "Barrows",
+		"unit": "chests",
+		"category": "REWARD",
+		"event": "Barrows",
+		"uniques": [
+			{"name": "Ahrim's hood", "oneIn": 350.14},
+			{"name": "Ahrim's robetop", "oneIn": 350.14},
+			{"name": "Ahrim's robeskirt", "oneIn": 350.14},
+			{"name": "Ahrim's staff", "oneIn": 350.14},
+			{"name": "Dharok's helm", "oneIn": 350.14},
+			{"name": "Dharok's platebody", "oneIn": 350.14},
+			{"name": "Dharok's platelegs", "oneIn": 350.14},
+			{"name": "Dharok's greataxe", "oneIn": 350.14},
+			{"name": "Guthan's helm", "oneIn": 350.14},
+			{"name": "Guthan's platebody", "oneIn": 350.14},
+			{"name": "Guthan's chainskirt", "oneIn": 350.14},
+			{"name": "Guthan's warspear", "oneIn": 350.14},
+			{"name": "Karil's coif", "oneIn": 350.14},
+			{"name": "Karil's leathertop", "oneIn": 350.14},
+			{"name": "Karil's leatherskirt", "oneIn": 350.14},
+			{"name": "Karil's crossbow", "oneIn": 350.14},
+			{"name": "Torag's helm", "oneIn": 350.14},
+			{"name": "Torag's platebody", "oneIn": 350.14},
+			{"name": "Torag's platelegs", "oneIn": 350.14},
+			{"name": "Torag's hammers", "oneIn": 350.14},
+			{"name": "Verac's helm", "oneIn": 350.14},
+			{"name": "Verac's brassard", "oneIn": 350.14},
+			{"name": "Verac's plateskirt", "oneIn": 350.14},
+			{"name": "Verac's flail", "oneIn": 350.14}
+		]
+	},
+	{
+		"id": "barronite",
+		"name": "Barronite deposits",
+		"unit": "deposits",
+		"category": "SKILLING",
+		"uniques": [
+			{"name": "Imcando hammer (broken)", "oneIn": 300},
+			{"name": "Barronite head", "oneIn": 200},
+			{"name": "Ancient globe", "oneIn": 350},
+			{"name": "Ancient ledger", "oneIn": 350},
+			{"name": "Ancient astroscope", "oneIn": 350},
+			{"name": "Ancient treatise", "oneIn": 350},
+			{"name": "Ancient carcanet", "oneIn": 350}
+		]
+	}
+]
