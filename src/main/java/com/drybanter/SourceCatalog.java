@@ -16,6 +16,7 @@ class SourceCatalog
 	private final List<Source> sources;
 	private final Map<String, Source> byId = new HashMap<>();
 	private final Map<String, Source> byNpc = new HashMap<>();
+	private final Map<Integer, Source> byNpcId = new HashMap<>();
 	private final Map<String, Source> byEvent = new HashMap<>();
 
 	SourceCatalog(List<Source> sources)
@@ -24,6 +25,10 @@ class SourceCatalog
 		for (Source s : sources)
 		{
 			byId.put(s.getId(), s);
+			for (int npcId : s.npcIdList())
+			{
+				byNpcId.putIfAbsent(npcId, s);
+			}
 			for (String npc : s.npcNames())
 			{
 				// Several wiki pages can share an NPC name; the page named after it wins
@@ -70,6 +75,20 @@ class SourceCatalog
 	Source byNpc(String npcName)
 	{
 		return npcName == null ? null : byNpc.get(npcName.toLowerCase(Locale.ROOT));
+	}
+
+	/** The source for a killed NPC: by its id, else by its name for NPCs the wiki has no id for. */
+	Source byNpc(int npcId, String npcName)
+	{
+		Source s = byNpcId.get(npcId);
+		if (s != null)
+		{
+			return s;
+		}
+		s = byNpc(npcName);
+		// An unknown id (say, added after the data was built) still counts for the page named after the
+		// NPC, but not for another page that shares the name: a Varrock guard is not a cave goblin guard
+		return s != null && (s.npcIdList().isEmpty() || s.getName().equalsIgnoreCase(npcName)) ? s : null;
 	}
 
 	Source byEvent(String eventName)

@@ -59,6 +59,14 @@ public class BundledDataTest
 		assertEquals("barrows", catalog.byEvent("Barrows").getId());
 		assertNotNull(catalog.byId(DryBanterPlugin.BARRONITE));
 		assertEquals(null, catalog.byNpc("Nobody in particular"));
+
+		// NPCs sharing a name are told apart by id
+		assertEquals("guard-cave-goblin", catalog.byNpc(2316, "Guard").getId());
+		assertEquals("guard-prifddinas", catalog.byNpc(9182, "Guard").getId());
+		assertEquals(null, catalog.byNpc(-1, "Guard"));
+		assertEquals("vorkath", catalog.byNpc(8061, "Vorkath").getId());
+		assertEquals("vorkath", catalog.byNpc(-1, "Vorkath").getId());
+		assertEquals("grotesque-guardians", catalog.byNpc(7888, "Dusk").getId());
 		assertNotNull(catalog.byId("barronite").unique("imcando HAMMER (broken)"));
 	}
 

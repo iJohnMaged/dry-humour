@@ -144,7 +144,7 @@ public class DryBanterPlugin extends Plugin
 	@Subscribe
 	public void onNpcLootReceived(NpcLootReceived event)
 	{
-		Source source = catalog.byNpc(event.getNpc().getName());
+		Source source = catalog.byNpc(event.getNpc().getId(), event.getNpc().getName());
 		if (source != null)
 		{
 			attempt(source, 1, names(event.getItems()));

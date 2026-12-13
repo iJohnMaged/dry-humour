@@ -83,7 +83,7 @@ DATASETS = {
     "collectionlog": lambda out: fetch_wikitext(out, "Collection log"),
     "dropsline": lambda out: fetch_bucket(out, "dropsline",
                                           ["page_name", "page_name_sub", "item_name", "drop_json", "rare_drop_table"]),
-    "monsters": lambda out: fetch_bucket(out, "infobox_monster", ["page_name", "page_name_sub", "name", "version_anchor"]),
+    "monsters": lambda out: fetch_bucket(out, "infobox_monster", ["page_name", "page_name_sub", "name", "version_anchor", "id"]),
 }
 
 

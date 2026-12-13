@@ -153,10 +153,17 @@ def best_rate(per_variant):
 def build(data):
     log, pets = parse_log(os.path.join(data, "Collection_log.wikitext"))
     monsters = collections.defaultdict(list, {k: list(v) for k, v in NPC_OVERRIDES.items()})
-    for r in load_rows(os.path.join(data, "infobox_monster")):
+    npc_ids = collections.defaultdict(set)
+    infobox = load_rows(os.path.join(data, "infobox_monster"))
+    for r in infobox:
         name = r.get("name")
         if name and name not in monsters[r["page_name"]]:
             monsters[r["page_name"]].append(name)
+        npc_ids[r["page_name"]].update(int(i) for i in r.get("id") or [] if str(i).strip().isdigit())
+    for page, names in NPC_OVERRIDES.items():
+        for r in infobox:
+            if r.get("name") in names:
+                npc_ids[page].update(int(i) for i in r.get("id") or [] if str(i).strip().isdigit())
 
     # page -> item -> variant -> summed chance per attempt
     rows = load_rows(os.path.join(data, "dropsline"))
@@ -217,6 +224,8 @@ def build(data):
             source["category"] = TAB_CATEGORY.get(tabs.most_common(1)[0][0], "MINIGAME")
         elif page in monsters:
             source["npcs"] = monsters[page]
+            if npc_ids[page]:
+                source["npcIds"] = sorted(npc_ids[page])
             tab = tabs.most_common(1)[0][0]
             source["category"] = "BOSS" if tab == "Bosses" else "MONSTER"
         else:

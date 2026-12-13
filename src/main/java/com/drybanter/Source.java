@@ -3,14 +3,12 @@ package com.drybanter;
 import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
-import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 
 /** Something you grind for uniques: a boss, a reward chest or a skilling action. */
 @Getter
 @NoArgsConstructor
-@AllArgsConstructor
 class Source
 {
 	private String id;
@@ -25,6 +23,26 @@ class Source
 	private List<Unique> uniques;
 	/** Set for raids: the uniques' rates are shares of a unique roll, not chances per raid. */
 	private Raid raid;
+	/** NPC ids from the wiki, so NPCs sharing a name (Guard) count for the right source. */
+	private List<Integer> npcIds;
+
+	Source(String id, String name, String unit, Category category, List<String> npcs, String event, List<Unique> uniques,
+		Raid raid)
+	{
+		this.id = id;
+		this.name = name;
+		this.unit = unit;
+		this.category = category;
+		this.npcs = npcs;
+		this.event = event;
+		this.uniques = uniques;
+		this.raid = raid;
+	}
+
+	List<Integer> npcIdList()
+	{
+		return npcIds == null ? Collections.emptyList() : npcIds;
+	}
 
 	/** Source(...) without a raid, for ordinary sources. */
 	Source(String id, String name, String unit, Category category, List<String> npcs, String event, List<Unique> uniques)
