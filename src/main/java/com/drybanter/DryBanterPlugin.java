@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Random;
 import javax.inject.Inject;
+import javax.inject.Named;
 import lombok.extern.slf4j.Slf4j;
 import net.runelite.api.ChatMessageType;
 import net.runelite.api.Client;
@@ -20,6 +21,7 @@ import net.runelite.api.ItemContainer;
 import net.runelite.api.ScriptID;
 import net.runelite.api.Skill;
 import net.runelite.api.events.ChatMessage;
+import net.runelite.api.events.CommandExecuted;
 import net.runelite.api.events.GameStateChanged;
 import net.runelite.api.events.GameTick;
 import net.runelite.api.events.ScriptPostFired;
@@ -68,6 +70,12 @@ public class DryBanterPlugin extends Plugin
 	@Inject
 	private Gson gson;
 
+	@Inject
+	@Named("developerMode")
+	private boolean developerMode;
+
+	private DevCommands devCommands;
+
 	private SourceCatalog catalog;
 	private CollectionLog collectionLog;
 	private BanterEngine engine;
@@ -94,6 +102,19 @@ public class DryBanterPlugin extends Plugin
 			System::currentTimeMillis);
 		speaker = new Speaker(client);
 		deposits = new DepositWatcher(ItemID.CAMDOZAAL_BARRONITE_DEPOSIT);
+		devCommands = new DevCommands(catalog, engine,
+			text -> client.addChatMessage(ChatMessageType.GAMEMESSAGE, "", text, null),
+			line -> speaker.say(line, config.overhead(), config.chatbox()));
+	}
+
+	@Subscribe
+	public void onCommandExecuted(CommandExecuted event)
+	{
+		if (developerMode && DevCommands.COMMAND.equalsIgnoreCase(event.getCommand()))
+		{
+			engine.setChattiness(config.chattiness());
+			devCommands.run(event.getArguments());
+		}
 	}
 
 	@Override

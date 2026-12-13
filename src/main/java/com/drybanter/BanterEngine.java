@@ -98,6 +98,13 @@ class BanterEngine
 		return Math.min(1, raidChance * Math.min(1, share));
 	}
 
+	/** Sets a source's dryness as if this many attempts went by without a missing unique (testing). */
+	void setDry(Source source, int attempts)
+	{
+		double rate = rate(source, targets(source), source.getRaidChance());
+		save(source, attempts, attempts * rate, attempts * Math.log1p(-Math.min(rate, 0.999999)));
+	}
+
 	String onAttempts(Source source, int attempts, Collection<String> items)
 	{
 		return onAttempts(source, attempts, items, source.getRaidChance());

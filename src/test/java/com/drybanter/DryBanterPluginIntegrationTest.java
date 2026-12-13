@@ -54,6 +54,7 @@ public class DryBanterPluginIntegrationTest
 	private final Map<String, String> profile = new HashMap<>();
 	private final Map<Integer, String> itemNames = new HashMap<>();
 	private boolean bosses = true;
+	private boolean developerMode = true;
 	private DryBanterPlugin plugin;
 
 	@Before
@@ -99,6 +100,7 @@ public class DryBanterPluginIntegrationTest
 				bind(ConfigManager.class).toInstance(configManager);
 				bind(ItemManager.class).toInstance(itemManager);
 				bind(Gson.class).toInstance(new Gson());
+				bindConstant().annotatedWith(com.google.inject.name.Names.named("developerMode")).to(developerMode);
 			}
 		}).injectMembers(plugin);
 		plugin.startUp();
@@ -185,6 +187,26 @@ public class DryBanterPluginIntegrationTest
 		assertEquals("1", profile.get("dry.cox"));
 		// 43,380 points is a 5% chance of a unique
 		assertEquals(0.05, Double.parseDouble(profile.get("exp.cox")), 1e-3);
+	}
+
+	@Test
+	public void devCommandSetsDrynessForTheNextRealKill()
+	{
+		plugin.onCommandExecuted(new net.runelite.api.events.CommandExecuted("dry", new String[]{"vorkath", "5000"}));
+		assertEquals("5000", profile.get("dry.vorkath"));
+		verify(client, org.mockito.Mockito.atLeastOnce()).addChatMessage(eq(ChatMessageType.GAMEMESSAGE), eq(""),
+			org.mockito.ArgumentMatchers.startsWith("Vorkath: 5000 kills dry"), eq(null));
+		killVorkath(BONES_ID);
+		assertEquals("5001", profile.get("dry.vorkath"));
+	}
+
+	@Test
+	public void devCommandIsIgnoredOutsideDeveloperMode()
+	{
+		developerMode = false;
+		setUp();
+		plugin.onCommandExecuted(new net.runelite.api.events.CommandExecuted("dry", new String[]{"vorkath", "5000"}));
+		assertEquals(null, profile.get("dry.vorkath"));
 	}
 
 	@Test
