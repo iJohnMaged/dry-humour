@@ -275,6 +275,74 @@ public class DryBanterPluginIntegrationTest
 	}
 
 	@Test
+	public void newPetNamedInTheLogBeforeTheChestIsStillARelief()
+	{
+		profile.put("dry.fortis-colosseum", "12");
+		tick = 200;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		plugin.onChatMessage(game("New item added to your collection log: Smol heredit"));
+		tick = 260;
+		plugin.onLootReceived(colosseum());
+		// A relief, not a duplicate: the streak starts over
+		assertEquals("0", profile.get("dry.fortis-colosseum"));
+
+		// Claiming another chest later is not a second pet
+		tick = 400;
+		plugin.onLootReceived(colosseum());
+		assertEquals("1", profile.get("dry.fortis-colosseum"));
+	}
+
+	@Test
+	public void skillingPetAtAMinigameIsNotItsPet()
+	{
+		profile.put("dry.tempoross", "30");
+		tick = 100;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		tick = 120;
+		plugin.onLootReceived(new LootReceived("Reward pool (Tempoross)", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null));
+		assertEquals("31", profile.get("dry.tempoross"));
+		assertEquals(null, profile.get(CollectionLog.KEY));
+	}
+
+	@Test
+	public void anyMatchedLootEndsTheWaitForAPet()
+	{
+		profile.put("dry.fortis-colosseum", "12");
+		tick = 100;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		tick = 102;
+		killVorkath(BONES_ID);
+		assertTrue("the kill took Vorki", profile.get(CollectionLog.KEY).contains("vorki"));
+		tick = 120;
+		plugin.onLootReceived(colosseum());
+		assertEquals("13", profile.get("dry.fortis-colosseum"));
+		assertTrue(!profile.get(CollectionLog.KEY).contains("smol"));
+	}
+
+	@Test
+	public void lootFromASwitchedOffSourceAlsoEndsTheWait()
+	{
+		bosses = false;
+		setUp();
+		profile.put("dry.reward-casket-master", "50");
+		tick = 100;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		tick = 101;
+		killVorkath(BONES_ID);
+		tick = 102;
+		plugin.onLootReceived(new LootReceived("Clue Scroll (Master)", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null));
+		assertEquals("51", profile.get("dry.reward-casket-master"));
+	}
+
+	private static LootReceived colosseum()
+	{
+		return new LootReceived("Fortis Colosseum", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null);
+	}
+
+	@Test
 	public void wintertodtGamesWithoutAKnownKillCount()
 	{
 		assertEquals(1, DryBanterPlugin.wintertodtGames(0, 50));

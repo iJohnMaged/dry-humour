@@ -17,6 +17,7 @@ class SourceCatalog
 	private final Map<String, Source> byId = new HashMap<>();
 	private final Map<String, Source> byNpc = new HashMap<>();
 	private final Map<Integer, Source> byNpcId = new HashMap<>();
+	private final Map<String, Source> byPet = new HashMap<>();
 	private final Map<String, Source> byEvent = new HashMap<>();
 
 	SourceCatalog(List<Source> sources)
@@ -25,6 +26,12 @@ class SourceCatalog
 		for (Source s : sources)
 		{
 			byId.put(s.getId(), s);
+			Unique pet = s.pet();
+			if (pet != null)
+			{
+				byPet.putIfAbsent(pet.logName().toLowerCase(Locale.ROOT), s);
+				byPet.putIfAbsent(pet.getName().toLowerCase(Locale.ROOT), s);
+			}
 			for (int npcId : s.npcIdList())
 			{
 				byNpcId.putIfAbsent(npcId, s);
@@ -89,6 +96,12 @@ class SourceCatalog
 		// An unknown id (say, added after the data was built) still counts for the page named after the
 		// NPC, but not for another page that shares the name: a Varrock guard is not a cave goblin guard
 		return s != null && (s.npcIdList().isEmpty() || s.getName().equalsIgnoreCase(npcName)) ? s : null;
+	}
+
+	/** The source whose pet this is, or null. */
+	Source byPet(String petName)
+	{
+		return petName == null ? null : byPet.get(petName.trim().toLowerCase(Locale.ROOT));
 	}
 
 	Source byEvent(String eventName)

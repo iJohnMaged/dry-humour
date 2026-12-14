@@ -26,7 +26,7 @@ class CollectionLog
 	static final int FRESH_TICKS = 5;
 
 	private final Set<String> obtained = new TreeSet<>();
-	/** Item to the tick its "New item added" message arrived. */
+	/** Item from a "New item added" message to the last tick it still counts as missing. */
 	private final Map<String, Integer> fresh = new HashMap<>();
 
 	CollectionLog(StreakStore store)
@@ -55,8 +55,8 @@ class CollectionLog
 	/** Missing from the log, or added by a log message in the last few ticks (its loot event is still due). */
 	boolean missing(String itemName, int tick)
 	{
-		Integer added = fresh.get(key(itemName));
-		return !has(itemName) || (added != null && tick - added <= FRESH_TICKS);
+		Integer until = fresh.get(key(itemName));
+		return !has(itemName) || (until != null && tick <= until);
 	}
 
 	void add(String itemName)
@@ -72,7 +72,16 @@ class CollectionLog
 	void addFromMessage(String itemName, int tick)
 	{
 		add(itemName);
-		fresh.put(key(itemName), tick);
+		fresh.put(key(itemName), tick + FRESH_TICKS);
+	}
+
+	/** Keeps an item from a log message counted as missing until this tick (a pet claimed from a chest later). */
+	void keepMissingUntil(String itemName, int untilTick)
+	{
+		if (fresh.containsKey(key(itemName)))
+		{
+			fresh.put(key(itemName), untilTick);
+		}
 	}
 
 	/** One opened log page: item name to whether it is obtained. */

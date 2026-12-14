@@ -1,5 +1,6 @@
 package com.drybanter;
 
+import com.google.common.collect.ImmutableSet;
 import com.google.gson.Gson;
 import com.google.inject.Provides;
 import java.util.ArrayList;
@@ -10,6 +11,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
+import java.util.Set;
 import javax.inject.Inject;
 import javax.inject.Named;
 import lombok.extern.slf4j.Slf4j;
@@ -57,8 +59,10 @@ public class DryBanterPlugin extends Plugin
 	private static final String WINTERTODT_KC = "wintertodt.kc";
 	/** Ticks a pet message waits for the loot of a kill. */
 	static final int PET_TICKS = 3;
-	/** Ticks a pet message waits for a reward chest or cart, which is often claimed well after the kill. */
-	static final int REWARD_PET_TICKS = 100;
+	/** Ticks a pet waits for a reward chest claimed well after the pet message (about a minute). */
+	static final int CLAIM_PET_TICKS = 100;
+	/** Sources whose loot event fires when a reward chest is claimed, after the pet message. */
+	private static final Set<String> CLAIMED_LATER = ImmutableSet.of("fortis-colosseum", "doom-of-mokhaiotl");
 	private static final int[] TOB_ORBS = {
 		VarbitID.TOB_CLIENT_P0, VarbitID.TOB_CLIENT_P1, VarbitID.TOB_CLIENT_P2, VarbitID.TOB_CLIENT_P3, VarbitID.TOB_CLIENT_P4};
 
@@ -96,6 +100,9 @@ public class DryBanterPlugin extends Plugin
 	private int lastAttemptTick = Integer.MIN_VALUE;
 	/** Tick of a pet message waiting for its loot event, or MIN_VALUE. */
 	private int petTick = Integer.MIN_VALUE;
+	/** A source's pet named by a "New item added" message, waiting for that source's chest. */
+	private Source namedPet;
+	private int namedPetTick;
 
 	@Provides
 	DryBanterConfig provideConfig(ConfigManager configManager)
@@ -137,6 +144,7 @@ public class DryBanterPlugin extends Plugin
 		engine = null;
 		lastSource = null;
 		petTick = Integer.MIN_VALUE;
+		namedPet = null;
 	}
 
 	@Subscribe
@@ -145,6 +153,7 @@ public class DryBanterPlugin extends Plugin
 		collectionLog.reload();
 		lastSource = null;
 		petTick = Integer.MIN_VALUE;
+		namedPet = null;
 	}
 
 	@Subscribe
@@ -222,7 +231,16 @@ public class DryBanterPlugin extends Plugin
 		String item = CollectionLog.newItem(message);
 		if (item != null)
 		{
-			collectionLog.addFromMessage(item, client.getTickCount());
+			int tick = client.getTickCount();
+			collectionLog.addFromMessage(item, tick);
+			Source petSource = catalog.byPet(item);
+			if (petSource != null && CLAIMED_LATER.contains(petSource.getId()))
+			{
+				// A new pet whose chest is claimed later: still new when the chest is opened
+				collectionLog.keepMissingUntil(item, tick + CLAIM_PET_TICKS);
+				namedPet = petSource;
+				namedPetTick = tick;
+			}
 			return;
 		}
 		if (PetMessages.isPetDrop(message))
@@ -328,20 +346,29 @@ public class DryBanterPlugin extends Plugin
 
 	private void attempt(Source source, int attempts, Collection<String> items, double raidChance)
 	{
-		if (source == null || !enabled(source.getCategory()))
+		if (source == null)
 		{
 			return;
 		}
-		// Any matched loot, even one that adds no attempts (a later loot of the same Wintertodt cart)
+		// Any matched loot, even one that adds no attempts (a later loot of the same Wintertodt cart),
+		// takes a waiting pet if it is this source's, and ends the wait either way
 		int tick = client.getTickCount();
 		lastSource = source;
 		lastAttemptTick = tick;
-		Unique pet = source.pet();
-		if (pet != null && petWaiting(source, tick))
+		boolean gotPet = source.pet() != null && petWaiting(source, tick);
+		petTick = Integer.MIN_VALUE;
+		if (namedPet == source)
+		{
+			namedPet = null;
+		}
+		if (!enabled(source.getCategory()))
+		{
+			return;
+		}
+		if (gotPet)
 		{
 			items = new ArrayList<>(items);
-			items.add(pet.getName());
-			petTick = Integer.MIN_VALUE;
+			items.add(source.pet().getName());
 		}
 		engine.setChattiness(config.chattiness());
 		String line = engine.onAttempts(source, attempts, items, raidChance);
@@ -352,10 +379,18 @@ public class DryBanterPlugin extends Plugin
 		}
 	}
 
-	/** A pet message arrived recently enough to belong to this loot. */
+	/**
+	 * A pet message arrived recently enough to belong to this loot. The pet message doesn't say which
+	 * pet, so it must come with the loot (a skilling pet at a minigame must not count), except for
+	 * chests claimed later, which also wait for a log message naming their pet.
+	 */
 	private boolean petWaiting(Source source, int tick)
 	{
-		int window = source.getEvent() != null ? REWARD_PET_TICKS : PET_TICKS;
+		if (namedPet == source && tick - namedPetTick <= CLAIM_PET_TICKS)
+		{
+			return true;
+		}
+		int window = CLAIMED_LATER.contains(source.getId()) ? CLAIM_PET_TICKS : PET_TICKS;
 		return petTick != Integer.MIN_VALUE && tick - petTick <= window;
 	}
 
