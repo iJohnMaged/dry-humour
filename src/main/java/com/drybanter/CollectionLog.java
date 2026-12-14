@@ -75,12 +75,12 @@ class CollectionLog
 		fresh.put(key(itemName), tick + FRESH_TICKS);
 	}
 
-	/** Keeps an item from a log message counted as missing until this tick (a pet claimed from a chest later). */
-	void keepMissingUntil(String itemName, int untilTick)
+	/** Keeps an item from a log message counted as missing until its loot is counted (a pet claimed later). */
+	void keepMissing(String itemName)
 	{
 		if (fresh.containsKey(key(itemName)))
 		{
-			fresh.put(key(itemName), untilTick);
+			fresh.put(key(itemName), Integer.MAX_VALUE);
 		}
 	}
 

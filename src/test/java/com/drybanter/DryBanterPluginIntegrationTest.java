@@ -336,6 +336,59 @@ public class DryBanterPluginIntegrationTest
 		assertEquals("51", profile.get("dry.reward-casket-master"));
 	}
 
+	@Test
+	public void namedPetWaitsForAChestClaimedMinutesLater()
+	{
+		profile.put("dry.doom-of-mokhaiotl", "8");
+		tick = 100;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		plugin.onChatMessage(game("New item added to your collection log: Dom"));
+		tick = 900;
+		plugin.onLootReceived(new LootReceived("Doom of Mokhaiotl", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null));
+		assertEquals("0", profile.get("dry.doom-of-mokhaiotl"));
+	}
+
+	@Test
+	public void phoenixNamedAtTheEndOfAGameCountsAtTheCart()
+	{
+		profile.put("dry.wintertodt", "300");
+		profile.put("wintertodt.kc", "10");
+		when(client.getVarpValue(net.runelite.api.gameval.VarPlayerID.TOTAL_WINTERTODT_KILLS)).thenReturn(11);
+		tick = 100;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		plugin.onChatMessage(game("New item added to your collection log: Phoenix"));
+		tick = 400;
+		plugin.onLootReceived(new LootReceived("Reward cart (Wintertodt)", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null));
+		assertEquals("0", profile.get("dry.wintertodt"));
+	}
+
+	@Test
+	public void petIsNotCreditedTwiceWhenTheLogMessageComesLast()
+	{
+		profile.put("dry.vorkath", "40");
+		tick = 10;
+		killVorkath(BONES_ID);
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		plugin.onChatMessage(game("New item added to your collection log: Vorki"));
+		assertEquals("0", profile.get("dry.vorkath"));
+		tick = 50;
+		killVorkath(BONES_ID);
+		assertEquals("1", profile.get("dry.vorkath"));
+	}
+
+	@Test
+	public void bossLootDelayedAfterDeathStillGetsThePet()
+	{
+		profile.put("dry.vorkath", "40");
+		tick = 10;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		tick = 20;
+		killVorkath(BONES_ID);
+		assertEquals("0", profile.get("dry.vorkath"));
+	}
+
 	private static LootReceived colosseum()
 	{
 		return new LootReceived("Fortis Colosseum", -1, LootRecordType.EVENT,

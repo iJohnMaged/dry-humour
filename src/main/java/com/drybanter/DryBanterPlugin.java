@@ -57,8 +57,8 @@ public class DryBanterPlugin extends Plugin
 	static final String BARRONITE = "barronite";
 	static final String WINTERTODT = "wintertodt";
 	private static final String WINTERTODT_KC = "wintertodt.kc";
-	/** Ticks a pet message waits for the loot of a kill. */
-	static final int PET_TICKS = 3;
+	/** Ticks a pet message waits for its loot (some bosses' loot comes up to 10 ticks after death). */
+	static final int PET_TICKS = 12;
 	/** Ticks a pet waits for a reward chest claimed well after the pet message (about a minute). */
 	static final int CLAIM_PET_TICKS = 100;
 	/** Sources whose loot event fires when a reward chest is claimed, after the pet message. */
@@ -100,9 +100,10 @@ public class DryBanterPlugin extends Plugin
 	private int lastAttemptTick = Integer.MIN_VALUE;
 	/** Tick of a pet message waiting for its loot event, or MIN_VALUE. */
 	private int petTick = Integer.MIN_VALUE;
-	/** A source's pet named by a "New item added" message, waiting for that source's chest. */
-	private Source namedPet;
-	private int namedPetTick;
+	/** A new pet named by a "New item added" message, waiting for the next loot of a source with that pet. */
+	private String namedPet;
+	/** Tick the same-tick branch last credited a pet, so its log message doesn't credit it again. */
+	private int petCreditTick = Integer.MIN_VALUE;
 
 	@Provides
 	DryBanterConfig provideConfig(ConfigManager configManager)
@@ -145,6 +146,7 @@ public class DryBanterPlugin extends Plugin
 		lastSource = null;
 		petTick = Integer.MIN_VALUE;
 		namedPet = null;
+		petCreditTick = Integer.MIN_VALUE;
 	}
 
 	@Subscribe
@@ -154,6 +156,7 @@ public class DryBanterPlugin extends Plugin
 		lastSource = null;
 		petTick = Integer.MIN_VALUE;
 		namedPet = null;
+		petCreditTick = Integer.MIN_VALUE;
 	}
 
 	@Subscribe
@@ -233,13 +236,11 @@ public class DryBanterPlugin extends Plugin
 		{
 			int tick = client.getTickCount();
 			collectionLog.addFromMessage(item, tick);
-			Source petSource = catalog.byPet(item);
-			if (petSource != null && CLAIMED_LATER.contains(petSource.getId()))
+			if (catalog.byPet(item) != null && petCreditTick != tick)
 			{
-				// A new pet whose chest is claimed later: still new when the chest is opened
-				collectionLog.keepMissingUntil(item, tick + CLAIM_PET_TICKS);
-				namedPet = petSource;
-				namedPetTick = tick;
+				// A new pet: still new whenever its loot is counted (a chest claimed minutes later)
+				collectionLog.keepMissing(item);
+				namedPet = item;
 			}
 			return;
 		}
@@ -357,9 +358,14 @@ public class DryBanterPlugin extends Plugin
 		lastAttemptTick = tick;
 		boolean gotPet = source.pet() != null && petWaiting(source, tick);
 		petTick = Integer.MIN_VALUE;
-		if (namedPet == source)
+		if (gotPet)
 		{
 			namedPet = null;
+			petCreditTick = tick;
+		}
+		if (source.pet() != null && items.contains(source.pet().getName()))
+		{
+			petCreditTick = tick;
 		}
 		if (!enabled(source.getCategory()))
 		{
@@ -380,13 +386,15 @@ public class DryBanterPlugin extends Plugin
 	}
 
 	/**
-	 * A pet message arrived recently enough to belong to this loot. The pet message doesn't say which
-	 * pet, so it must come with the loot (a skilling pet at a minigame must not count), except for
-	 * chests claimed later, which also wait for a log message naming their pet.
+	 * A pet arrived for this loot: a log message named this source's pet (no time limit: Doom's chest
+	 * can be claimed several delve levels later), or a pet message came with the loot. That message
+	 * doesn't say which pet, so it must be recent (a skilling pet at a minigame must not count), except
+	 * for chests claimed well after the kill.
 	 */
 	private boolean petWaiting(Source source, int tick)
 	{
-		if (namedPet == source && tick - namedPetTick <= CLAIM_PET_TICKS)
+		Unique pet = source.pet();
+		if (namedPet != null && (namedPet.equalsIgnoreCase(pet.getName()) || namedPet.equalsIgnoreCase(pet.logName())))
 		{
 			return true;
 		}
