@@ -39,7 +39,7 @@ Adding a source is a data change only.
 | Kill count | Game message "Your X kill count is: N." | `NpcLootReceived` / `LootReceived` | Vorkath, Zulrah, GWD, DT2 bosses |
 | Completion | Raid / minigame completion message | `LootReceived` (raid chest) | CoX, ToB, ToA, Barrows |
 | Action | Inventory change + XP drop at a location | Inventory diff after the action | Barronite deposits, skilling pets |
-| Reward opened | Casket / crate opened | `LootReceived` | Clues, Tempoross, Wintertodt |
+| Reward opened | Casket / crate opened | `LootReceived` | Clues, Tempoross, Wintertodt (games counted from the Wintertodt kill count, since one cart holds several games) |
 
 ### Example: barronite deposits (Camdozaal)
 
@@ -108,7 +108,8 @@ Picking:
 ## Output
 
 - Overhead text on the local player for ~4 seconds (`setOverheadText` / `setOverheadCycle`).
-- Optional chatbox copy (game message styled as your public chat).
+- Optional chatbox copy: a game message "Name: line", never public chat, so plugins that relay
+  or log your chat don't treat it as something you said.
 
 ## Config
 
@@ -138,7 +139,6 @@ Vorkath, Zulrah, GWD (4), DT2 bosses, CoX, ToB, ToA, Barrows, barronite deposits
 
 - Name.
 - Final v1 source list and how many lines per pool/tier.
-- Whether the chatbox copy should look like public chat or a game message.
 
 ## Testing
 

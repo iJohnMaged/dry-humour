@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Random;
+import java.util.function.IntSupplier;
 import java.util.function.LongSupplier;
 
 /**
@@ -29,6 +30,7 @@ class BanterEngine
 	private final LinePicker picker;
 	private final Random random;
 	private final LongSupplier clock;
+	private IntSupplier ticks = () -> 0;
 
 	private Chattiness chattiness = Chattiness.NORMAL;
 	private long lastSpoke = Long.MIN_VALUE / 2;
@@ -40,6 +42,12 @@ class BanterEngine
 		this.picker = picker;
 		this.random = random;
 		this.clock = clock;
+	}
+
+	/** The game tick, for telling items just added to the log apart from ones owned before. */
+	void setTicks(IntSupplier ticks)
+	{
+		this.ticks = ticks;
 	}
 
 	void setChattiness(Chattiness chattiness)
@@ -72,7 +80,8 @@ class BanterEngine
 		for (Unique u : source.getUniques())
 		{
 			// The in-game log may use either name
-			if (!log.has(u.logName()) && !log.has(u.getName()))
+			int tick = ticks.getAsInt();
+			if (log.missing(u.logName(), tick) && log.missing(u.getName(), tick))
 			{
 				out.add(u);
 			}
@@ -157,6 +166,11 @@ class BanterEngine
 			return say(tier, source, gotTarget, count, expected, Math.exp(lnp), null);
 		}
 
+		if (attempts == 0 && gotDuplicate == null)
+		{
+			// Nothing happened (e.g. a second loot from the same Wintertodt cart)
+			return null;
+		}
 		save(source, count, expected, lnp);
 		if (targets.isEmpty())
 		{

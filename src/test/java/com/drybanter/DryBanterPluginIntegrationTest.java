@@ -46,11 +46,15 @@ public class DryBanterPluginIntegrationTest
 	private static final int SHARDS_ID = 1;
 	private static final int BONES_ID = 2;
 	private static final int ARMOUR_ID = 3;
+	private static final int VISAGE_ID = 4;
 
 	private final Client client = mock(Client.class);
 	private final Player player = mock(Player.class);
 	private final ConfigManager configManager = mock(ConfigManager.class);
 	private final ItemManager itemManager = mock(ItemManager.class);
+	private final net.runelite.client.chat.ChatMessageManager chatMessageManager =
+		mock(net.runelite.client.chat.ChatMessageManager.class);
+	private int tick;
 	private final Map<String, String> profile = new HashMap<>();
 	private final Map<Integer, String> itemNames = new HashMap<>();
 	private boolean bosses = true;
@@ -74,6 +78,8 @@ public class DryBanterPluginIntegrationTest
 		itemNames.put(SHARDS_ID, "Barronite shards");
 		itemNames.put(BONES_ID, "Superior dragon bones");
 		itemNames.put(ARMOUR_ID, "Ahrim's hood");
+		itemNames.put(VISAGE_ID, "Skeletal visage");
+		when(client.getTickCount()).thenAnswer(a -> tick);
 		when(itemManager.getItemComposition(anyInt())).thenAnswer(a ->
 		{
 			ItemComposition c = mock(ItemComposition.class);
@@ -99,6 +105,7 @@ public class DryBanterPluginIntegrationTest
 				bind(DryBanterConfig.class).toInstance(config);
 				bind(ConfigManager.class).toInstance(configManager);
 				bind(ItemManager.class).toInstance(itemManager);
+				bind(net.runelite.client.chat.ChatMessageManager.class).toInstance(chatMessageManager);
 				bind(Gson.class).toInstance(new Gson());
 				bindConstant().annotatedWith(com.google.inject.name.Names.named("developerMode")).to(developerMode);
 			}
@@ -109,6 +116,7 @@ public class DryBanterPluginIntegrationTest
 	private void killVorkath(int... itemIds)
 	{
 		NPC npc = mock(NPC.class);
+		when(npc.getId()).thenReturn(8061);
 		when(npc.getName()).thenReturn("Vorkath");
 		ItemStack[] stacks = Arrays.stream(itemIds).mapToObj(id -> new ItemStack(id, 1)).toArray(ItemStack[]::new);
 		plugin.onNpcLootReceived(new NpcLootReceived(npc, Arrays.asList(stacks)));
@@ -136,7 +144,14 @@ public class DryBanterPluginIntegrationTest
 		assertEquals("1072", profile.get("dry.vorkath"));
 		assertNotNull(saidOverhead());
 		verify(player).setOverheadCycle(Speaker.OVERHEAD_CYCLES);
-		verify(client).addChatMessage(eq(ChatMessageType.PUBLICCHAT), eq("Me"), anyString(), eq(null));
+		// In the chatbox as a game message, never as public chat other plugins could relay
+		ArgumentCaptor<net.runelite.client.chat.QueuedMessage> chat =
+			ArgumentCaptor.forClass(net.runelite.client.chat.QueuedMessage.class);
+		verify(chatMessageManager).queue(chat.capture());
+		assertEquals(ChatMessageType.GAMEMESSAGE, chat.getValue().getType());
+		assertTrue(chat.getValue().getRuneLiteFormattedMessage().contains("Me"));
+		verify(client, org.mockito.Mockito.never()).addChatMessage(eq(ChatMessageType.PUBLICCHAT), anyString(),
+			anyString(), org.mockito.ArgumentMatchers.any());
 	}
 
 	@Test
@@ -147,6 +162,75 @@ public class DryBanterPluginIntegrationTest
 		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
 		assertEquals("0", profile.get("dry.vorkath"));
 		assertTrue(profile.get(CollectionLog.KEY).contains("vorki"));
+	}
+
+	@Test
+	public void petMessageBeforeTheKillBelongsToThatKill()
+	{
+		profile.put("dry.vorkath", "40");
+		tick = 10;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		tick = 11;
+		killVorkath(BONES_ID);
+		assertEquals("0", profile.get("dry.vorkath"));
+		assertTrue(profile.get(CollectionLog.KEY).contains("vorki"));
+	}
+
+	@Test
+	public void petMessageIsNotCreditedToAnOlderOrMuchLaterKill()
+	{
+		profile.put("dry.vorkath", "40");
+		tick = 5;
+		killVorkath(BONES_ID);
+		tick = 8;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		assertEquals("41", profile.get("dry.vorkath"));
+		tick = 30;
+		killVorkath(BONES_ID);
+		assertEquals("42", profile.get("dry.vorkath"));
+		assertEquals(null, profile.get(CollectionLog.KEY));
+	}
+
+	@Test
+	public void collectionLogMessageBeforeTheDropStillCountsAsTheDrop()
+	{
+		profile.put("dry.vorkath", "600");
+		profile.put("exp.vorkath", "0.3");
+		tick = 3;
+		plugin.onChatMessage(game("New item added to your collection log: <col=ef1020>Skeletal visage</col>"));
+		killVorkath(VISAGE_ID);
+		// A relief: dryness starts over (a duplicate would have made it 601)
+		assertEquals("0", profile.get("dry.vorkath"));
+		assertNotNull(saidOverhead());
+
+		// Much later the same item is a real duplicate
+		tick = 100;
+		killVorkath(VISAGE_ID);
+		assertEquals("1", profile.get("dry.vorkath"));
+	}
+
+	@Test
+	public void wintertodtCountsGamesSinceTheLastCartLoot()
+	{
+		profile.put("wintertodt.kc", "10");
+		when(client.getVarpValue(net.runelite.api.gameval.VarPlayerID.TOTAL_WINTERTODT_KILLS)).thenReturn(14);
+		LootReceived cart = new LootReceived("Reward cart (Wintertodt)", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null);
+		plugin.onLootReceived(cart);
+		assertEquals("4", profile.get("dry.wintertodt"));
+		// Looting the rest of the same cart adds no games
+		plugin.onLootReceived(cart);
+		assertEquals("4", profile.get("dry.wintertodt"));
+	}
+
+	@Test
+	public void wintertodtGamesWithoutAKnownKillCount()
+	{
+		assertEquals(1, DryBanterPlugin.wintertodtGames(0, 50));
+		assertEquals(1, DryBanterPlugin.wintertodtGames(50, 0));
+		assertEquals(1, DryBanterPlugin.wintertodtGames(50, 40));
+		assertEquals(0, DryBanterPlugin.wintertodtGames(50, 50));
+		assertEquals(3, DryBanterPlugin.wintertodtGames(50, 53));
 	}
 
 	@Test

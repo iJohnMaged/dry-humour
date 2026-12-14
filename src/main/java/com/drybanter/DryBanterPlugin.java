@@ -31,6 +31,7 @@ import net.runelite.api.gameval.ItemID;
 import net.runelite.api.gameval.VarPlayerID;
 import net.runelite.api.gameval.VarbitID;
 import net.runelite.api.widgets.Widget;
+import net.runelite.client.chat.ChatMessageManager;
 import net.runelite.client.config.ConfigManager;
 import net.runelite.client.eventbus.Subscribe;
 import net.runelite.client.events.NpcLootReceived;
@@ -52,6 +53,10 @@ import net.runelite.http.api.loottracker.LootRecordType;
 public class DryBanterPlugin extends Plugin
 {
 	static final String BARRONITE = "barronite";
+	static final String WINTERTODT = "wintertodt";
+	private static final String WINTERTODT_KC = "wintertodt.kc";
+	/** Ticks a pet message waits for its loot event. */
+	static final int PET_TICKS = 3;
 	private static final int[] TOB_ORBS = {
 		VarbitID.TOB_CLIENT_P0, VarbitID.TOB_CLIENT_P1, VarbitID.TOB_CLIENT_P2, VarbitID.TOB_CLIENT_P3, VarbitID.TOB_CLIENT_P4};
 
@@ -71,6 +76,9 @@ public class DryBanterPlugin extends Plugin
 	private Gson gson;
 
 	@Inject
+	private ChatMessageManager chatMessageManager;
+
+	@Inject
 	@Named("developerMode")
 	private boolean developerMode;
 
@@ -83,7 +91,9 @@ public class DryBanterPlugin extends Plugin
 	private DepositWatcher deposits;
 	private final RaidTracker raids = new RaidTracker();
 	private Source lastSource;
-	private long lastAttemptAt;
+	private int lastAttemptTick = Integer.MIN_VALUE;
+	/** Tick of a pet message waiting for its loot event, or MIN_VALUE. */
+	private int petTick = Integer.MIN_VALUE;
 
 	@Provides
 	DryBanterConfig provideConfig(ConfigManager configManager)
@@ -100,7 +110,8 @@ public class DryBanterPlugin extends Plugin
 		Random random = new Random();
 		engine = new BanterEngine(collectionLog, store, new LinePicker(BanterLines.load(gson), random), random,
 			System::currentTimeMillis);
-		speaker = new Speaker(client);
+		engine.setTicks(client::getTickCount);
+		speaker = new Speaker(client, chatMessageManager);
 		deposits = new DepositWatcher(ItemID.CAMDOZAAL_BARRONITE_DEPOSIT);
 		devCommands = new DevCommands(catalog, engine,
 			text -> client.addChatMessage(ChatMessageType.GAMEMESSAGE, "", text, null),
@@ -123,6 +134,7 @@ public class DryBanterPlugin extends Plugin
 		catalog = null;
 		engine = null;
 		lastSource = null;
+		petTick = Integer.MIN_VALUE;
 	}
 
 	@Subscribe
@@ -130,6 +142,7 @@ public class DryBanterPlugin extends Plugin
 	{
 		collectionLog.reload();
 		lastSource = null;
+		petTick = Integer.MIN_VALUE;
 	}
 
 	@Subscribe
@@ -169,7 +182,30 @@ public class DryBanterPlugin extends Plugin
 			attempt(source, 1, names(event.getItems()), raids.takeChance(source.getRaid()));
 			return;
 		}
-		attempt(source, Math.max(1, event.getAmount()), names(event.getItems()));
+		int attempts = WINTERTODT.equals(source.getId()) ? wintertodtGames() : Math.max(1, event.getAmount());
+		attempt(source, attempts, names(event.getItems()));
+	}
+
+	/**
+	 * The reward cart holds the rewards of several games and is looted in several goes, so count
+	 * the games since the last cart loot from the Wintertodt kill count.
+	 */
+	private int wintertodtGames()
+	{
+		int kc = client.getVarpValue(VarPlayerID.TOTAL_WINTERTODT_KILLS);
+		StreakStore store = new ProfileStore(configManager);
+		int last = store.getInt(WINTERTODT_KC);
+		store.setInt(WINTERTODT_KC, kc);
+		return wintertodtGames(last, kc);
+	}
+
+	static int wintertodtGames(int lastKc, int kc)
+	{
+		if (lastKc <= 0 || kc <= 0 || kc < lastKc)
+		{
+			return 1;
+		}
+		return kc - lastKc;
 	}
 
 	@Subscribe
@@ -184,16 +220,21 @@ public class DryBanterPlugin extends Plugin
 		String item = CollectionLog.newItem(message);
 		if (item != null)
 		{
-			collectionLog.add(item);
+			collectionLog.addFromMessage(item, client.getTickCount());
 			return;
 		}
-		if (PetMessages.isPetDrop(message) && lastSource != null
-			&& System.currentTimeMillis() - lastAttemptAt <= PetMessages.WINDOW_MILLIS)
+		if (PetMessages.isPetDrop(message))
 		{
-			Unique pet = lastSource.pet();
-			if (pet != null)
+			int tick = client.getTickCount();
+			if (lastSource != null && lastSource.pet() != null && lastAttemptTick == tick)
 			{
-				attempt(lastSource, 0, Collections.singletonList(pet.getName()));
+				// The loot came first this tick
+				attempt(lastSource, 0, Collections.singletonList(lastSource.pet().getName()));
+			}
+			else
+			{
+				// Usually the pet message comes first: it belongs to the next attempt
+				petTick = tick;
 			}
 		}
 	}
@@ -289,10 +330,18 @@ public class DryBanterPlugin extends Plugin
 		{
 			return;
 		}
+		int tick = client.getTickCount();
 		if (attempts > 0)
 		{
 			lastSource = source;
-			lastAttemptAt = System.currentTimeMillis();
+			lastAttemptTick = tick;
+			Unique pet = source.pet();
+			if (pet != null && petTick != Integer.MIN_VALUE && tick - petTick <= PET_TICKS)
+			{
+				items = new ArrayList<>(items);
+				items.add(pet.getName());
+			}
+			petTick = Integer.MIN_VALUE;
 		}
 		engine.setChattiness(config.chattiness());
 		String line = engine.onAttempts(source, attempts, items, raidChance);

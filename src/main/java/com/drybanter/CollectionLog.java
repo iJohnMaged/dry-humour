@@ -1,6 +1,7 @@
 package com.drybanter;
 
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
@@ -18,7 +19,15 @@ class CollectionLog
 	private static final Pattern NEW_ITEM = Pattern.compile("New item added to your collection log: (.+)");
 
 	private final StreakStore store;
+	/**
+	 * Ticks an item stays "just added": the game sends the log message before the loot event, so
+	 * the drop must still count as a missing unique when it arrives.
+	 */
+	static final int FRESH_TICKS = 5;
+
 	private final Set<String> obtained = new TreeSet<>();
+	/** Item to the tick its "New item added" message arrived. */
+	private final Map<String, Integer> fresh = new HashMap<>();
 
 	CollectionLog(StreakStore store)
 	{
@@ -30,6 +39,7 @@ class CollectionLog
 	void reload()
 	{
 		obtained.clear();
+		fresh.clear();
 		String saved = store.get(KEY);
 		if (saved != null && !saved.isEmpty())
 		{
@@ -42,12 +52,27 @@ class CollectionLog
 		return obtained.contains(key(itemName));
 	}
 
+	/** Missing from the log, or added by a log message in the last few ticks (its loot event is still due). */
+	boolean missing(String itemName, int tick)
+	{
+		Integer added = fresh.get(key(itemName));
+		return !has(itemName) || (added != null && tick - added <= FRESH_TICKS);
+	}
+
 	void add(String itemName)
 	{
+		fresh.remove(key(itemName));
 		if (obtained.add(key(itemName)))
 		{
 			save();
 		}
+	}
+
+	/** From a "New item added" message: in the log now, but still counted as missing for a few ticks. */
+	void addFromMessage(String itemName, int tick)
+	{
+		add(itemName);
+		fresh.put(key(itemName), tick);
 	}
 
 	/** One opened log page: item name to whether it is obtained. */

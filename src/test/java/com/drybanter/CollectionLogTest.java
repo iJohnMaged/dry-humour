@@ -48,4 +48,19 @@ public class CollectionLogTest
 		log.reload();
 		assertFalse(log.has("Ancient globe"));
 	}
+
+	@Test
+	public void itemsFromALogMessageStayMissingForAFewTicks()
+	{
+		CollectionLog log = new CollectionLog(new MapStore());
+		log.addFromMessage("Skeletal visage", 100);
+		assertTrue(log.has("skeletal visage"));
+		assertTrue(log.missing("Skeletal visage", 100 + CollectionLog.FRESH_TICKS));
+		assertFalse(log.missing("Skeletal visage", 101 + CollectionLog.FRESH_TICKS));
+
+		log.addFromMessage("Jar of decay", 200);
+		log.add("Jar of decay");
+		assertFalse("the drop was counted, so it is owned now", log.missing("Jar of decay", 200));
+		assertTrue(log.missing("Vorki", 200));
+	}
 }
