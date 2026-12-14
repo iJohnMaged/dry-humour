@@ -1,4 +1,4 @@
-# Dry Banter — design
+# Dry Humour (Dry Banter) — design
 
 Working name; hub name `dry-banter` is free (checked against all hub plugin names, 2026-12-13).
 

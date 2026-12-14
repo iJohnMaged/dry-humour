@@ -1,11 +1,11 @@
-# Dry Streak Banter
+# Dry Humour
 
 **Your character roasts your dry streak, out loud, over their own head.**
 
 ![Your character at 3x the drop rate at Vorkath](docs/screenshots/hero.png)
 
 Every dry streak tracker gives you a number. This one gives your character something to say.
-Dry Streak Banter tracks how dry you are on the collection log items you're still missing,
+Dry Humour tracks how dry you are on the collection log items you're still missing,
 and your character comments on it, getting more desperate the drier you get. When the drop
 finally lands, you'll hear about that too.
 
@@ -64,7 +64,7 @@ anything bought from a shop.
 
 ## Getting started
 
-1. Install **Dry Streak Banter** from the Plugin Hub.
+1. Install **Dry Humour** from the Plugin Hub.
 2. Open your collection log once (any page, or the search) so the plugin learns what you have.
    Until then, every unique counts as missing.
 3. Turn on the game's collection log notification for new items. New items are then picked up
