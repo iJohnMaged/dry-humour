@@ -224,6 +224,57 @@ public class DryBanterPluginIntegrationTest
 	}
 
 	@Test
+	public void petMessageThenALaterLootOfTheSameCart()
+	{
+		petOnALaterLootOfTheSameCart(true);
+	}
+
+	@Test
+	public void laterLootOfTheSameCartThenThePetMessage()
+	{
+		petOnALaterLootOfTheSameCart(false);
+	}
+
+	private void petOnALaterLootOfTheSameCart(boolean messageFirst)
+	{
+		profile.put("wintertodt.kc", "10");
+		when(client.getVarpValue(net.runelite.api.gameval.VarPlayerID.TOTAL_WINTERTODT_KILLS)).thenReturn(16);
+		LootReceived cart = new LootReceived("Reward cart (Wintertodt)", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null);
+		tick = 50;
+		plugin.onLootReceived(cart);
+		assertEquals("6", profile.get("dry.wintertodt"));
+
+		// The third loot of the same cart (no new games) brings the Phoenix
+		tick = 52;
+		if (messageFirst)
+		{
+			plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+			plugin.onLootReceived(cart);
+		}
+		else
+		{
+			plugin.onLootReceived(cart);
+			plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		}
+		assertEquals("0", profile.get("dry.wintertodt"));
+		assertTrue(profile.get(CollectionLog.KEY).contains("phoenix"));
+	}
+
+	@Test
+	public void petFromABossWhoseChestIsClaimedLater()
+	{
+		profile.put("dry.fortis-colosseum", "12");
+		tick = 200;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		tick = 220;
+		plugin.onLootReceived(new LootReceived("Fortis Colosseum", -1, LootRecordType.EVENT,
+			Collections.singletonList(new ItemStack(BONES_ID, 1)), 1, null));
+		assertEquals("0", profile.get("dry.fortis-colosseum"));
+		assertTrue(profile.get(CollectionLog.KEY).contains("smol heredit"));
+	}
+
+	@Test
 	public void wintertodtGamesWithoutAKnownKillCount()
 	{
 		assertEquals(1, DryBanterPlugin.wintertodtGames(0, 50));

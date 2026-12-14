@@ -55,8 +55,10 @@ public class DryBanterPlugin extends Plugin
 	static final String BARRONITE = "barronite";
 	static final String WINTERTODT = "wintertodt";
 	private static final String WINTERTODT_KC = "wintertodt.kc";
-	/** Ticks a pet message waits for its loot event. */
+	/** Ticks a pet message waits for the loot of a kill. */
 	static final int PET_TICKS = 3;
+	/** Ticks a pet message waits for a reward chest or cart, which is often claimed well after the kill. */
+	static final int REWARD_PET_TICKS = 100;
 	private static final int[] TOB_ORBS = {
 		VarbitID.TOB_CLIENT_P0, VarbitID.TOB_CLIENT_P1, VarbitID.TOB_CLIENT_P2, VarbitID.TOB_CLIENT_P3, VarbitID.TOB_CLIENT_P4};
 
@@ -330,17 +332,15 @@ public class DryBanterPlugin extends Plugin
 		{
 			return;
 		}
+		// Any matched loot, even one that adds no attempts (a later loot of the same Wintertodt cart)
 		int tick = client.getTickCount();
-		if (attempts > 0)
+		lastSource = source;
+		lastAttemptTick = tick;
+		Unique pet = source.pet();
+		if (pet != null && petWaiting(source, tick))
 		{
-			lastSource = source;
-			lastAttemptTick = tick;
-			Unique pet = source.pet();
-			if (pet != null && petTick != Integer.MIN_VALUE && tick - petTick <= PET_TICKS)
-			{
-				items = new ArrayList<>(items);
-				items.add(pet.getName());
-			}
+			items = new ArrayList<>(items);
+			items.add(pet.getName());
 			petTick = Integer.MIN_VALUE;
 		}
 		engine.setChattiness(config.chattiness());
@@ -350,6 +350,13 @@ public class DryBanterPlugin extends Plugin
 		{
 			speaker.say(line, config.overhead(), config.chatbox());
 		}
+	}
+
+	/** A pet message arrived recently enough to belong to this loot. */
+	private boolean petWaiting(Source source, int tick)
+	{
+		int window = source.getEvent() != null ? REWARD_PET_TICKS : PET_TICKS;
+		return petTick != Integer.MIN_VALUE && tick - petTick <= window;
 	}
 
 	private boolean enabled(Category category)
