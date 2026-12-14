@@ -48,9 +48,10 @@ import net.runelite.http.api.loottracker.LootRecordType;
 
 @Slf4j
 @PluginDescriptor(
-	name = "Dry Banter",
-	description = "Your character comments on how dry you are going for a drop. Client-side only.",
-	tags = {"dry", "drop", "luck", "banter", "overhead", "collection log", "funny", "clue"}
+	name = "Dry Streak Banter",
+	description = "Your character roasts your dry streak overhead, based on the collection log items you are missing. Client-side only.",
+	tags = {"dry", "dryness", "dry streak", "drop rate", "luck", "rng", "spoon", "collection log", "clog", "pet",
+		"overhead", "funny", "banter", "boss", "raids", "clue"}
 )
 public class DryBanterPlugin extends Plugin
 {
