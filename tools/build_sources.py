@@ -22,7 +22,9 @@ MIN_ONE_IN = 100
 # curved bones...), not something a player is grinding that monster for.
 MAX_PAGES = 40
 # Only dropped in the Catacombs of Kourend, but listed on the plain monster pages too.
-EXCLUDE_ITEMS = {"ancient shard", "dark totem base", "dark totem middle", "dark totem top"}
+# Skilling pets (Heron, Tangleroot) also come from plain Fishing/Farming, where no loot event fires,
+# so they can't be pinned on the one source the wiki lists them under.
+EXCLUDE_ITEMS = {"ancient shard", "dark totem base", "dark totem middle", "dark totem top", "heron", "tangleroot"}
 
 # Dropped item name -> its collection log name, where the wiki uses different names.
 LOG_NAMES = {"imcando hammer (broken)": "Imcando hammer"}

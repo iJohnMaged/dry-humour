@@ -84,6 +84,12 @@ class CollectionLog
 		}
 	}
 
+	/** Stops counting an item from a log message as missing (its pet was credited or is no longer awaited). */
+	void settle(String itemName)
+	{
+		fresh.remove(key(itemName));
+	}
+
 	/** One opened log page: item name to whether it is obtained. */
 	void readPage(Map<String, Boolean> items)
 	{

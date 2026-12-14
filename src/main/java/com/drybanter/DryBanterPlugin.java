@@ -236,9 +236,11 @@ public class DryBanterPlugin extends Plugin
 		{
 			int tick = client.getTickCount();
 			collectionLog.addFromMessage(item, tick);
-			if (catalog.byPet(item) != null && petCreditTick != tick)
+			boolean justCredited = petCreditTick != Integer.MIN_VALUE && tick - petCreditTick <= PET_TICKS;
+			if (catalog.byPet(item) != null && !justCredited)
 			{
 				// A new pet: still new whenever its loot is counted (a chest claimed minutes later)
+				settleNamedPet();
 				collectionLog.keepMissing(item);
 				namedPet = item;
 			}
@@ -360,7 +362,6 @@ public class DryBanterPlugin extends Plugin
 		petTick = Integer.MIN_VALUE;
 		if (gotPet)
 		{
-			namedPet = null;
 			petCreditTick = tick;
 		}
 		if (source.pet() != null && items.contains(source.pet().getName()))
@@ -369,10 +370,17 @@ public class DryBanterPlugin extends Plugin
 		}
 		if (!enabled(source.getCategory()))
 		{
+			if (gotPet)
+			{
+				// Not counted, so the pet must not stay "missing"
+				settleNamedPet();
+			}
 			return;
 		}
 		if (gotPet)
 		{
+			// The engine counts the pet and settles it in the log
+			namedPet = null;
 			items = new ArrayList<>(items);
 			items.add(source.pet().getName());
 		}
@@ -382,6 +390,15 @@ public class DryBanterPlugin extends Plugin
 		if (line != null)
 		{
 			speaker.say(line, config.overhead(), config.chatbox());
+		}
+	}
+
+	private void settleNamedPet()
+	{
+		if (namedPet != null)
+		{
+			collectionLog.settle(namedPet);
+			namedPet = null;
 		}
 	}
 

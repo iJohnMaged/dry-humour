@@ -389,6 +389,41 @@ public class DryBanterPluginIntegrationTest
 		assertEquals("0", profile.get("dry.vorkath"));
 	}
 
+	@Test
+	public void namedPetFromSwitchedOffContentDoesNotStayMissing()
+	{
+		bosses = false;
+		setUp();
+		tick = 10;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		plugin.onChatMessage(game("New item added to your collection log: Vorki"));
+		killVorkath(BONES_ID);
+		// The saved log has Vorki; the plugin's own view must agree long after
+		assertTrue(profile.get(CollectionLog.KEY).contains("vorki"));
+		bosses = true;
+		tick = 500;
+		profile.put("dry.vorkath", "10");
+		plugin.onChatMessage(game("You have a funny feeling like you would have been followed."));
+		killVorkath(BONES_ID);
+		// A duplicate Vorki: the streak goes on (if it were still "missing" this would be a relief, 0)
+		assertEquals("11", profile.get("dry.vorkath"));
+	}
+
+	@Test
+	public void logMessageTicksAfterTheCreditDoesNotCreditAgain()
+	{
+		profile.put("dry.vorkath", "40");
+		tick = 10;
+		plugin.onChatMessage(game("You have a funny feeling like you're being followed."));
+		killVorkath(BONES_ID);
+		assertEquals("0", profile.get("dry.vorkath"));
+		tick = 12;
+		plugin.onChatMessage(game("New item added to your collection log: Vorki"));
+		tick = 60;
+		killVorkath(BONES_ID);
+		assertEquals("1", profile.get("dry.vorkath"));
+	}
+
 	private static LootReceived colosseum()
 	{
 		return new LootReceived("Fortis Colosseum", -1, LootRecordType.EVENT,

@@ -59,6 +59,9 @@ public class BundledDataTest
 		assertEquals("barrows", catalog.byEvent("Barrows").getId());
 		assertNotNull(catalog.byId(DryBanterPlugin.BARRONITE));
 		assertEquals(null, catalog.byNpc("Nobody in particular"));
+		// Skilling pets mostly come from plain skilling, so no source claims them
+		assertEquals(null, catalog.byPet("Heron"));
+		assertEquals(null, catalog.byPet("Tangleroot"));
 
 		// NPCs sharing a name are told apart by id
 		assertEquals("guard-cave-goblin", catalog.byNpc(2316, "Guard").getId());
