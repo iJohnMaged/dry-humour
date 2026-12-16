@@ -2,8 +2,6 @@
 
 **Your character roasts your dry streak, out loud, over their own head.**
 
-![Your character at 3x the drop rate at Vorkath](docs/screenshots/hero.png)
-
 Every dry streak tracker gives you a number. This one gives your character something to say.
 Dry Humour tracks how dry you are on the collection log items you're still missing,
 and your character comments on it, getting more desperate the drier you get. When the drop
@@ -37,8 +35,6 @@ Besides the general lines, some content has lines of its own: Vorkath, Zulrah, t
 generals, the Desert Treasure II bosses, Barrows, the three raids and Barronite deposits.
 Passing 2x, 3x and 5x the rate always gets a line. In between, how often your character
 speaks depends on the Chattiness setting.
-
-![A relief line when the drop finally lands](docs/screenshots/relief.png)
 
 ## Supported content
 
@@ -75,8 +71,6 @@ Dry streaks are saved per account and carry over between sessions.
 
 ## Settings
 
-![The settings panel](docs/screenshots/settings.png)
-
 | Setting | What it does |
 |---|---|
 | **Chattiness** | Quiet, Normal or Chatty: how often your character speaks while going dry. |
@@ -85,8 +79,6 @@ Dry streaks are saved per account and carry over between sessions.
 | **Bosses / Raids / Clues / Minigames / Monsters / Skilling** | Choose which content your character comments on. |
 
 Drops, duplicates and milestones always get a line, whatever the chattiness.
-
-![The line in the chatbox](docs/screenshots/chatbox.png)
 
 ## FAQ
 
